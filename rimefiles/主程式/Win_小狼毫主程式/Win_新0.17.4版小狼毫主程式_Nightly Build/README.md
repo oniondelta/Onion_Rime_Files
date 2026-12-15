@@ -6,13 +6,13 @@
 
 ### Version Info
 
-- Github Releases：[78ca35b](https://github.com/rime/weasel/releases/tag/latest)
+- Github Releases：[fc26b97](https://github.com/rime/weasel/releases/tag/latest)
 
 - Weasel 0.17.4
 
-- librime 1.13.1
+- librime 1.18.0
 
-- librime-lua #366
+- librime-lua #409
 
 ### plugins
 
@@ -21,4 +21,8 @@
 - librime-octagram
 
 - librime-predict
+
+### Notes
+
+- 已偵測到：Trojan:Win32/Cloxer
 
