@@ -1,4 +1,4 @@
-# Win_新0.17.4版小狼毫主程式_Nightly Build
+# Win_新0.18.0版小狼毫主程式_Nightly Build
 
 ### Source File
 
@@ -6,9 +6,9 @@
 
 ### Version Info
 
-- Github Releases：[fc26b97](https://github.com/rime/weasel/releases/tag/latest)
+- Github Releases：[e019e31](https://github.com/rime/weasel/releases/tag/latest)
 
-- Weasel 0.17.4
+- Weasel 0.18.0
 
 - librime 1.18.0
 

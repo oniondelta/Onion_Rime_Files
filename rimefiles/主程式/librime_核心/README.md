@@ -6,7 +6,7 @@
 
 ### Version Info
 
-- librime 1.18.0 (12a8cdf)
+- librime 1.19.0 (d729270)
 
 - librime-lua #409 (e4f42df)
 
