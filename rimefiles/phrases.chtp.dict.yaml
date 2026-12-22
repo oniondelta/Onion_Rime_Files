@@ -158,6 +158,7 @@
 #    詞句中，「汀」日常發音常會誤發為「ding1」，故皆補齊「ting1」「ding1」，後者詞頻設為80%。
 #    詞句中，「緋」日常發音常會誤發為「fei3」，故皆補齊「fei1」「fei3」，後者詞頻設為80%。
 #    詞句中，「韋」日常發音常會誤發為「wei3」，故皆補齊「wei2」「wei3」，後者詞頻設為80%。
+#    詞句中，「匣」日常發音常會誤發為「jia2」，故皆補齊「xia2」「jia2」，後者詞頻設為80%。
 #    詞句中，「懲」日常發音常會誤發為「cheng3」，故皆補齊「cheng2」「cheng3」。
 #    詞句中，「痙」日常發音常會誤發為「jing1」，臺灣標準為「jing4」，故皆補齊「jing1」「jing4」。
 #    詞句中，「龔」日常發音常會誤發為「gong3」，臺灣標準為「gong1」，故皆補齊「gong1」「gong3」，後者詞頻設為80%。
@@ -328,6 +329,7 @@
 #    詞句中，「褪」皆補齊「tun4」「tui4」。
 #    詞句中，「誨」皆補齊「hui4」「hui3」。
 #    詞句中，「坳」皆補齊「ao1」「ao4」。
+#    詞句中，「獺」皆補齊「ta4」「ta3」。
 #    詞句中，「恣」臺灣標準為「zi4」「ci1」，前者又音為「zi1」，日常「zi4」和「zi1」易混，故互相補齊。「恣睢」等發音為「ci1」不補。
 #    詞句中，「績」「蹟」「跡」「迹」臺灣標準為「ji1」，大陸標準為「ji4」，只保留「ji1」發音。
 #    詞句中，「寂」臺灣標準為「ji2」，大陸標準為「ji4」，只保留「ji2」發音。
@@ -416,7 +418,7 @@
 # ===============================
 ---
 name: phrases.chtp
-version: "202611"
+version: "202612"
 sort: by_weight
 use_preset_vocabulary: false
 max_phrase_length: 9 #20
@@ -21816,7 +21818,9 @@ columns:
 儀止	yi2 zhi3
 儀武	yi2 wu3
 儀注	yi2 zhu4
+儀清	yi2 qing1
 儀狄	yi2 di2
+儀珏	yi2 jue2
 儀琳	yi2 lin2
 儀生	yi2 sheng1
 儀真	yi2 zhen1
@@ -21825,6 +21829,7 @@ columns:
 儀節	yi2 jie2
 儀範	yi2 fan4
 儀芳	yi2 fang1
+儀菁	yi2 jing1
 儀行	yi2 xing2
 儀衛	yi2 wei4
 儀表	yi2 biao3
@@ -35882,10 +35887,15 @@ columns:
 匡複	kuang1 fu4
 匡謬	kuang1 miu4
 匡起	kuang1 qi3
+匣床	jia2 chuang2	80%
 匣床	xia2 chuang2
+匣式	jia2 shi4	80%
 匣式	xia2 shi4
+匣槍	jia2 qiang1	80%
 匣槍	xia2 qiang1
+匣砵	jia2 bo1	80%
 匣砵	xia2 bo1
+匣缽	jia2 bo1	80%
 匣缽	xia2 bo1
 匪人	fei3 ren2
 匪偽	fei3 wei3
@@ -43737,6 +43747,7 @@ columns:
 同天	tong2 tian1
 同她	tong2 ta1
 同姓	tong2 xing4
+同婚	tong2 hun1
 同學	tong2 xue2
 同安	tong2 an1
 同完	tong2 wan2
@@ -44941,6 +44952,7 @@ columns:
 吳淼	wu2 miao3
 吳港	wu2 gang3
 吳溥	wu2 pu3
+吳滌	wu2 di2
 吳漢	wu2 han4
 吳潔	wu2 jie2
 吳潛	wu2 qian2
@@ -44950,6 +44962,7 @@ columns:
 吳炎	wu2 yan2
 吳炎	wu2 yan4
 吳炳	wu2 bing3
+吳焰	wu2 yan4
 吳煉	wu2 lian4
 吳煒	wu2 wei3
 吳煥	wu2 huan4
@@ -55477,6 +55490,7 @@ columns:
 墨付	mo4 fu4
 墨刑	mo4 xing2
 墨劍	mo4 jian4
+墨匣	mo4 jia2	80%
 墨匣	mo4 xia2
 墨台	mo4 tai2
 墨吉	mo4 ji2
@@ -60207,6 +60221,7 @@ columns:
 太王	tai4 wang2
 太玩	tai4 wan2
 太理	tai4 li3
+太瓦	tai4 wa3
 太甚	tai4 shen4
 太甜	tai4 tian2
 太生	tai4 sheng1
@@ -77467,6 +77482,7 @@ columns:
 巧匠	qiao3 jiang4
 巧友	qiao3 you3
 巧取	qiao3 qu3
+巧口	qiao3 kou3
 巧合	qiao3 he2
 巧嘴	qiao3 zui3
 巧奪	qiao3 duo2
@@ -77914,6 +77930,7 @@ columns:
 差率	cha1 lv4
 差的	cha1 de5
 差矣	cha1 yi3
+差示	cha1 shi4
 差積	cha1 ji1
 差紙	cha1 zhi3
 差紙	cha4 zhi3
@@ -95498,6 +95515,7 @@ columns:
 手勢	shou3 shi4
 手勤	shou3 qin2
 手包	shou3 bao1
+手匣	shou3 jia2	80%
 手匣	shou3 xia2
 手印	shou3 yin4
 手卷	shou3 juan3
@@ -99779,6 +99797,7 @@ columns:
 拜到	bai4 dao4
 拜勒	bai4 le1	80%
 拜勒	bai4 le4
+拜匣	bai4 jia2	80%
 拜匣	bai4 xia2
 拜受	bai4 shou4
 拜台	bai4 tai2
@@ -121395,6 +121414,7 @@ columns:
 木勺	mu4 shao2
 木化	mu4 hua4
 木匠	mu4 jiang4
+木匣	mu4 jia2	80%
 木匣	mu4 xia2
 木匾	mu4 bian3
 木原	mu4 yuan2
@@ -130022,6 +130042,7 @@ columns:
 樹牆	shu4 qiang2
 樹狀	shu4 zhuang4
 樹獺	shu4 ta3
+樹獺	shu4 ta4
 樹王	shu4 wang2
 樹理	shu4 li3
 樹的	shu4 de5
@@ -154415,6 +154436,7 @@ columns:
 獠丁	liao2 ding1
 獠牙	liao2 ya2
 獠面	liao2 mian4
+獦狚	ge2 dan4
 獨一	du2 yi1
 獨享	du2 xiang3
 獨人	du2 ren2
@@ -154476,6 +154498,7 @@ columns:
 獨流	du2 liu2
 獨無	du2 wu2
 獨照	du2 zhao4
+獨牙	du2 ya2
 獨特	du2 te4
 獨狼	du2 lang2
 獨獨	du2 du2
@@ -154567,10 +154590,14 @@ columns:
 獲益	huo4 yi4
 獲知	huo4 zhi1
 獲罪	huo4 zui4
+獲能	huo4 neng2
+獲至	huo4 zhi4
 獲致	huo4 zhi4
+獲許	huo4 xu3
 獲評	huo4 ping2
 獲證	huo4 zheng4
 獲賠	huo4 pei2
+獲購	huo4 gou4
 獲贈	huo4 zeng4
 獲贊	huo4 zan4
 獲赦	huo4 she4
@@ -154682,6 +154709,8 @@ columns:
 獸骨	shou4 gu3
 獺兔	ta3 tu4
 獺兔	ta4 tu4
+獺皮	ta3 pi2
+獺皮	ta4 pi2
 獻上	xian4 shang4
 獻世	xian4 shi4
 獻了	xian4 le5
@@ -154716,6 +154745,7 @@ columns:
 獻演	xian4 yan3
 獻物	xian4 wu4
 獻狀	xian4 zhuang4
+獻瑞	xian4 rui4
 獻疑	xian4 yi2
 獻神	xian4 shen2
 獻祭	xian4 ji4
@@ -154746,10 +154776,13 @@ columns:
 獻醜	xian4 chou3
 獻金	xian4 jin1
 獻關	xian4 guan1
+獻陵	xian4 ling2
 獻首	xian4 shou3
 獻馘	xian4 guo2
 獼猴	mi2 hou2
+獾油	huan1 you2
 獾狗	huan1 gou3
+獿獀	nao2 sou1
 玁狁	xian3 yun3
 玃猿	jue2 yuan2
 玄乎	xuan2 hu1
@@ -154931,6 +154964,7 @@ columns:
 玉劍	yu4 jian4
 玉化	yu4 hua4
 玉匠	yu4 jiang4
+玉匣	yu4 jia2	80%
 玉匣	yu4 xia2
 玉卮	yu4 zhi1
 玉印	yu4 yin4
@@ -158765,6 +158799,7 @@ columns:
 田塍	tian2 cheng2
 田墾	tian2 ken3
 田壇	tian2 tan2
+田壘	tian2 lei3
 田壟	tian2 long3
 田夫	tian2 fu1
 田契	tian2 qi4
@@ -158842,6 +158877,7 @@ columns:
 田桑	tian2 sang1
 田森	tian2 sen1
 田植	tian2 zhi2
+田楊	tian2 yang2
 田業	tian2 ye4
 田楷	tian2 kai3
 田榮	tian2 rong2
@@ -158863,6 +158899,7 @@ columns:
 田洙	tian2 shu1
 田洙	tian2 zhu1
 田津	tian2 jin1
+田流	tian2 liu2
 田浦	tian2 pu3
 田浩	tian2 hao4
 田海	tian2 hai3
@@ -158895,6 +158932,8 @@ columns:
 田畝	tian2 mu3
 田畢	tian2 bi4
 田疇	tian2 chou2
+田皇	tian2 huang2
+田皮	tian2 pi2
 田矢	tian2 shi3
 田祿	tian2 lu4
 田福	tian2 fu2
@@ -158975,6 +159014,7 @@ columns:
 田面	tian2 mian4
 田頭	tian2 tou2
 田飛	tian2 fei1
+田駢	tian2 pian2
 田鱉	tian2 bie1
 田鳧	tian2 fu2
 田鵐	tian2 wu2
@@ -159452,6 +159492,7 @@ columns:
 男鹿	nan2 lu4
 甸兒	dian4 er2
 甸兒	dian4 er5	80%
+甸匣	dian4 jia2	80%
 甸匣	dian4 xia2
 甸子	dian4 zi5
 甸後	dian4 hou4
@@ -163121,6 +163162,7 @@ columns:
 皮勒	pi2 le4
 皮勒	pi2 lei1
 皮包	pi2 bao1
+皮匣	pi2 jia2	80%
 皮匣	pi2 xia2
 皮卡	pi2 ka3
 皮厚	pi2 hou4
@@ -168362,6 +168404,7 @@ columns:
 示好	shi4 hao3
 示威	shi4 wei1
 示完	shi4 wan2
+示差	shi4 cha1
 示度	shi4 du4
 示弱	shi4 ruo4
 示性	shi4 xing4
@@ -168510,6 +168553,9 @@ columns:
 祇管	zhi3 guan3
 祇要	zhi3 yao4
 祇讀	qi2 du2
+祈佑	qi2 you4
+祈使	qi2 shi3
+祈免	qi2 mian3
 祈報	qi2 bao4
 祈巧	qi2 qiao3
 祈年	qi2 nian2
@@ -168519,6 +168565,7 @@ columns:
 祈求	qi2 qiu2
 祈盼	qi2 pan4
 祈祈	qi2 qi2
+祈祝	qi2 zhu4
 祈福	qi2 fu2
 祈禱	qi2 dao3
 祈禳	qi2 rang2
@@ -175060,6 +175107,7 @@ columns:
 箯輿	bian1 yu2
 箱內	xiang1 nei4
 箱包	xiang1 bao1
+箱匣	xiang1 jia2	80%
 箱匣	xiang1 xia2
 箱型	xiang1 xing2
 箱屋	xiang1 wu1
@@ -193264,6 +193312,7 @@ columns:
 若山	ruo4 shan1
 若州	ruo4 zhou1
 若布	ruo4 bu4
+若希	ruo4 xi1
 若年	ruo4 nian2
 若必	ruo4 bi4
 若您	ruo4 nin2
@@ -193415,6 +193464,7 @@ columns:
 苦旅	ku3 lv3
 苦旦	ku3 dan4
 苦旱	ku3 han4
+苦智	ku3 zhi4
 苦木	ku3 mu4
 苦本	ku3 ben3
 苦李	ku3 li3
@@ -210283,9 +210333,11 @@ columns:
 謙遜	qian1 xun4
 謙順	qian1 shun4
 謚號	shi4 hao4
+講上	jiang3 shang4
 講中	jiang3 zhong1
 講中	jiang3 zhong4
 講了	jiang3 le5
+講人	jiang3 ren2
 講作	jiang3 zuo4
 講來	jiang3 lai2
 講個	jiang3 ge5
@@ -210293,11 +210345,15 @@ columns:
 講出	jiang3 chu1
 講到	jiang3 dao4
 講前	jiang3 qian2
+講去	jiang3 qu4
 講口	jiang3 kou3
 講古	jiang3 gu3
 講句	jiang3 ju4
 講台	jiang3 tai2
 講史	jiang3 shi3
+講吧	jiang3 ba5
+講員	jiang3 yuan2
+講唱	jiang3 chang4
 講啊	jiang3 a5
 講啦	jiang3 la5
 講堂	jiang3 tang2
@@ -210306,6 +210362,8 @@ columns:
 講學	jiang3 xue2
 講完	jiang3 wan2
 講定	jiang3 ding4
+講實	jiang3 shi2
+講寺	jiang3 si4
 講對	jiang3 dui4
 講師	jiang3 shi1
 講席	jiang3 xi2
@@ -210314,7 +210372,9 @@ columns:
 講情	jiang3 qing2
 講成	jiang3 cheng2
 講授	jiang3 shou4
+講敘	jiang3 xu4
 講明	jiang3 ming2
+講時	jiang3 shi2
 講書	jiang3 shu1
 講桌	jiang3 zhuo1
 講武	jiang3 wu3
@@ -210326,14 +210386,18 @@ columns:
 講玩	jiang3 wan2
 講理	jiang3 li3
 講的	jiang3 de5
+講看	jiang3 kan4
 講真	jiang3 zhen1
 講社	jiang3 she4
 講稿	jiang3 gao3
+講章	jiang3 zhang1
+講笑	jiang3 xiao4
 講筵	jiang3 yan2
 講給	jiang3 gei3
 講經	jiang3 jing1
 講義	jiang3 yi4
 講習	jiang3 xi2
+講者	jiang3 zhe3
 講臺	jiang3 tai2
 講著	jiang3 zhe5
 講著	jiang3 zhu4
@@ -210346,6 +210410,7 @@ columns:
 講談	jiang3 tan2
 講論	jiang3 lun4
 講講	jiang3 jiang3
+講議	jiang3 yi4
 講讀	jiang3 du2
 講貫	jiang3 guan4
 講起	jiang3 qi3
@@ -210354,6 +210419,7 @@ columns:
 講通	jiang3 tong1
 講過	jiang3 guo4
 講道	jiang3 dao4
+講錄	jiang3 lu4
 講錢	jiang3 qian2
 講錯	jiang3 cuo4
 講題	jiang3 ti2
@@ -210364,95 +210430,204 @@ columns:
 謝乏	xie4 fa2
 謝了	xie4 le5
 謝你	xie4 ni3
+謝俊	xie4 jun4
 謝候	xie4 hou4
+謝偃	xie4 yan3
+謝偉	xie4 wei3
 謝儀	xie4 yi2
 謝克	xie4 ke4
 謝公	xie4 gong1
+謝冰	xie4 bing1
+謝凱	xie4 kai3
 謝函	xie4 han2
 謝別	xie4 bie2
+謝利	xie4 li4
+謝剛	xie4 gang1
+謝勮	xie4 ju4
+謝升	xie4 sheng1
 謝卻	xie4 que4
+謝君	xie4 jun1
 謝哥	xie4 ge1
 謝啟	xie4 qi3
 謝啦	xie4 la5
+謝園	xie4 yuan2
+謝圓	xie4 yuan2
 謝土	xie4 tu3
 謝天	xie4 tian1
+謝太	xie4 tai4
+謝夫	xie4 fu1
 謝女	xie4 nv3
 謝好	xie4 hao3
 謝妹	xie4 mei4
 謝姊	xie4 jie3
 謝姐	xie4 jie3
 謝姓	xie4 xing4
+謝娉	xie4 ping1
 謝娜	xie4 na4
+謝娟	xie4 juan1
 謝媒	xie4 mei2
 謝媽	xie4 ma1
 謝孝	xie4 xiao4
 謝安	xie4 an1
 謝完	xie4 wan2
 謝宏	xie4 hong2
+謝定	xie4 ding4
 謝客	xie4 ke4
+謝宴	xie4 yan4
 謝家	xie4 jia1
+謝寧	xie4 ning2
+謝寶	xie4 bao3
 謝屐	xie4 ji1
+謝峰	xie4 feng1
 謝幕	xie4 mu4
 謝平	xie4 ping2
+謝建	xie4 jian4
+謝弗	xie4 fu2
 謝弟	xie4 di4
+謝強	xie4 qiang2
 謝彤	xie4 tong2
+謝德	xie4 de2
 謝忱	xie4 chen2
 謝忻	xie4 xin1
 謝恩	xie4 en1
 謝意	xie4 yi4
+謝愛	xie4 ai4
 謝感	xie4 gan3
+謝懋	xie4 mao4
+謝懋	xie4 mou4
+謝成	xie4 cheng2
 謝我	xie4 wo3
+謝承	xie4 cheng2
 謝拉	xie4 la1
+謝持	xie4 chi2
+謝捐	xie4 juan1
+謝提	xie4 ti2
+謝文	xie4 wen2
 謝斌	xie4 bin1
+謝斯	xie4 si1
+謝明	xie4 ming2
 謝晉	xie4 jin4
+謝景	xie4 jing3
 謝暉	xie4 hui1
 謝朓	xie4 tiao4
+謝望	xie4 wang4
+謝杭	xie4 hang2
 謝東	xie4 dong1
+謝枕	xie4 zhen3
+謝林	xie4 lin2
 謝某	xie4 mou3
 謝桑	xie4 sang1
 謝梁	xie4 liang2
+謝楠	xie4 nan2
 謝步	xie4 bu4
 謝母	xie4 mu3
 謝氏	xie4 shi4
 謝法	xie4 fa2
+謝泳	xie4 yong3
 謝津	xie4 jin1
+謝浩	xie4 hao4
+謝添	xie4 tian1
+謝湘	xie4 xiang1
+謝潔	xie4 jie2
+謝潤	xie4 run4
+謝澍	xie4 shu4
+謝燮	xie4 xie4
 謝爸	xie4 ba4
+謝爺	xie4 ye2
 謝爾	xie4 er3
 謝特	xie4 te4
+謝獅	xie4 shi1
 謝玄	xie4 xuan2
 謝玩	xie4 wan2
+謝珏	xie4 jue2
+謝琰	xie4 yan3
+謝琳	xie4 lin2
+謝甘	xie4 gan1
+謝生	xie4 sheng1
 謝男	xie4 nan2
 謝病	xie4 bing4
+謝直	xie4 zhi2
+謝眾	xie4 zhong4
+謝石	xie4 shi2
 謝神	xie4 shen2
 謝票	xie4 piao4
+謝祿	xie4 lu4
 謝禮	xie4 li3
+謝秀	xie4 xiu4
+謝穎	xie4 ying3
+謝答	xie4 da2
+謝箋	xie4 jian1
 謝米	xie4 mi3
 謝系	xie4 xi4
+謝純	xie4 chun2
 謝絕	xie4 jue2
+謝絳	xie4 jiang4
+謝維	xie4 wei2
+謝緒	xie4 xu4
 謝罪	xie4 zui4
 謝者	xie4 zhe3
+謝聯	xie4 lian2
+謝肇	xie4 zhao4
+謝胡	xie4 hu2
+謝良	xie4 liang2
+謝艾	xie4 ai4
+謝芳	xie4 fang1
 謝苗	xie4 miao2
+謝莊	xie4 zhuang1
 謝華	xie4 hua2
+謝菲	xie4 fei1
+謝落	xie4 luo4
+謝蒂	xie4 di4
+謝蓉	xie4 rong2
+謝蕾	xie4 lei2	80%
+謝蕾	xie4 lei3
+謝薖	xie4 ke1
 謝蘇	xie4 su1
+謝蘭	xie4 lan2
 謝表	xie4 biao3
+謝親	xie4 qin1
 謝言	xie4 yan2
+謝訂	xie4 ding4
 謝記	xie4 ji4
 謝詞	xie4 ci2
+謝誠	xie4 cheng2
+謝貴	xie4 gui4
 謝賢	xie4 xian2
 謝赫	xie4 he4
+謝超	xie4 chao1
 謝軍	xie4 jun1
 謝辛	xie4 xin1
 謝辭	xie4 ci2
+謝追	xie4 zhui1
+謝逸	xie4 yi4
 謝過	xie4 guo4
 謝遜	xie4 xun4
+謝遷	xie4 qian1
 謝邀	xie4 yao1
+謝邈	xie4 miao3
+謝郎	xie4 lang2
 謝里	xie4 li3
 謝金	xie4 jin1
+謝鋒	xie4 feng1
+謝鋼	xie4 gang1
+謝陶	xie4 tao2
 謝雷	xie4 lei2
+謝電	xie4 dian4
+謝霜	xie4 shuang1
+謝靜	xie4 jing4
+謝非	xie4 fei1
+謝韋	xie4 wei2
+謝韋	xie4 wei3	80%
 謝頂	xie4 ding3
+謝頓	xie4 dun4
 謝飛	xie4 fei1
+謝麗	xie4 li4
+謝黨	xie4 dang3
 謠俗	yao2 su2
+謠曲	yao2 qu3
 謠諑	yao2 zhuo2
+謠諺	yao2 yan4
+謠風	yao2 feng1
 謦咳	qing4 hai1
 謫仙	zhe2 xian1
 謫守	zhe2 shou3
@@ -210463,6 +210638,7 @@ columns:
 謫貶	zhe2 bian3
 謬傳	miu4 chuan2
 謬妄	miu4 wang4
+謬悠	miu4 you1
 謬愛	miu4 ai4
 謬斯	miu4 si1
 謬獎	miu4 jiang3
@@ -232213,7 +232389,11 @@ columns:
 錠前	ding4 qian2
 錠劑	ding4 ji4
 錢串	qian2 chuan4
+錢乙	qian2 yi3
+錢佐	qian2 zuo3
 錢來	qian2 lai2
+錢俞	qian2 yu2
+錢信	qian2 xin4
 錢偉	qian2 wei3
 錢傑	qian2 jie2
 錢兒	qian2 er2
@@ -232307,6 +232487,7 @@ columns:
 錢票	qian2 piao4
 錢禧	qian2 xi1
 錢禧	qian2 xi3
+錢程	qian2 cheng2
 錢穀	qian2 gu3
 錢穆	qian2 mu4
 錢筒	qian2 tong3
@@ -232344,6 +232525,7 @@ columns:
 錢鈔	qian2 chao1
 錢錢	qian2 qian2
 錢鍾	qian2 zhong1
+錢鏐	qian2 liu2
 錢鐘	qian2 zhong1
 錢陌	qian2 mo4
 錢雯	qian2 wen2
@@ -232354,6 +232536,7 @@ columns:
 錢鼠	qian2 shu3
 錢龍	qian2 long2
 錦上	jin3 shang4
+錦匣	jin3 jia2	80%
 錦匣	jin3 xia2
 錦囊	jin3 nang2
 錦城	jin3 cheng2
@@ -232364,10 +232547,13 @@ columns:
 錦帛	jin3 bo2
 錦帳	jin3 zhang4
 錦帶	jin3 dai4
+錦悅	jin3 yue4
+錦投	jin3 tou2
 錦旅	jin3 lv3
 錦旗	jin3 qi2
 錦春	jin3 chun1
 錦書	jin3 shu1
+錦月	jin3 yue4
 錦木	jin3 mu4
 錦標	jin3 biao1
 錦樣	jin3 yang4
@@ -232380,6 +232566,7 @@ columns:
 錦濤	jin3 tao1
 錦濤	jin3 tao2
 錦牋	jin3 jian1
+錦玥	jin3 yue4
 錦瑋	jin3 wei3
 錦瑟	jin3 se4
 錦生	jin3 sheng1
@@ -232412,6 +232599,7 @@ columns:
 錦襖	jin3 ao3
 錦西	jin3 xi1
 錦言	jin3 yan2
+錦鈅	jin3 yue4
 錦陽	jin3 yang2
 錦雞	jin3 ji1
 錦霞	jin3 xia2
@@ -232448,17 +232636,31 @@ columns:
 錫伯	xi2 bo2
 錫克	xi2 ke4
 錫劇	xi2 ju4
+錫塞	xi2 sai1
+錫塞	xi2 sai4
+錫塞	xi2 se4
 錫壺	xi2 hu2
 錫山	xi2 shan1
+錫德	xi2 de2
 錫杯	xi2 bei1
 錫林	xi2 lin2
+錫條	xi2 tiao2
+錫業	xi2 ye4
+錫橋	xi2 qiao2
+錫爐	xi2 lu2
 錫瓦	xi2 wa3
+錫疫	xi2 yi4
 錫的	xi2 de5
 錫盟	xi2 meng2
+錫絲	xi2 si1
+錫線	xi2 xian4
 錫罐	xi2 guan4
+錫膏	xi2 gao1
+錫華	xi2 hua2
 錫蠟	xi2 la4
 錫鉛	xi2 qian1
 錫錠	xi2 ding4
+錫鼓	xi2 gu3
 錮漏	gu4 lou4
 錮疾	gu4 ji2
 錮蔽	gu4 bi4
@@ -233097,6 +233299,7 @@ columns:
 鏡光	jing4 guang1
 鏡內	jing4 nei4
 鏡前	jing4 qian2
+鏡匣	jing4 jia2	80%
 鏡匣	jing4 xia2
 鏡匾	jing4 bian3
 鏡台	jing4 tai2
@@ -285438,6 +285641,7 @@ columns:
 儀式中	yi2 shi4 zhong1
 儀式化	yi2 shi4 hua4
 儀式性	yi2 shi4 xing4
+儀式感	yi2 shi4 gan3
 儀征市	yi2 zheng1 shi4
 儀徵市	yi2 zheng1 shi4
 儀表台	yi2 biao3 tai2
@@ -288896,6 +289100,7 @@ columns:
 八面鋒	ba1 mian4 feng1
 八面風	ba1 mian4 feng1
 八面體	ba1 mian4 ti3
+八音匣	ba1 yin1 jia2	80%
 八音匣	ba1 yin1 xia2
 八音琴	ba1 yin1 qin2
 八音盒	ba1 yin1 he2
@@ -289833,6 +290038,7 @@ columns:
 兵役等	bing1 yi4 deng3
 兵役節	bing1 yi4 jie2
 兵役課	bing1 yi4 ke4
+兵書匣	bing1 shu1 jia2	80%
 兵書匣	bing1 shu1 xia2
 兵油子	bing1 you2 zi5
 兵法家	bing1 fa3 jia1
@@ -303830,6 +304036,8 @@ columns:
 口香糖	kou3 xiang1 tang2
 口鼻部	kou3 bi2 bu4
 口鼻長	kou3 bi2 chang2
+古一君	gu3 yi1 jun1
+古一君	gu3 yi4 jun1
 古丈縣	gu3 zhang4 xian4
 古三國	gu3 san1 guo2
 古三苗	gu3 san1 miao2
@@ -309300,6 +309508,7 @@ columns:
 吳國禎	wu2 guo2 zhen1
 吳國華	wu2 guo2 hua2
 吳國鑄	wu2 guo2 zhu4
+吳坪楓	wu2 ping2 feng1
 吳城鎮	wu2 cheng2 zhen4
 吳培中	wu2 pei2 zhong1
 吳基傳	wu2 ji1 chuan2
@@ -309474,6 +309683,7 @@ columns:
 吳建豪	wu2 jian4 hao2
 吳建飛	wu2 jian4 fei1
 吳式芬	wu2 shi4 fen1
+吳彥妮	wu2 yan4 ni2
 吳彥姝	wu2 yan4 shu1
 吳彥祖	wu2 yan4 zu3
 吳彩軍	wu2 cai3 jun1
@@ -309581,6 +309791,7 @@ columns:
 吳文賞	wu2 wen2 shang3
 吳斌慶	wu2 bin1 qing4
 吳新剛	wu2 xin1 gang1
+吳新宇	wu2 xin1 yu3
 吳新春	wu2 xin1 chun1
 吳新登	wu2 xin1 deng1
 吳方平	wu2 fang1 ping2
@@ -309926,6 +310137,7 @@ columns:
 吳美湖	wu2 mei3 hu2
 吳美燕	wu2 mei3 yan4
 吳美珩	wu2 mei3 heng2
+吳美琴	wu2 mei3 qin2
 吳美莉	wu2 mei3 li4
 吳翊博	wu2 yi4 bo2
 吳翥儒	wu2 zhu4 ru2
@@ -309971,6 +310183,7 @@ columns:
 吳芳嫺	wu2 fang1 xian2
 吳芹芹	wu2 qin2 qin2
 吳芽生	wu2 ya2 sheng1
+吳若希	wu2 ruo4 xi1
 吳若權	wu2 ruo4 quan2
 吳若甫	wu2 ruo4 fu3
 吳若甫	wu2 ruo4 pu3
@@ -321236,6 +321449,8 @@ columns:
 塞不塞	sai1 bu4 sai1
 塞克森	sai1 ke4 sen1
 塞勒姆	sai1 le4 mu3
+塞勒姆	sai4 le4 mu3
+塞勒姆	se4 le4 mu3
 塞勒斯	sai1 le4 si1
 塞勒斯	sai4 le4 si1
 塞勒斯	se4 le4 si1
@@ -321446,6 +321661,7 @@ columns:
 墨巴本	mo4 ba1 ben3
 墨斗魚	mo4 dou3 yu2
 墨杜薩	mo4 du4 sa4
+墨水匣	mo4 shui3 jia2	80%
 墨水匣	mo4 shui3 xia2
 墨水池	mo4 shui3 chi2
 墨水瓶	mo4 shui3 ping2
@@ -327467,6 +327683,7 @@ columns:
 太玄了	tai4 xuan2 le5
 太玄了	tai4 xuan2 liao3
 太玄經	tai4 xuan2 jing1
+太瓦級	tai4 wa3 ji2
 太甜了	tai4 tian2 le5
 太甜的	tai4 tian2 de5
 太田川	tai4 tian2 chuan1
@@ -331824,6 +332041,7 @@ columns:
 字帖兒	zi4 tie3 er5	80%
 字帖兒	zi4 tie4 er2
 字帖兒	zi4 tie4 er5	80%
+字幕匣	zi4 mu4 jia2	80%
 字幕匣	zi4 mu4 xia2
 字幕機	zi4 mu4 ji1
 字幕版	zi4 mu4 ban3
@@ -335724,6 +335942,7 @@ columns:
 寄上去	ji4 shang4 qu4
 寄不寄	ji4 bu2 ji4
 寄件人	ji4 jian4 ren2
+寄件匣	ji4 jian4 jia2	80%
 寄件匣	ji4 jian4 xia2
 寄件夾	ji4 jian4 jia1
 寄件夾	ji4 jian4 jia2
@@ -359066,6 +359285,7 @@ columns:
 慢回彈	man4 hui2 tan2
 慢城市	man4 cheng2 shi4
 慢壘隊	man4 lei3 dui4
+慢寫入	man4 xie3 ru4
 慢性期	man4 xing4 qi2
 慢性炎	man4 xing4 yan2
 慢性病	man4 xing4 bing4
@@ -372078,12 +372298,14 @@ columns:
 收不收	shou1 bu4 shou1
 收付款	shou1 fu4 kuan3
 收件人	shou1 jian4 ren2
+收件匣	shou1 jian4 jia2	80%
 收件匣	shou1 jian4 xia2
 收件夾	shou1 jian4 jia1
 收件夾	shou1 jian4 jia2
 收件箱	shou1 jian4 xiang1
 收你的	shou1 ni3 de5
 收信人	shou1 xin4 ren2
+收信匣	shou1 xin4 jia2	80%
 收信匣	shou1 xin4 xia2
 收信機	shou1 xin4 ji1
 收個尾	shou1 ge5 wei3
@@ -391835,6 +392057,7 @@ columns:
 柳影虹	liu3 ying3 hong2
 柳忠長	liu3 zhong1 chang2
 柳忠雲	liu3 zhong1 yun2
+柳思思	liu3 si1 si1
 柳惠敏	liu3 hui4 min3
 柳慧奇	liu3 hui4 qi2
 柳成奎	liu3 cheng2 kui2
@@ -417203,18 +417426,29 @@ columns:
 獲利者	huo4 li4 zhe3
 獲勝後	huo4 sheng4 hou4
 獲勝者	huo4 sheng4 zhe3
+獲厚利	huo4 hou4 li4
 獲嘉縣	huo4 jia1 xian4
+獲好評	huo4 hao3 ping2
+獲學士	huo4 xue2 shi4
 獲得了	huo4 de2 le5
 獲得四	huo4 de2 si4
 獲得比	huo4 de2 bi3
 獲得比	huo4 de5 bi3
+獲得較	huo4 de2 jiao4
+獲得較	huo4 de5 jiao4
+獲得高	huo4 de2 gao1
+獲得高	huo4 de5 gao1
+獲最佳	huo4 zui4 jia1
 獲獎人	huo4 jiang3 ren2
 獲獎數	huo4 jiang3 shu4
 獲獎率	huo4 jiang3 lv4
 獲獎者	huo4 jiang3 zhe3
 獲益者	huo4 yi4 zhe3
 獲美國	huo4 mei3 guo2
+獲薄利	huo4 bao2 li4
+獲薄利	huo4 bo2 li4
 獲評為	huo4 ping2 wei2
+獲贓款	huo4 zang1 kuan3
 獲選為	huo4 xuan3 wei2
 獲鹿鎮	huo4 lu4 zhen4
 獵兔犬	lie4 tu4 quan3
@@ -422929,6 +423163,7 @@ columns:
 田一郎	tian2 yi4 lang2
 田一龍	tian2 yi1 long2
 田一龍	tian2 yi4 long2
+田不禮	tian2 bu4 li3
 田世友	tian2 shi4 you3
 田中健	tian2 zhong1 jian4
 田中新	tian2 zhong1 xin1
@@ -422961,13 +423196,17 @@ columns:
 田兆運	tian2 zhao4 yun4
 田先生	tian2 xian1 sheng1
 田全才	tian2 quan2 cai2
+田力普	tian2 li4 pu3
 田厚威	tian2 hou4 wei1
 田原本	tian2 yuan2 ben3
 田原町	tian2 yuan2 ding1
 田原町	tian2 yuan2 ting3
+田友軍	tian2 you3 jun1
 田可真	tian2 ke3 zhen1
 田同耕	tian2 tong2 geng1
 田吾作	tian2 wu2 zuo4
+田和子	tian2 he2 zi3
+田和子	tian2 he2 zi5
 田啟文	tian2 qi3 wen2
 田國建	tian2 guo2 jian4
 田園化	tian2 yuan2 hua4
@@ -423051,8 +423290,10 @@ columns:
 田松慶	tian2 song1 qing4
 田林縣	tian2 lin2 xian4
 田桂丹	tian2 gui4 dan1
+田桂花	tian2 gui4 hua1
 田梓呈	tian2 zi3 cheng2
 田橋仔	tian2 qiao2 zai3
+田欣欣	tian2 xin1 xin1
 田歸農	tian2 gui1 nong2
 田永亮	tian2 yong3 liang4
 田永圻	tian2 yong3 qi2
@@ -423129,6 +423370,7 @@ columns:
 田野上	tian2 ye3 shang4
 田野浦	tian2 ye3 pu3
 田野裡	tian2 ye3 li3
+田長焯	tian2 chang2 zhuo2
 田陽縣	tian2 yang2 xian4
 田際雲	tian2 ji4 yun2
 田雞肉	tian2 ji1 rou4
@@ -423721,6 +423963,7 @@ columns:
 留什麼	liu2 she2 mo5	80%
 留什麼	liu2 shen2 me5
 留什麼	liu2 shen2 mo5	80%
+留仙裙	liu2 xian1 qun2
 留位置	liu2 wei4 zhi4
 留住我	liu2 zhu4 wo3
 留侯論	liu2 hou2 lun4
@@ -423766,6 +424009,8 @@ columns:
 留戀處	liu2 lian4 chu4
 留春令	liu2 chun1 ling4
 留案底	liu2 an4 di3
+留求子	liu2 qiu2 zi3
+留求子	liu2 qiu2 zi5
 留疤了	liu2 ba1 le5
 留疤了	liu2 ba1 liao3
 留痕跡	liu2 hen2 ji1
@@ -423798,6 +424043,7 @@ columns:
 留言欄	liu2 yan2 lan2
 留言版	liu2 yan2 ban3
 留言簿	liu2 yan2 bu4
+留訊息	liu2 xun4 xi2
 留記錄	liu2 ji4 lu4
 留話機	liu2 hua4 ji1
 留起來	liu2 qi3 lai2
@@ -424816,6 +425062,7 @@ columns:
 發令員	fa1 ling4 yuan2
 發令槍	fa1 ling4 qiang1
 發件人	fa1 jian4 ren2
+發件匣	fa1 jian4 jia2	80%
 發件匣	fa1 jian4 xia2
 發件箱	fa1 jian4 xiang1
 發佈了	fa1 bu4 le5
@@ -430917,6 +431164,7 @@ columns:
 碳沸騰	tan4 fei4 teng2
 碳減排	tan4 jian3 pai2
 碳碳鍵	tan4 tan4 jian4
+碳粉匣	tan4 fen3 jia2	80%
 碳粉匣	tan4 fen3 xia2
 碳素鋼	tan4 su4 gang1
 碳絲燈	tan4 si1 deng1
@@ -431350,7 +431598,18 @@ columns:
 祁先生	qi2 xian1 sheng1
 祁女士	qi2 nv3 shi4
 祁小姐	qi2 xiao3 jie3
+祁建斌	qi2 jian4 bin1
+祁彪佳	qi2 biao1 jia1
+祁彪清	qi2 biao1 qing1
+祁志誠	qi2 zhi4 cheng2
+祁曼塔	qi2 man4 ta3
 祁東縣	qi2 dong1 xian4
+祁清彪	qi2 qing1 biao1
+祁漫塔	qi2 man4 ta3
+祁秉忠	qi2 bing3 zhong1
+祁總鏢	qi2 zong3 biao1
+祁老三	qi2 lao3 san1
+祁老六	qi2 lao3 liu4
 祁連山	qi2 lian2 shan1
 祁連縣	qi2 lian2 xian4
 祁門縣	qi2 men2 xian4
@@ -431363,13 +431622,20 @@ columns:
 祈仙台	qi2 xian1 tai2
 祈仙臺	qi2 xian1 tai2
 祈使句	qi2 shi3 ju4
+祈使法	qi2 shi3 fa3
 祈年殿	qi2 nian2 dian4
+祈求者	qi2 qiu2 zhe3
+祈福黨	qi2 fu2 dang3
 祈禱團	qi2 dao3 tuan2
 祈禱室	qi2 dao3 shi4
 祈禱文	qi2 dao3 wen2
 祈禱者	qi2 dao3 zhe3
 祈禱著	qi2 dao3 zhe5
 祈連山	qi2 lian2 shan1
+祈錦鈅	qi2 jin3 yue4
+祈願室	qi2 yuan4 shi4
+祈願板	qi2 yuan4 ban3
+祈願牌	qi2 yuan4 pai2
 祐太郎	you4 tai4 lang2
 祕密地	mi4 mi4 de5
 祕密地	mi4 mi4 di4
@@ -468334,6 +468600,10 @@ columns:
 謙受益	qian1 shou4 yi4
 謙大爺	qian1 da4 ye2
 謙太郎	qian1 tai4 lang2
+謙恭地	qian1 gong1 de5
+謙恭地	qian1 gong1 di5	80%
+謙恭的	qian1 gong1 de5
+謙虛的	qian1 xu1 de5
 謙遜地	qian1 xun4 de5
 謙遜地	qian1 xun4 di5	80%
 謙遜的	qian1 xun4 de5
@@ -468373,12 +468643,18 @@ columns:
 講原則	jiang3 yuan2 ze2
 講古人	jiang3 gu3 ren2
 講台上	jiang3 tai2 shang4
+講咁易	jiang3 gan1 yi4
+講咁易	jiang3 gan5 yi4	80%
+講團結	jiang3 tuan2 jie2
 講大話	jiang3 da4 hua4
 講奉獻	jiang3 feng4 xian4
+講學廳	jiang3 xue2 ting1
 講學法	jiang3 xue2 fa2
+講學習	jiang3 xue2 xi2
 講實話	jiang3 shi2 hua4
 講師團	jiang3 shi1 tuan2
 講幹話	jiang3 gan4 hua4
+講座式	jiang3 zuo4 shi4
 講廢話	jiang3 fei4 hua4
 講得好	jiang3 de2 hao3
 講得好	jiang3 de5 hao3
@@ -468392,11 +468668,15 @@ columns:
 講政治	jiang3 zheng4 zhi4
 講故事	jiang3 gu4 shi4
 講效率	jiang3 xiao4 lv4
+講效益	jiang3 xiao4 yi4
+講數口	jiang3 shu4 kou3
 講文明	jiang3 wen2 ming2
 講條件	jiang3 tiao2 jian4
+講正氣	jiang3 zheng4 qi4
 講武堂	jiang3 wu3 tang2
 講法語	jiang3 fa3 yu3
 講清楚	jiang3 qing1 chu3
+講漏嘴	jiang3 lou4 zui3
 講演會	jiang3 yan3 hui4
 講演法	jiang3 yan3 fa3
 講演稿	jiang3 yan3 gao3
@@ -468417,12 +468697,16 @@ columns:
 講究的	jiang3 jiu1 de5
 講究的	jiang3 jiu4 de5
 講笑話	jiang3 xiao4 hua4
+講粗口	jiang3 cu1 kou3
 講經文	jiang3 jing1 wen2
+講義夾	jiang3 yi4 jia1
+講義夾	jiang3 yi4 jia2
 講義氣	jiang3 yi4 qi4
 講義費	jiang3 yi4 fei4
 講習所	jiang3 xi2 suo3
 講習會	jiang3 xi2 hui4
 講習班	jiang3 xi2 ban1
+講耶穌	jiang3 ye1 su1
 講臺上	jiang3 tai2 shang4
 講英語	jiang3 ying1 yu3
 講衛生	jiang3 wei4 sheng1
@@ -468431,28 +468715,36 @@ columns:
 講解了	jiang3 jie3 liao3
 講解員	jiang3 jie3 yuan2
 講解法	jiang3 jie3 fa3
+講解者	jiang3 jie3 zhe3
 講評人	jiang3 ping2 ren2
+講評官	jiang3 ping2 guan1
 講評法	jiang3 ping2 fa2
 講話中	jiang3 hua4 zhong1
 講話吧	jiang3 hua4 ba5
 講話啊	jiang3 hua4 a5
 講話稿	jiang3 hua4 gao3
 講話者	jiang3 hua4 zhe3
+講話聲	jiang3 hua4 sheng1
 講話著	jiang3 hua4 zhe5
 講誠信	jiang3 cheng2 xin4
+講課人	jiang3 ke4 ren2
+講課後	jiang3 ke4 hou4
 講課法	jiang3 ke4 fa2
+講課費	jiang3 ke4 fei4
 講談社	jiang3 tan2 she4
 講講話	jiang3 jiang3 hua4
 講講課	jiang3 jiang3 ke4
 講起來	jiang3 qi3 lai2
 講述了	jiang3 shu4 le5
 講述法	jiang3 shu4 fa3
+講述者	jiang3 shu4 zhe3
 講述著	jiang3 shu4 zhe5
 講這個	jiang3 zhe4 ge5
 講過了	jiang3 guo4 le5
 講過了	jiang3 guo4 liao3
 講過來	jiang3 guo4 lai2
 講過去	jiang3 guo4 qu4
+講道學	jiang3 dao4 xue2
 講道德	jiang3 dao4 de2
 講道理	jiang3 dao4 li3
 講道義	jiang3 dao4 yi4
@@ -468461,93 +468753,332 @@ columns:
 講錯話	jiang3 cuo4 hua4
 講閒話	jiang3 xian2 hua4
 講電話	jiang3 dian4 hua4
+謝七爺	xie4 qi1 ye2
+謝三哥	xie4 san1 ge1
 謝不謝	xie4 bu2 xie4
+謝世傑	xie4 shi4 jie2
+謝世平	xie4 shi4 ping2
+謝中博	xie4 zhong1 bo2
+謝中堂	xie4 zhong1 tang2
+謝丹陽	xie4 dan1 yang2
+謝之光	xie4 zhi1 guang1
 謝了啊	xie4 le5 a5
+謝了恩	xie4 le5 en1
+謝了恩	xie4 liao3 en1
 謝亞龍	xie4 ya3 long2
 謝什麼	xie4 she2 me5
 謝什麼	xie4 she2 mo5	80%
 謝什麼	xie4 shen2 me5
 謝什麼	xie4 shen2 mo5	80%
 謝仕淵	xie4 shi4 yuan1
+謝仕照	xie4 shi4 zhao4
+謝仲宣	xie4 zhong4 xuan1
+謝企華	xie4 qi4 hua2
+謝佐紅	xie4 zuo3 hong2
+謝佑卿	xie4 you4 qing1
+謝佩佩	xie4 pei4 pei4
+謝佳洋	xie4 jia1 yang2
 謝佳芬	xie4 jia1 fen1
 謝佳賢	xie4 jia1 xian2
 謝來發	xie4 lai2 fa1
 謝依霖	xie4 yi1 lin2
+謝俊奕	xie4 jun4 yi4
+謝俊敏	xie4 jun4 min3
+謝倩倩	xie4 qian4 qian4
+謝倫德	xie4 lun2 de2
 謝健才	xie4 jian4 cai2
+謝傑鎮	xie4 jie2 zhen4
+謝兄弟	xie4 xiong1 di4
+謝先帝	xie4 xian1 di4
 謝先生	xie4 xian1 sheng1
+謝光戰	xie4 guang1 zhan4
+謝克家	xie4 ke4 jia1
 謝克爾	xie4 ke4 er3
+謝全土	xie4 quan2 tu3
+謝公公	xie4 gong1 gong1
+謝公公	xie4 gong1 gong5	80%
 謝公屐	xie4 gong1 ji1
+謝再善	xie4 zai4 shan4
+謝切諾	xie4 qie1 nuo4
+謝切諾	xie4 qie4 nuo4
+謝列爾	xie4 lie4 er3
+謝利姆	xie4 li4 mu3
+謝利娟	xie4 li4 juan1
+謝力健	xie4 li4 jian4
+謝勒法	xie4 le4 fa3
+謝博翰	xie4 bo2 han4
+謝卡爾	xie4 ka3 er3
+謝卿材	xie4 qing1 cai2
+謝名權	xie4 ming2 quan2
 謝君豪	xie4 jun1 hao2
 謝和弦	xie4 he2 xian2
+謝哈布	xie4 ha1 bu4
 謝哲青	xie4 zhe2 qing1
 謝啟大	xie4 qi3 da4
 謝國城	xie4 guo2 cheng2
+謝國忠	xie4 guo2 zhong1
+謝國明	xie4 guo2 ming2
+謝國棟	xie4 guo2 dong4
 謝國楨	xie4 guo2 zhen1
+謝國祥	xie4 guo2 xiang2
+謝國禎	xie4 guo2 zhen1
+謝國良	xie4 guo2 liang2
+謝國虎	xie4 guo2 hu3
+謝國雄	xie4 guo2 xiong2
 謝在全	xie4 zai4 quan2
+謝多夫	xie4 duo1 fu1
+謝大人	xie4 da4 ren2
+謝大俠	xie4 da4 xia2
+謝大夫	xie4 da4 fu1
+謝大夫	xie4 dai4 fu1
+謝大夫	xie4 dai4 fu5	80%
+謝大帥	xie4 da4 shuai4
+謝大成	xie4 da4 cheng2
+謝大玉	xie4 da4 yu4
+謝天恩	xie4 tian1 en1
 謝天笑	xie4 tian1 xiao4
 謝天華	xie4 tian1 hua2
+謝太后	xie4 tai4 hou4
+謝夫萊	xie4 fu1 lai2
+謝夫隆	xie4 fu1 long2
+謝夷吾	xie4 yi2 wu2
 謝女士	xie4 nv3 shi4
+謝娘子	xie4 niang2 zi3
+謝娘子	xie4 niang2 zi5
 謝婉婷	xie4 wan3 ting2
+謝婉瑩	xie4 wan3 ying2
+謝婷婷	xie4 ting2 ting2
 謝媒錢	xie4 mei2 qian2
 謝子鋒	xie4 zi3 feng1
+謝子長	xie4 zi3 chang2
 謝孟叡	xie4 meng4 rui4
 謝宇威	xie4 yu3 wei1
 謝宇文	xie4 yu3 wen2
+謝安之	xie4 an1 zhi1
+謝安任	xie4 an1 ren4
+謝安兄	xie4 an1 xiong1
+謝安平	xie4 an1 ping2
 謝安琪	xie4 an1 qi2
+謝宗信	xie4 zong1 xin4
+謝宗宜	xie4 zong1 yi2
+謝家榮	xie4 jia1 rong2
+謝家樹	xie4 jia1 shu4
+謝家澤	xie4 jia1 ze2
+謝家灣	xie4 jia1 wan1
 謝家集	xie4 jia1 ji2
+謝家驤	xie4 jia1 xiang1
+謝家驥	xie4 jia1 ji4
+謝家麟	xie4 jia1 lin2
+謝富治	xie4 fu4 zhi4
 謝小姐	xie4 xiao3 jie3
+謝小康	xie4 xiao3 kang1
+謝小強	xie4 xiao3 qiang2
+謝小曼	xie4 xiao3 man4
+謝小桂	xie4 xiao3 gui4
+謝尚政	xie4 shang4 zheng4
+謝尚雲	xie4 shang4 yun2
+謝尼埃	xie4 ni2 ai1
+謝居士	xie4 ju1 shi4
+謝巡撫	xie4 xun2 fu3
 謝巧丹	xie4 qiao3 dan1
+謝巧志	xie4 qiao3 zhi4
+謝巴尼	xie4 ba1 ni2
+謝希德	xie4 xi1 de2
 謝師宴	xie4 shi1 yan4
+謝師父	xie4 shi1 fu4
 謝幕戰	xie4 mu4 zhan4
+謝庚耀	xie4 geng1 yao4
+謝庚耀	xie4 geng1 yue4
+謝康樂	xie4 kang1 le4
+謝康生	xie4 kang1 sheng1
 謝廣坤	xie4 guang3 kun1
+謝建強	xie4 jian4 qiang2
+謝建新	xie4 jian4 xin1
+謝建東	xie4 jian4 dong1
+謝弗勒	xie4 fu2 le4
 謝彩雲	xie4 cai3 yun2
+謝德曼	xie4 de2 man4
+謝德林	xie4 de2 lin2
 謝志偉	xie4 zhi4 wei3
+謝志光	xie4 zhi4 guang1
+謝志峰	xie4 zhi4 feng1
+謝忠棠	xie4 zhong1 tang2
 謝念祖	xie4 nian4 zu3
 謝惠連	xie4 hui4 lian2
+謝愛光	xie4 ai4 guang1
+謝愛芳	xie4 ai4 fang1
+謝慧敏	xie4 hui4 min3
+謝應芳	xie4 ying1 fang1
+謝應芳	xie4 ying4 fang1
 謝承偉	xie4 cheng2 wei3
 謝拉格	xie4 la1 ge2
+謝拉特	xie4 la1 te4
+謝振華	xie4 zhen4 hua2
+謝政委	xie4 zheng4 wei3
 謝政廷	xie4 zheng4 ting2
+謝敏亞	xie4 min3 ya3
+謝敏亞	xie4 min3 ya4
+謝敏富	xie4 min3 fu4
 謝敏男	xie4 min3 nan2
+謝敏華	xie4 min3 hua2
+謝文娟	xie4 wen2 juan1
+謝文州	xie4 wen2 zhou1
 謝文東	xie4 wen2 dong1
 謝文雅	xie4 wen2 ya3
+謝文龍	xie4 wen2 long2
+謝新林	xie4 xin1 lin2
+謝方立	xie4 fang1 li4
+謝方芳	xie4 fang1 fang1
+謝日安	xie4 ri4 an1
+謝旭人	xie4 xu4 ren2
+謝旭峰	xie4 xu4 feng1
+謝昀杉	xie4 yun2 shan1
+謝昌紅	xie4 chang1 hong2
+謝明剛	xie4 ming2 gang1
+謝明斯	xie4 ming2 si1
+謝明遠	xie4 ming2 yuan3
+謝春華	xie4 chun1 hua2
 謝晉元	xie4 jin4 yuan2
+謝普蘇	xie4 pu3 su1
+謝景新	xie4 jing3 xin1
+謝智剛	xie4 zhi4 gang1
 謝曉亮	xie4 xiao3 liang4
+謝曉峰	xie4 xiao3 feng1
+謝曉東	xie4 xiao3 dong1
+謝曉燕	xie4 xiao3 yan4
+謝月元	xie4 yue4 yuan2
+謝月恩	xie4 yue4 en1
+謝月珍	xie4 yue4 zhen1
 謝有才	xie4 you3 cai2
 謝杏芳	xie4 xing4 fang1
+謝杭生	xie4 hang2 sheng1
+謝杰鎮	xie4 jie2 zhen4
+謝東娜	xie4 dong1 na4
+謝東村	xie4 dong1 cun1
 謝東笑	xie4 dong1 xiao4
 謝東閔	xie4 dong1 min3
 謝枋得	xie4 fang1 de2
+謝林漢	xie4 lin2 han4
+謝柳芳	xie4 liu3 fang1
 謝森中	xie4 sen1 zhong1
+謝樹仁	xie4 shu4 ren2
 謝欣穎	xie4 xin1 ying3
+謝毓春	xie4 yu4 chun1
+謝永祥	xie4 yong3 xiang2
+謝永艷	xie4 yong3 yan4
+謝永豔	xie4 yong3 yan4
+謝汝強	xie4 ru3 qiang2
+謝池春	xie4 chi2 chun1
+謝法王	xie4 fa3 wang2
 謝浛露	xie4 han2 lu4
+謝海波	xie4 hai3 bo1
+謝海波	xie4 hai3 po1
+謝海霞	xie4 hai3 xia2
+謝淑琴	xie4 shu1 qin2
+謝淑琴	xie4 shu2 qin2
 謝淑薇	xie4 shu1 wei1
 謝淑薇	xie4 shu1 wei2
 謝淑薇	xie4 shu2 wei1
 謝淑薇	xie4 shu2 wei2
 謝添天	xie4 tian1 tian1
+謝清志	xie4 qing1 zhi4
+謝清齋	xie4 qing1 zhai1
+謝潑德	xie4 po1 de2
+謝無忌	xie4 wu2 ji4
+謝煙客	xie4 yan1 ke4
+謝煜成	xie4 yu4 cheng2
+謝燕輝	xie4 yan4 hui1
+謝爾久	xie4 er3 jiu3
+謝爾伍	xie4 er3 wu3
+謝爾博	xie4 er3 bo2
 謝爾曼	xie4 er3 man4
+謝爾瓦	xie4 er3 wa3
+謝爾茲	xie4 er3 ci2
+謝爾茲	xie4 er3 zi1
+謝爾賓	xie4 er3 bin1
 謝爾頓	xie4 er3 dun4
+謝玉堂	xie4 yu4 tang2
+謝玉芳	xie4 yu4 fang1
+謝玉華	xie4 yu4 hua2
+謝玉霜	xie4 yu4 shuang1
+謝王爺	xie4 wang2 ye2
 謝玲玲	xie4 ling2 ling2
+謝瑞麟	xie4 rui4 lin2
 謝瑩瑩	xie4 ying2 ying2
+謝瓦萊	xie4 wa3 lai2
+謝甫琴	xie4 fu3 qin2
+謝甫琴	xie4 pu3 qin2
 謝發德	xie4 fa1 de2
+謝百三	xie4 bai3 san1
+謝皇恩	xie4 huang2 en1
+謝皮利	xie4 pi2 li4
+謝皮諾	xie4 pi2 nuo4
 謝盈萱	xie4 ying2 xuan1
+謝益斌	xie4 yi4 bin1
+謝益軍	xie4 yi4 jun1
+謝碧瑩	xie4 bi4 ying2
+謝碧芳	xie4 bi4 fang1
 謝祖武	xie4 zu3 wu3
+謝祖良	xie4 zu3 liang2
+謝禎祥	xie4 zhen1 xiang2
+謝福娘	xie4 fu2 niang2
 謝福松	xie4 fu2 song1
+謝福疇	xie4 fu2 chou2
+謝禮奇	xie4 li3 qi2
+謝禮斌	xie4 li3 bin1
+謝禮金	xie4 li3 jin1
+謝秀蓮	xie4 xiu4 lian2
+謝秋思	xie4 qiu1 si1
 謝秋華	xie4 qiu1 hua2
+謝秋蓮	xie4 qiu1 lian2
+謝穎穎	xie4 ying3 ying3
+謝米亞	xie4 mi3 ya3
+謝米亞	xie4 mi3 ya4
+謝米列	xie4 mi3 lie4
+謝紅傑	xie4 hong2 jie2
+謝紅喬	xie4 hong2 qiao2
+謝紅娟	xie4 hong2 juan1
+謝素娟	xie4 su4 juan1
+謝素平	xie4 su4 ping2
 謝絕了	xie4 jue2 le5
 謝絕了	xie4 jue2 liao3
+謝維揚	xie4 wei2 yang2
+謝羅夫	xie4 luo2 fu1
+謝美華	xie4 mei3 hua2
+謝義炳	xie4 yi4 bing3
+謝翊毅	xie4 yi4 yi4
 謝翔雅	xie4 xiang2 ya3
+謝翠萍	xie4 cui4 ping2
+謝老爺	xie4 lao3 ye2
 謝老闆	xie4 lao3 ban3
 謝耳朵	xie4 er3 duo1	80%
 謝耳朵	xie4 er3 duo3
 謝耳朵	xie4 er3 duo5	80%
+謝耶夫	xie4 ye1 fu1
+謝耶夫	xie4 ye2 fu1
+謝聯輝	xie4 lian2 hui1
 謝聰敏	xie4 cong1 min3
+謝肇淛	xie4 zhao4 zhe4
 謝肉祭	xie4 rou4 ji4
 謝肉節	xie4 rou4 jie2
+謝興國	xie4 xing1 guo2
+謝良佐	xie4 liang2 zuo3
+謝良輔	xie4 liang2 fu3
+謝艷艷	xie4 yan4 yan4
+謝花蘭	xie4 hua1 lan2
+謝芳燁	xie4 fang1 ye4
+謝苗諾	xie4 miao2 nuo4
+謝若萍	xie4 ruo4 ping2
 謝莉婷	xie4 li4 ting2
 謝莉斯	xie4 li4 si1
+謝莉曼	xie4 li4 man4
+謝莎莎	xie4 sha1 sha1
+謝莫林	xie4 mo4 lin2
+謝菊香	xie4 ju2 xiang1
+謝華兵	xie4 hua2 bing1
 謝華安	xie4 hua2 an1
 謝菲聯	xie4 fei1 lian2
+謝萬宏	xie4 wan4 hong2
 謝葉配	xie4 ye4 pei4
 謝蘇葉	xie4 su1 ye4
 謝蘇配	xie4 su1 pei4
@@ -468570,7 +469101,17 @@ columns:
 謝謝妳	xie4 xie5 ni3	80%
 謝謝您	xie4 xie4 nin2
 謝謝您	xie4 xie5 nin2	80%
+謝豔豔	xie4 yan4 yan4
+謝貝利	xie4 bei4 li4
+謝賈耶	xie4 jia3 ye1
+謝賈耶	xie4 jia3 ye2
+謝赫山	xie4 he4 shan1
+謝辰生	xie4 chen2 sheng1
+謝迪赫	xie4 di2 he4
+謝迪霞	xie4 di2 xia2
 謝通門	xie4 tong1 men2
+謝過恩	xie4 guo4 en1
+謝遐齡	xie4 xia2 ling2
 謝道韞	xie4 dao4 yun4
 謝采妘	xie4 cai3 yun2
 謝里丹	xie4 li3 dan1
@@ -468578,23 +469119,42 @@ columns:
 謝里姆	xie4 li3 mu3
 謝里曼	xie4 li3 man4
 謝里登	xie4 li3 deng1
+謝金德	xie4 jin1 de2
 謝金燕	xie4 jin1 yan4
+謝金祥	xie4 jin1 xiang2
+謝金虎	xie4 jin1 hu3
 謝銘佑	xie4 ming2 you4
 謝銘儒	xie4 ming2 ru2
 謝鐵驪	xie4 tie3 li2
 謝長亨	xie4 chang2 heng1
+謝雅雯	xie4 ya3 wen2
 謝雨欣	xie4 yu3 xin1
 謝雨迅	xie4 yu3 xun4
+謝雪橋	xie4 xue3 qiao2
+謝雪玉	xie4 xue3 yu4
+謝雪軍	xie4 xue3 jun1
 謝霆峰	xie4 ting2 feng1
 謝霆鋒	xie4 ting2 feng1
 謝震廷	xie4 zhen4 ting2
 謝震業	xie4 zhen4 ye4
 謝震武	xie4 zhen4 wu3
 謝靈運	xie4 ling2 yun4
+謝靈頓	xie4 ling2 dun4
+謝青青	xie4 qing1 qing1
+謝靜玉	xie4 jing4 yu4
 謝頂女	xie4 ding3 nv3
 謝頂男	xie4 ding3 nan2
+謝順吉	xie4 shun4 ji2
 謝順福	xie4 shun4 fu2
+謝顯棠	xie4 xian3 tang2
+謝首輔	xie4 shou3 fu3
+謝香如	xie4 xiang1 ru2
+謝香齋	xie4 xiang1 zhai1
+謝鳳先	xie4 feng4 xian1
+謝麗娟	xie4 li4 juan1
+謝麗英	xie4 li4 ying1
 謝麗金	xie4 li4 jin1
+謝黎明	xie4 li2 ming2
 謬讚了	miu4 zan4 le5
 謬讚了	miu4 zan4 liao3
 謹代表	jin3 dai4 biao3
@@ -489493,65 +490053,222 @@ columns:
 錘骨柄	chui2 gu3 bing4
 錚錚然	zheng1 zheng1 ran2
 錚錚響	zheng1 zheng1 xiang3
+錠子油	ding4 zi3 you2
+錠子油	ding4 zi5 you2
 錢七虎	qian2 qi1 hu3
 錢不多	qian2 bu4 duo1
 錢丟了	qian2 diu1 le5
+錢丹奕	qian2 dan1 yi4
+錢丹穎	qian2 dan1 ying3
+錢之利	qian2 zhi1 li4
+錢之江	qian2 zhi1 jiang1
+錢二敗	qian2 er4 bai4
+錢二萍	qian2 er4 ping2
+錢亞娟	qian2 ya3 juan1
+錢亞娟	qian2 ya4 juan1
+錢亞芬	qian2 ya3 fen1
+錢亞芬	qian2 ya4 fen1
+錢仁康	qian2 ren2 kang1
+錢以文	qian2 yi3 wen2
+錢仲聯	qian2 zhong4 lian2
 錢伯斯	qian2 bo2 si1
+錢伯海	qian2 bo2 hai3
+錢佳樂	qian2 jia1 le4
+錢佳燕	qian2 jia1 yan4
 錢來也	qian2 lai2 ye3
+錢俊瑞	qian2 jun4 rui4
+錢俞安	qian2 yu2 an1
+錢信忠	qian2 xin4 zhong1
+錢倩瑜	qian2 qian4 yu2
+錢偉偉	qian2 wei3 wei3
+錢偉鋒	qian2 wei3 feng1
 錢偉長	qian2 wei3 chang2
+錢兆永	qian2 zhao4 yong3
 錢先生	qian2 xian1 sheng1
+錢光呂	qian2 guang1 lv3
 錢兒癬	qian2 er2 xian3
 錢兒癬	qian2 er2 xuan3	3%
 錢兒癬	qian2 er5 xian3	80%
 錢兒癬	qian2 er5 xuan3	3%
+錢全空	qian2 quan2 kong1
 錢其琛	qian2 qi2 chen1
+錢勇夫	qian2 yong3 fu1
+錢勝文	qian2 sheng4 wen2
 錢包裡	qian2 bao1 li3
+錢匣子	qian2 jia2 zi5	80%
+錢匣子	qian2 xia2 zi5
 錢千里	qian2 qian1 li3
+錢卓君	qian2 zhuo2 jun1
+錢南揚	qian2 nan2 yang2
+錢友榮	qian2 you3 rong2
+錢取利	qian2 qu3 li4
+錢吉成	qian2 ji2 cheng2
+錢嘉樂	qian2 jia1 le4
+錢嘉煒	qian2 jia1 wei3
+錢四弟	qian2 si4 di4
 錢基博	qian2 ji1 bo2
+錢塘君	qian2 tang2 jun1
 錢塘江	qian2 tang2 jiang1
 錢塘潮	qian2 tang2 chao2
+錢塞勒	qian2 sai1 le4
+錢塞勒	qian2 sai4 le4
+錢塞勒	qian2 se4 le4
 錢壯飛	qian2 zhuang4 fei1
 錢多了	qian2 duo1 le5
 錢多了	qian2 duo1 liao3
 錢多多	qian2 duo1 duo1
+錢夢丹	qian2 meng4 dan1
 錢大昕	qian2 da4 xin1
 錢大昭	qian2 da4 zhao1
+錢大鈞	qian2 da4 jun1
 錢天一	qian2 tian1 yi1
 錢太多	qian2 tai4 duo1
+錢奇峰	qian2 qi2 feng1
 錢女士	qian2 nv3 shi4
+錢子瓘	qian2 zi3 guan4
 錢學森	qian2 xue2 sen1
+錢學禮	qian2 xue2 li3
 錢宇平	qian2 yu3 ping2
+錢安安	qian2 an1 an1
+錢官鑄	qian2 guan1 zhu4
+錢家修	qian2 jia1 xiu1
+錢家峪	qian2 jia1 yu4
 錢家才	qian2 jia1 cai2
+錢家樂	qian2 jia1 le4
+錢實甫	qian2 shi2 fu3
+錢實甫	qian2 shi2 pu3
 錢小姐	qian2 xiao3 jie3
+錢小星	qian2 xiao3 xing1
+錢小蘭	qian2 xiao3 lan2
+錢小豪	qian2 xiao3 hao2
+錢岳林	qian2 yue4 lin2
+錢嶽林	qian2 yue4 lin2
+錢希鈞	qian2 xi1 jun1
 錢帥君	qian2 shuai4 jun1
 錢幣司	qian2 bi4 si1
 錢幽蘭	qian2 you1 lan2
+錢康寧	qian2 kang1 ning2
+錢建良	qian2 jian4 liang2
+錢建萍	qian2 jian4 ping2
+錢弘佐	qian2 hong2 zuo3
+錢弘倧	qian2 hong2 zong1
+錢彥吉	qian2 yan4 ji2
+錢彬彬	qian2 bin1 bin1
 錢德勒	qian2 de2 le4
+錢德強	qian2 de2 qiang2
+錢德拉	qian2 de2 la1
+錢德洪	qian2 de2 hong2
+錢志節	qian2 zhi4 jie2
+錢忠東	qian2 zhong1 dong1
 錢念葉	qian2 nian4 ye4
+錢思亮	qian2 si1 liang4
+錢思敏	qian2 si1 min3
+錢思易	qian2 si1 yi4
+錢思滔	qian2 si1 tao1
+錢惠倩	qian2 hui4 qian4
+錢慧安	qian2 hui4 an1
+錢慧潔	qian2 hui4 jie2
+錢成國	qian2 cheng2 guo2
+錢振波	qian2 zhen4 bo1
+錢振波	qian2 zhen4 po1
+錢振鵬	qian2 zhen4 peng2
 錢掌櫃	qian2 zhang3 gui4
+錢敏康	qian2 min3 kang1
+錢文星	qian2 wen2 xing1
+錢文燕	qian2 wen2 yan4
+錢文祺	qian2 wen2 qi2
+錢斌娟	qian2 bin1 juan1
+錢斌新	qian2 bin1 xin1
+錢昌照	qian2 chang1 zhao4
+錢春弦	qian2 chun1 xian2
+錢晉卿	qian2 jin4 qing1
+錢曉亮	qian2 xiao3 liang4
+錢曉明	qian2 xiao3 ming2
+錢曉棠	qian2 xiao3 tang2
+錢曉琰	qian2 xiao3 yan3
+錢曉艷	qian2 xiao3 yan4
+錢曉薇	qian2 xiao3 wei1
+錢曉薇	qian2 xiao3 wei2
+錢曉虎	qian2 xiao3 hu3
+錢曉豔	qian2 xiao3 yan4
+錢曉鳴	qian2 xiao3 ming2
 錢曼華	qian2 man4 hua2
+錢月紅	qian2 yue4 hong2
+錢月芳	qian2 yue4 fang1
+錢松岩	qian2 song1 yan2
+錢松平	qian2 song1 ping2
 錢板兒	qian2 ban3 er2
 錢板兒	qian2 ban3 er5	80%
+錢柏青	qian2 bo2 qing1
+錢椿健	qian2 chun1 jian4
+錢正倫	qian2 zheng4 lun2
+錢正英	qian2 zheng4 ying1
 錢永健	qian2 yong3 jian4
+錢永平	qian2 yong3 ping2
+錢永昌	qian2 yong3 chang1
+錢江潮	qian2 jiang1 chao2
+錢法堂	qian2 fa3 tang2
+錢洪磊	qian2 hong2 lei3
+錢淑儀	qian2 shu1 yi2
+錢淑儀	qian2 shu2 yi2
 錢滾錢	qian2 gun3 qian2
 錢玄同	qian2 xuan2 tong2
+錢玉進	qian2 yu4 jin4
 錢理群	qian2 li3 qun2
+錢生亮	qian2 sheng1 liang4
+錢皇后	qian2 huang2 hou4
+錢益豐	qian2 yi4 feng1
+錢真真	qian2 zhen1 zhen1
+錢眼兒	qian2 yan3 er2
+錢眼兒	qian2 yan3 er5	80%
+錢眾仲	qian2 zhong4 zhong4
+錢秀嫻	qian2 xiu4 xian2
+錢秀玲	qian2 xiu4 ling2
+錢紅雲	qian2 hong2 yun2
+錢純羚	qian2 chun2 ling2
+錢美華	qian2 mei3 hua2
+錢老兒	qian2 lao3 er2
+錢老兒	qian2 lao3 er5	80%
+錢老本	qian2 lao3 ben3
+錢老爺	qian2 lao3 ye2
+錢艷青	qian2 yan4 qing1
+錢莉燕	qian2 li4 yan4
+錢菊香	qian2 ju2 xiang1
 錢萌生	qian2 meng2 sheng1
+錢蓉吉	qian2 rong2 ji2
+錢蓉輝	qian2 rong2 hui1
 錢薇娟	qian2 wei1 juan1
 錢薇娟	qian2 wei2 juan1
+錢衛國	qian2 wei4 guo2
+錢衛民	qian2 wei4 min2
 錢袋子	qian2 dai4 zi5
+錢裕芳	qian2 yu4 fang1
+錢謙吾	qian2 qian1 wu2
 錢謙益	qian2 qian1 yi4
+錢豔青	qian2 yan4 qing1
 錢貝妮	qian2 bei4 ni2
+錢道人	qian2 dao4 ren2
+錢達爾	qian2 da2 er3
+錢金福	qian2 jin1 fu2
+錢金花	qian2 jin1 hua1
 錢鍾書	qian2 zhong1 shu1
 錢鐘書	qian2 zhong1 shu1
 錢雁秋	qian2 yan4 qiu1
+錢雅芬	qian2 ya3 fen1
 錢難賺	qian2 nan2 zhuan4
+錢雲晨	qian2 yun2 chen2
+錢青健	qian2 qing1 jian4
+錢青青	qian2 qing1 qing1
 錢韋成	qian2 wei2 cheng2
 錢韋成	qian2 wei3 cheng2	80%
 錢韋杉	qian2 wei2 shan1
 錢韋杉	qian2 wei3 shan1	80%
+錢順堂	qian2 shun4 tang2
 錢飛了	qian2 fei1 le5
+錢麗娟	qian2 li4 juan1
+錢麗燕	qian2 li4 yan4
 錢龍宴	qian2 long2 yan4
+錢龍錫	qian2 long2 xi2
 錦囊詩	jin3 nang2 shi1
 錦城鎮	jin3 cheng2 zhen4
 錦套頭	jin3 tao4 tou2
@@ -506694,6 +507411,7 @@ columns:
 骨架子	gu3 jia4 zi5
 骨查臉	gu3 cha2 lian3
 骨槽風	gu3 cao2 feng1
+骨殖匣	gu3 zhi2 jia2	80%
 骨殖匣	gu3 zhi2 xia2
 骨水泥	gu3 shui3 ni2
 骨溜溜	gu3 liu1 liu1
@@ -541897,6 +542615,7 @@ columns:
 儀式之刃	yi2 shi4 zhi1 ren4
 儀態萬千	yi2 tai4 wan4 qian1
 儀態萬方	yi2 tai4 wan4 fang1
+儀祭海袍	yi2 ji4 hai3 pao2
 儀表儀器	yi2 biao3 yi2 qi4
 儀表出眾	yi2 biao3 chu1 zhong4
 儀表堂堂	yi2 biao3 tang2 tang2
@@ -541906,6 +542625,8 @@ columns:
 儀錶儀器	yi2 biao3 yi2 qi4
 儀錶誤差	yi2 biao3 wu4 cha1
 儀錶閥門	yi2 biao3 fa2 men2
+儀靜體閑	yi2 jing4 ti3 xian2
+儀靜體閒	yi2 jing4 ti3 xian2
 儂本多情	nong2 ben3 duo1 qing2
 億中國人	yi4 zhong1 guo2 ren2
 億兆一心	yi4 zhao4 yi1 xin1
@@ -553595,6 +554316,7 @@ columns:
 匡時濟世	kuang1 shi2 ji4 shi4
 匡時濟俗	kuang1 shi2 ji4 su2
 匡濟之才	kuang1 ji4 zhi1 cai2
+匣裡龍吟	jia2 li3 long2 yin2	80%
 匣裡龍吟	xia2 li3 long2 yin2
 匪夷所思	fei3 yi2 suo3 si1
 匪徒集團	fei3 tu2 ji2 tuan2
@@ -558101,6 +558823,8 @@ columns:
 古代漢語	gu3 dai4 han4 yu3
 古代王者	gu3 dai4 wang2 zhe3
 古代社會	gu3 dai4 she4 hui4
+古代遺跡	gu3 dai4 yi2 ji1
+古代遺蹟	gu3 dai4 yi2 ji1
 古來有之	gu3 lai2 you3 zhi1
 古傑拉爾	gu3 jie2 la1 er3
 古元古代	gu3 yuan2 gu3 dai4
@@ -560860,6 +561584,7 @@ columns:
 同性戀者	tong2 xing4 lian4 zhe3
 同性相斥	tong2 xing4 xiang1 chi4
 同情共感	tong2 qing2 gong4 gan3
+同惡共濟	tong2 e4 gong4 ji4
 同惡相黨	tong2 e4 xiang1 dang3
 同意調劑	tong2 yi4 tiao2 ji4
 同態復仇	tong2 tai4 fu4 chou2
@@ -576157,6 +576882,7 @@ columns:
 太帥了吧	tai4 shuai4 liao3 ba5
 太師交椅	tai4 shi1 jiao1 yi3
 太常博士	tai4 chang2 bo2 shi4
+太常寺街	tai4 chang2 si4 jie1
 太常見了	tai4 chang2 jian4 le5
 太常見了	tai4 chang2 jian4 liao3
 太平世界	tai4 ping2 shi4 jie4
@@ -648395,8 +649121,12 @@ columns:
 獲判無罪	huo4 pan4 wu2 zui4
 獲利倍蓰	huo4 li4 bei4 xi3
 獲利回吐	huo4 li4 hui2 tu3
+獲利指數	huo4 li4 zhi3 shu4
 獲利能力	huo4 li4 neng2 li4
+獲利頗巨	huo4 li4 po1 ju4
+獲利頗巨	huo4 li4 po3 ju4
 獲匪其醜	huo4 fei3 qi2 chou3
+獲取信息	huo4 qu3 xin4 xi2
 獲取利潤	huo4 qu3 li4 run4
 獲取圖片	huo4 qu3 tu2 pian4
 獲取數據	huo4 qu3 shu4 ju4
@@ -648404,22 +649134,36 @@ columns:
 獲取方式	huo4 qu3 fang1 shi4
 獲取時間	huo4 qu3 shi2 jian1
 獲取知識	huo4 qu3 zhi1 shi4
+獲取紅利	huo4 qu3 hong2 li4
 獲取路徑	huo4 qu3 lu4 jing4
 獲取過程	huo4 qu3 guo4 cheng2
 獲得冠軍	huo4 de2 guan4 jun1
 獲得利潤	huo4 de2 li4 run4
 獲得四壞	huo4 de2 si4 huai4
 獲得國家	huo4 de2 guo2 jia1
+獲得大量	huo4 de2 da4 liang4
+獲得大量	huo4 de5 da4 liang4
 獲得好評	huo4 de2 hao3 ping2
 獲得學位	huo4 de2 xue2 wei4
 獲得專利	huo4 de2 zhuan1 li4
 獲得幫助	huo4 de2 bang1 zhu4
+獲得性狀	huo4 de2 xing4 zhuang4
+獲得性狀	huo4 de5 xing4 zhuang4
 獲得成功	huo4 de2 cheng2 gong1
+獲得抗性	huo4 de2 kang4 xing4
+獲得抗性	huo4 de5 kang4 xing4
 獲得新生	huo4 de2 xin1 sheng1
 獲得方式	huo4 de2 fang1 shi4
 獲得更多	huo4 de2 geng4 duo1
+獲得最佳	huo4 de2 zui4 jia1
+獲得最佳	huo4 de5 zui4 jia1
+獲得理想	huo4 de2 li3 xiang3
+獲得理想	huo4 de5 li3 xiang3
 獲得經驗	huo4 de2 jing1 yan4
+獲得自己	huo4 de2 zi4 ji3
+獲得自己	huo4 de5 zi4 ji3
 獲得金牌	huo4 de2 jin1 pai2
+獲授權人	huo4 shou4 quan2 ren2
 獲暴利者	huo4 bao4 li4 zhe3
 獲獎作品	huo4 jiang3 zuo4 pin3
 獲獎名單	huo4 jiang3 ming2 dan1
@@ -648431,6 +649175,8 @@ columns:
 獲益匪淺	huo4 yi4 fei3 qian3
 獲益良多	huo4 yi4 liang2 duo1
 獲諾貝爾	huo4 nuo4 bei4 er3
+獲隴望蜀	huo4 long3 wang4 shu3
+獲雋公車	huo4 jun4 gong1 che1
 獵人傳奇	lie4 ren2 chuan2 qi2
 獵人印記	lie4 ren2 yin4 ji4
 獵人手鐲	lie4 ren2 shou3 zhuo2
@@ -652728,6 +653474,7 @@ columns:
 留中不發	liu2 zhong1 bu4 fa1
 留了下來	liu2 le5 xia4 lai2
 留人不住	liu2 ren2 bu2 zhu4
+留仙裙折	liu2 xian1 qun2 zhe2
 留低鎖匙	liu2 di1 suo3 shi2	80%
 留低鎖匙	liu2 di1 suo3 shi3	80%
 留低鎖匙	liu2 di1 suo3 shi5
@@ -660219,7 +660966,14 @@ columns:
 祈晴禱雨	qi2 qing2 dao3 yu3
 祈求平安	qi2 qiu2 ping2 an1
 祈福禳災	qi2 fu2 rang2 zai1
+祈福迎祥	qi2 fu2 ying2 xiang2
 祈福酬神	qi2 fu2 chou2 shen2
+祈福項鍊	qi2 fu2 xiang4 lian4
+祈禱之刃	qi2 dao3 zhi1 ren4
+祈禱之戒	qi2 dao3 zhi1 jie4
+祈禱之靴	qi2 dao3 zhi1 xue1
+祈禱祕笈	qi2 dao3 mi4 ji2
+祈禱秘笈	qi2 dao3 mi4 ji2
 祈風禱雨	qi2 feng1 dao3 yu3
 祐德高中	you4 de2 gao1 zhong1
 祕密交易	mi4 mi4 jiao1 yi4
@@ -680364,6 +681118,7 @@ columns:
 苞苴賄賂	bao1 ju1 hui4 lu4
 苞苴賄賂	bao1 ju1 hui4 luo4	80%
 苞茅不貢	bao1 mao2 bu2 gong4
+苟且之心	gou3 qie3 zhi1 xin1
 苟且偷安	gou3 qie3 tou1 an1
 苟且偷生	gou3 qie3 tou1 sheng1
 苟全性命	gou3 quan2 xing4 ming4
@@ -691658,6 +692413,7 @@ columns:
 謙謙君子	qian1 qian1 jun1 zi3
 謙遜下士	qian1 xun4 xia4 shi4
 謙遜有禮	qian1 xun4 you3 li3
+講三講四	jiang3 san1 jiang3 si4
 講不出來	jiang3 bu4 chu1 lai2
 講不出口	jiang3 bu4 chu1 kou3
 講不出話	jiang3 bu4 chu1 hua4
@@ -691669,27 +692425,55 @@ columns:
 講信修睦	jiang3 xin4 xiu1 mu4
 講古論今	jiang3 gu3 lun4 jin1
 講唱文學	jiang3 chang4 wen2 xue2
+講師職位	jiang3 shi1 zhi2 wei4
+講是說非	jiang3 shi4 shuo1 fei1
 講普通話	jiang3 pu3 tong1 hua4
+講求實效	jiang3 qiu2 shi2 xiao4
 講究效率	jiang3 jiu1 xiao4 lv4
 講究效率	jiang3 jiu4 xiao4 lv4
+講究文明	jiang3 jiu1 wen2 ming2
+講究文明	jiang3 jiu4 wen2 ming2
 講究方法	jiang3 jiu1 fang1 fa3
 講究方法	jiang3 jiu4 fang1 fa3
+講究禮貌	jiang3 jiu1 li3 mao4
+講究禮貌	jiang3 jiu4 li3 mao4
 講究衛生	jiang3 jiu1 wei4 sheng1
 講究衛生	jiang3 jiu4 wei4 sheng1
 講經說法	jiang3 jing1 shuo1 fa3
 講美國小	jiang3 mei3 guo2 xiao3
 講話內容	jiang3 hua4 nei4 rong2
 講話精神	jiang3 hua4 jing1 shen2
+講起又講	jiang3 qi3 you4 jiang3
 講述故事	jiang3 shu4 gu4 shi4
+講開又講	jiang3 kai1 you4 jiang3
+講飲講食	jiang3 yin3 jiang3 shi2
 謝什麼啊	xie4 she2 me5 a5
 謝什麼啊	xie4 she2 mo5 a5	80%
 謝什麼啊	xie4 shen2 me5 a5
 謝什麼啊	xie4 shen2 mo5 a5	80%
+謝利夫河	xie4 li4 fu1 he2
+謝堂雙燕	xie4 tang2 shuang1 yan4
+謝家寶樹	xie4 jia1 bao3 shu4
+謝家小子	xie4 jia1 xiao3 zi5
+謝家活計	xie4 jia1 huo2 ji4
+謝家胡同	xie4 jia1 hu2 tong2
+謝家胡同	xie4 jia1 hu2 tong4
+謝家衚衕	xie4 jia1 hu2 tong2
+謝家衚衕	xie4 jia1 hu2 tong4
 謝家集區	xie4 jia1 ji2 qu1
+謝庭蘭玉	xie4 ting2 lan2 yu4
+謝林電橋	xie4 lin2 dian4 qiao2
 謝爾巴人	xie4 er3 ba1 ren2
 謝爾托夫	xie4 er3 tuo1 fu1
+謝爾排序	xie4 er3 pai2 xu4
+謝爾福德	xie4 er3 fu2 de2
+謝瓦萊群	xie4 wa3 lai2 qun2
+謝絕來訪	xie4 jue2 lai2 fang3
 謝絕參觀	xie4 jue2 can1 guan1
+謝老爺子	xie4 lao3 ye2 zi5
+謝苗諾夫	xie4 miao2 nuo4 fu1
 謝菲爾德	xie4 fei1 er3 de2
+謝蘭燕桂	xie4 lan2 yan4 gui4
 謝謝了啊	xie4 xie4 le5 a5
 謝謝了啊	xie4 xie5 le5 a5	80%
 謝謝你了	xie4 xie4 ni3 le5
@@ -691717,6 +692501,7 @@ columns:
 謝謝關心	xie4 xie5 guan1 xin1	80%
 謝通門縣	xie4 tong1 men2 xian4
 謝里夫派	xie4 li3 fu1 pai4
+謝館秦樓	xie4 guan3 qin2 lou2
 謠言四起	yao2 yan2 si4 qi3
 謠言止於	yao2 yan2 zhi3 yu2
 謠言滿天	yao2 yan2 man3 tian1
@@ -708573,10 +709358,18 @@ columns:
 錢可通神	qian2 ke3 tong1 shen2
 錢在手頭	qian2 zai4 shou3 tou2
 錢多事少	qian2 duo1 shi4 shao3
+錢市胡同	qian2 shi4 hu2 tong2
+錢市胡同	qian2 shi4 hu2 tong4
+錢市衚衕	qian2 shi4 hu2 tong2
+錢市衚衕	qian2 shi4 hu2 tong4
+錢幣合金	qian2 bi4 he2 jin1
 錢德里卡	qian2 de2 li3 ka3
 錢櫃雜誌	qian2 gui4 za2 zhi4
+錢江摩托	qian2 jiang1 mo2 tuo1
 錢江新城	qian2 jiang1 xin1 cheng2
 錢江晚報	qian2 jiang1 wan3 bao4
+錢江水利	qian2 jiang1 shui3 li4
+錢江生化	qian2 jiang1 sheng1 hua4
 錢王射潮	qian2 wang2 she4 chao2
 錢的問題	qian2 de5 wen4 ti2
 錢糧胡同	qian2 liang2 hu2 tong2
@@ -708585,32 +709378,59 @@ columns:
 錢糧衚衕	qian2 liang2 hu2 tong4
 錢能通神	qian2 neng2 tong1 shen2
 錢花光了	qian2 hua1 guang1 le5
+錢莊掌櫃	qian2 zhuang1 zhang3 gui4
+錢財乃身	qian2 cai2 nai3 shen1
 錢貨兩清	qian2 huo4 liang3 qing1
+錢迷心竅	qian2 mi2 xin1 qiao4
 錢途無亮	qian2 tu2 wu2 liang4
 錢過北斗	qian2 guo4 bei3 dou3
 錦上添花	jin3 shang4 tian1 hua1
 錦上鋪花	jin3 shang4 pu1 hua1
+錦化氯鹼	jin3 hua4 lv4 jian3
 錦右衛門	jin3 you4 wei4 men2
+錦囊佳制	jin3 nang2 jia1 zhi4
 錦囊佳句	jin3 nang2 jia1 ju4
 錦囊佳製	jin3 nang2 jia1 zhi4
 錦囊妙計	jin3 nang2 miao4 ji4
+錦囊玉軸	jin3 nang2 yu4 zhou2
+錦囊還矢	jin3 nang2 huan2 shi3
 錦團花簇	jin3 tuan2 hua1 cu4
+錦天科技	jin3 tian1 ke1 ji4
+錦天綉地	jin3 tian1 xiu4 di4
+錦天繡地	jin3 tian1 xiu4 di4
+錦屏人妒	jin3 ping2 ren2 du4
+錦州石化	jin3 zhou1 shi2 hua4
+錦帨呈祥	jin3 shui4 cheng2 xiang2
+錦帽胡同	jin3 mao4 hu2 tong2
+錦帽胡同	jin3 mao4 hu2 tong4
+錦帽衚衕	jin3 mao4 hu2 tong2
+錦帽衚衕	jin3 mao4 hu2 tong4
+錦帽貂裘	jin3 mao4 diao1 qiu2
 錦心似玉	jin3 xin1 si4 yu4
+錦心綉口	jin3 xin1 xiu4 kou3
+錦心綉腸	jin3 xin1 xiu4 chang2
+錦心綉腹	jin3 xin1 xiu4 fu4
 錦心繡口	jin3 xin1 xiu4 kou3
 錦心繡腑	jin3 xin1 xiu4 fu3
 錦心繡腸	jin3 xin1 xiu4 chang2
 錦心繡腹	jin3 xin1 xiu4 fu4
+錦書難托	jin3 shu1 nan2 tuo1
 錦書難託	jin3 shu1 nan2 tuo1
+錦標主義	jin3 biao1 zhu3 yi4
 錦標賽上	jin3 biao1 sai4 shang4
 錦江投資	jin3 jiang1 tou2 zi1
 錦江股份	jin3 jiang1 gu3 fen4
 錦江花苑	jin3 jiang1 hua1 yuan4
 錦江飯店	jin3 jiang1 fan4 dian4
 錦泰世家	jin3 tai4 shi4 jia1
+錦熟黃楊	jin3 shou2 huang2 yang2
+錦熟黃楊	jin3 shu2 huang2 yang2
 錦營花陣	jin3 ying2 hua1 zhen4
 錦瑟年華	jin3 se4 nian2 hua2
 錦瑟橫床	jin3 se4 heng2 chuang2
 錦瑟華年	jin3 se4 hua2 nian2
+錦磚面層	jin3 zhuan1 mian4 ceng2
+錦箏彈怨	jin3 zheng1 tan2 yuan4
 錦篇綉帙	jin3 pian1 xiu4 zhi4
 錦篇繡帙	jin3 pian1 xiu4 zhi4
 錦簇花團	jin3 cu4 hua1 tuan2
@@ -708648,6 +709468,15 @@ columns:
 錦鯉附體	jin3 li3 fu4 ti3
 錦龍股份	jin3 long2 gu3 fen4
 錨噴支護	mao2 pen1 zhi1 hu4
+錨定引物	mao2 ding4 yin3 wu4
+錨定蛋白	mao2 ding4 dan4 bai2
+錨桿台車	mao2 gan3 tai2 che1
+錨桿支護	mao2 gan3 zhi1 hu4
+錨桿臺車	mao2 gan3 tai2 che1
+錨泊結構	mao2 bo2 jie2 gou4
+錨泊結構	mao2 po4 jie2 gou4
+錨索支護	mao2 suo3 zhi1 hu4
+錫伯族篇	xi2 bo2 zu2 pian1
 錫拉庫薩	xi2 la1 ku4 sa4
 錫林浩特	xi2 lin2 hao4 te4
 錯上加錯	cuo4 shang4 jia1 cuo4
@@ -739470,6 +740299,7 @@ columns:
 同意釋款書	tong2 yi4 shi4 kuan3 shu1
 同族凝集素	tong2 zu2 ning2 ji2 su4
 同是宦遊人	tong2 shi4 huan4 you2 ren2
+同是長干人	tong2 shi4 chang2 gan1 ren2
 同時性掃描	tong2 shi2 xing4 sao3 miao2
 同時性辨別	tong2 shi2 xing4 bian4 bie2
 同時語言學	tong2 shi2 yu3 yan2 xue2
@@ -751686,6 +752516,7 @@ columns:
 打開瀏覽器	da3 kai1 liu2 lan3 qi4
 打開編輯器	da3 kai1 bian1 ji2 qi4
 打開註冊表	da3 kai1 zhu4 ce4 biao3
+打開話匣子	da3 kai1 hua4 jia2 zi5	80%
 打開話匣子	da3 kai1 hua4 xia2 zi5
 打開資料夾	da3 kai1 zi1 liao4 jia1
 打開資料夾	da3 kai1 zi1 liao4 jia2
@@ -762077,7 +762908,18 @@ columns:
 獨逸窩退士	du2 yi4 wo1 tui4 shi4
 獨酌無相親	du2 zhuo2 wu2 xiang1 qin1
 獨釣寒江雪	du2 diao4 han2 jiang1 xue3
+獲准營利額	huo4 zhun3 ying2 li4 e2
+獲得免疫性	huo4 de2 mian3 yi4 xing4
+獲得免疫性	huo4 de5 mian3 yi4 xing4
+獲得奧斯卡	huo4 de2 ao4 si1 ka3
+獲得奧斯卡	huo4 de5 ao4 si1 ka3
 獲得性免疫	huo4 de2 xing4 mian3 yi4
+獲得性耐受	huo4 de2 xing4 nai4 shou4
+獲得性耐受	huo4 de5 xing4 nai4 shou4
+獲授權代表	huo4 shou4 quan2 dai4 biao3
+獲豁免機構	huo4 huo4 mian3 ji1 gou4
+獲豁免的人	huo4 huo4 mian3 de5 ren2
+獲豁免繳稅	huo4 huo4 mian3 jiao3 shui4
 獵人的靈魂	lie4 ren2 de5 ling2 hun2
 獵人與羔羊	lie4 ren2 yu3 gao1 yang2
 獵人萊德雷	lie4 ren2 lai2 de2 lei2
@@ -776265,6 +777107,10 @@ columns:
 鋼顎鉗嘴龜	gang1 e4 qian2 zui3 gui1
 錄取分數線	lu4 qu3 fen1 shu4 xian4
 錄取通知書	lu4 qu3 tong1 zhi1 shu1
+錐形穿入計	zhui1 xing2 chuan1 ru4 ji4
+錐體外系統	zhui1 ti3 wai4 xi4 tong3
+錘式粉碎機	chui2 shi4 fen3 sui4 ji1
+錘頭狀核酶	chui2 tou2 zhuang4 he2 mei2
 錢不是問題	qian2 bu2 shi4 wen4 ti2
 錢到公事辦	qian2 dao4 gong1 shi4 ban4
 錢塘湖春行	qian2 tang2 hu2 chun1 xing2
@@ -776283,6 +777129,7 @@ columns:
 錦堂雙璧合	jin3 tang2 shuang1 bi4 he2
 錦州醫學院	jin3 zhou1 yi1 xue2 yuan4
 錦標賽冠軍	jin3 biao1 sai4 guan4 jun1
+錦標賽算法	jin3 biao1 sai4 suan4 fa3
 錦繡二重唱	jin3 xiu4 er4 chong2 chang4
 錨定催化劑	mao2 ding4 cui1 hua4 ji4
 錨鏈張緊器	mao2 lian4 zhang1 jin3 qi4
@@ -799911,6 +800758,8 @@ columns:
 獎勵投資條例	jiang3 li4 tou2 zi1 tiao2 li4
 獎勵的怒氣值	jiang3 li4 de5 nu4 qi4 zhi2
 獎學金獲得者	jiang3 xue2 jin1 huo4 de2 zhe3
+獨一味軟膠囊	du2 yi1 wei4 ruan3 jiao1 nang2
+獨一味軟膠囊	du2 yi2 wei4 ruan3 jiao1 nang2
 獨倚西風寥廓	du2 yi3 xi1 feng1 liao2 kuo4
 獨愴然而涕下	du2 chuang4 ran2 er2 ti4 xia4
 獨活寄生顆粒	du2 huo2 ji4 sheng1 ke1 li4
@@ -799929,8 +800778,14 @@ columns:
 獨自怎生得黑	du2 zi4 zen3 sheng1 de2 hei1
 獨自怎生得黑	du2 zi4 zen3 sheng1 de5 hei1
 獨自經營商號	du2 zi4 jing1 ying2 shang1 hao4
+獲利能力指數	huo4 li4 neng2 li4 zhi3 shu4
 獲取最大利潤	huo4 qu3 zui4 da4 li4 run4
 獲取用戶信息	huo4 qu3 yong4 hu4 xin4 xi2
+獲得購買指令	huo4 de2 gou4 mai3 zhi3 ling4
+獲得購買指令	huo4 de5 gou4 mai3 zhi3 ling4
+獲授權保險人	huo4 shou4 quan2 bao3 xian3 ren2
+獲認可承保人	huo4 ren4 ke3 cheng2 bao3 ren2
+獲豁免交易商	huo4 huo4 mian3 jiao1 yi4 shang1
 獵人徽記勳章	lie4 ren2 hui1 ji4 xun1 zhang1
 獵戶座大星雲	lie4 hu4 zuo4 da4 xing1 yun2
 獵戶座流星雨	lie4 hu4 zuo4 liu2 xing1 yu3
@@ -817522,6 +818377,9 @@ columns:
 巫峽啼猿數行淚	wu1 xia2 ti2 yuan2 shu4 hang2 lei4
 差別等級計價法	cha1 bie2 deng3 ji2 ji4 jia4 fa3
 差動信號驅動器	cha1 dong4 xin4 hao4 qu1 dong4 qi4
+差示掃描量熱法	cha1 shi4 sao3 miao2 liang2 re4 fa3
+差示掃描量熱法	cha1 shi4 sao3 miao2 liang4 re4 fa3
+差示膨脹測量術	cha1 shi4 peng2 zhang4 ce4 liang2 shu4
 差餉最後通知書	chai1 xiang3 zui4 hou4 tong1 zhi1 shu1
 己烯雌酚注射液	ji3 xi1 ci1 fen1 zhu4 she4 ye4
 己烯雌酚注射液	ji3 xi1 ci1 fen1 zhu4 she4 yi4
@@ -823658,6 +824516,14 @@ columns:
 礦床水文地質學	kuang4 chuang2 shui3 wen2 di4 zhi2 xue2
 礦床水文地質學	kuang4 chuang2 shui3 wen2 di4 zhi4 xue2	3%
 礦物開採輔助工	kuang4 wu4 kai1 cai3 fu3 zhu4 gong1
+示差掃描量熱法	shi4 cha1 sao3 miao2 liang2 re4 fa3
+示差掃描量熱法	shi4 cha1 sao3 miao2 liang4 re4 fa3
+示差膨脹測量術	shi4 cha1 peng2 zhang4 ce4 liang2 shu4
+示波電位滴定法	shi4 bo1 dian4 wei4 di1 ding4 fa3
+示波電位滴定法	shi4 po1 dian4 wei4 di1 ding4 fa3
+示蹤劑突破時間	shi4 zong1 ji4 tu1 po4 shi2 jian1
+示蹤劑突破時間	shi4 zong1 ji4 tu2 po4 shi2 jian1
+示蹤氣體測定儀	shi4 zong1 qi4 ti3 ce4 ding4 yi2
 社員都是向陽花	she4 yuan2 dou1 shi4 xiang4 yang2 hua1
 社會主義公有制	she4 hui4 zhu3 yi4 gong1 you3 zhi4
 社會主義工業化	she4 hui4 zhu3 yi4 gong1 ye4 hua4
@@ -823674,6 +824540,7 @@ columns:
 社會集團購買力	she4 hui4 ji2 tuan2 gou4 mai3 li4
 社會體育指導員	she4 hui4 ti3 yu4 zhi3 dao3 yuan2
 社科文獻出版社	she4 ke1 wen2 xian4 chu1 ban3 she4
+祈禱出來的能力	qi2 dao3 chu1 lai2 de5 neng2 li4
 祖爾塞拉克之刃	zu3 er3 sai1 la1 ke4 zhi1 ren4
 祖爾塞拉克之刃	zu3 er3 sai4 la1 ke4 zhi1 ren4
 祖爾塞拉克之刃	zu3 er3 se4 la1 ke4 zhi1 ren4
@@ -826450,11 +827317,16 @@ columns:
 諾氟沙星鋅乳膏	nuo4 fu2 sha1 xing1 xin1 ru3 gao1
 諾貝爾物理學獎	nuo4 bei4 er3 wu4 li3 xue2 jiang3
 諾貝爾經濟學獎	nuo4 bei4 er3 jing1 ji4 xue2 jiang3
+謝公宿處今尚在	xie4 gong1 su4 chu4 jin1 shang4 zai4
+謝公最小偏憐女	xie4 gong1 zui4 xiao3 pian1 lian2 nv3
 謝公行處蒼苔沒	xie4 gong1 xing2 chu4 cang1 tai2 mei2
+謝娘懸淚立風前	xie4 niang2 xuan2 lei4 li4 feng1 qian2
 謝絕推銷你的愛	xie4 jue2 tui1 xiao1 ni3 de5 ai4
 謝謝你常記得我	xie4 xie4 ni3 chang2 ji4 de2 wo3
 謝謝你常記得我	xie4 xie4 ni3 chang2 ji4 de5 wo3
 謝謝你讓我愛你	xie4 xie4 ni3 rang4 wo3 ai4 ni3
+謫居臥病潯陽城	zhe2 ju1 wo4 bing4 xun2 yang2 cheng2
+謾道不如歸去住	man4 dao4 bu4 ru2 gui1 qu4 zhu4
 證券交易委員會	zheng4 juan4 jiao1 yi4 wei3 yuan2 hui4	80%
 證券交易委員會	zheng4 quan4 jiao1 yi4 wei3 yuan2 hui4
 證券市場紅週刊	zheng4 juan4 shi4 chang2 hong2 zhou1 kan1	3%
@@ -843876,4 +844748,4 @@ columns:
 ###########################################################################
 ##### 補全八股文中有的大於7字的詞彙（上面已有重複詞條，單獨整理出來測試）@@ #####
 ### ……（略）
-##### 843879@ #####
+##### 844751@ #####

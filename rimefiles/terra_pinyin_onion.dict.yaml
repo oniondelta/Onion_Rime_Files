@@ -158,6 +158,7 @@
 #    詞句中，「汀」日常發音常會誤發為「ding1」，故皆補齊「ting1」「ding1」，後者詞頻設為80%。
 #    詞句中，「緋」日常發音常會誤發為「fei3」，故皆補齊「fei1」「fei3」，後者詞頻設為80%。
 #    詞句中，「韋」日常發音常會誤發為「wei3」，故皆補齊「wei2」「wei3」，後者詞頻設為80%。
+#    詞句中，「匣」日常發音常會誤發為「jia2」，故皆補齊「xia2」「jia2」，後者詞頻設為80%。
 #    詞句中，「懲」日常發音常會誤發為「cheng3」，故皆補齊「cheng2」「cheng3」。
 #    詞句中，「痙」日常發音常會誤發為「jing1」，臺灣標準為「jing4」，故皆補齊「jing1」「jing4」。
 #    詞句中，「龔」日常發音常會誤發為「gong3」，臺灣標準為「gong1」，故皆補齊「gong1」「gong3」，後者詞頻設為80%。
@@ -328,6 +329,7 @@
 #    詞句中，「褪」皆補齊「tun4」「tui4」。
 #    詞句中，「誨」皆補齊「hui4」「hui3」。
 #    詞句中，「坳」皆補齊「ao1」「ao4」。
+#    詞句中，「獺」皆補齊「ta4」「ta3」。
 #    詞句中，「恣」臺灣標準為「zi4」「ci1」，前者又音為「zi1」，日常「zi4」和「zi1」易混，故互相補齊。「恣睢」等發音為「ci1」不補。
 #    詞句中，「績」「蹟」「跡」「迹」臺灣標準為「ji1」，大陸標準為「ji4」，只保留「ji1」發音。
 #    詞句中，「寂」臺灣標準為「ji2」，大陸標準為「ji4」，只保留「ji2」發音。
@@ -416,7 +418,7 @@
 # ===============================
 ---
 name: terra_pinyin_onion
-version: "202611"
+version: "202612"
 sort: by_weight
 use_preset_vocabulary: true
 max_phrase_length: 7 #20
@@ -4415,6 +4417,7 @@ min_phrase_weight: 100
 扫	sao4	50%
 掇	duo5	0%
 诎	chu4	1%
+獿	you1	0%
 ##### @@201912 比對教育部相關字詞典檔所新增（重編國語詞典？） #####
 丁	zheng1	1%
 丂	kao3	1%
@@ -5616,7 +5619,7 @@ min_phrase_weight: 100
 爆	bo2	1%
 爊	ao2	1%
 犦	bao4	1%
-獺	ta4	1%
+獺	ta4
 矊	mian3	1%
 矱	wo4	1%
 礛	lan2	1%
@@ -67596,6 +67599,7 @@ min_phrase_weight: 100
 匡我不逮	kuang1 wo3 bu2 dai4
 匡當	kuang1 dang1
 匣子	xia2 zi5
+匣子	jia2 zi5	80%
 匪朝伊夕	fei3 zhao1 yi1 xi4
 匪穴	fei3 xue4
 匪穴	fei3 xue2	3%
@@ -72165,6 +72169,7 @@ min_phrase_weight: 100
 地勤	di4 qin2
 地勤人員	di4 qin2 ren2 yuan2
 地匣	di4 xia2
+地匣	di4 jia2	80%
 地區	di4 qu1
 地區差價	di4 qu1 cha1 jia4
 地區性	di4 qu1 xing4
@@ -79143,6 +79148,7 @@ min_phrase_weight: 100
 彈劾無私	tan2 he2 wu2 si1
 彈包	tan2 bao1
 彈匣	dan4 xia2
+彈匣	dan4 jia2	80%
 彈唱	tan2 chang4
 彈回	tan2 hui2
 彈坑	dan4 keng1
@@ -79579,6 +79585,7 @@ min_phrase_weight: 100
 得勢	de2 shi4
 得勿	de2 wu4
 得匣還珠	de2 xia2 huan2 zhu1
+得匣還珠	de2 jia2 huan2 zhu1	80%
 得十望百	de2 shi2 wang4 bai3
 得名	de2 ming2
 得命	de2 ming4
@@ -82348,6 +82355,7 @@ min_phrase_weight: 100
 扶弱抑強	fu2 ruo4 yi4 qiang2
 扶手	fu2 shou3
 扶手匣	fu2 shou3 xia2
+扶手匣	fu2 shou3 jia2	80%
 扶掖	fu2 ye4
 扶東倒西	fu2 dong1 dao3 xi1
 扶牆摸壁	fu2 qiang2 mo1 bi4
@@ -94639,6 +94647,7 @@ min_phrase_weight: 100
 火剌剌	huo3 la4 la4
 火剌剌	huo3 la2 la2
 火匣子	huo3 xia2 zi5
+火匣子	huo3 jia2 zi5	80%
 火囤	huo3 dun4
 火圈	huo3 quan1
 火場	huo3 chang2	3%
@@ -96276,6 +96285,7 @@ min_phrase_weight: 100
 猴崽子	hou2 zai3 zi5
 猵狙	pian4 ju1
 猵獺	bian1 ta4
+猵獺	bian1 ta3
 猶太教	you2 tai4 jiao4
 猶太教堂	you2 tai4 jiao4 tang2
 猶未為晚	you2 wei4 wei2 wan3
@@ -96379,7 +96389,9 @@ min_phrase_weight: 100
 獸行	shou4 xing2
 獸行	shou4 xing4
 獺祭	ta4 ji4
+獺祭	ta3 ji4
 獺祭魚	ta4 ji4 yu2
+獺祭魚	ta3 ji4 yu2
 獻拙	xian4 zhuo2
 玄了	xuan2 liao3
 玄參	xuan2 shen1
@@ -98641,6 +98653,7 @@ min_phrase_weight: 100
 相助	xiang1 zhu4
 相勸	xiang1 quan4
 相匣子	xiang4 xia2 zi5
+相匣子	xiang4 jia2 zi5	80%
 相印法	xiang4 yin4 fa3
 相即相入	xiang1 ji2 xiang1 ru4
 相厚	xiang1 hou4
@@ -108767,6 +108780,7 @@ min_phrase_weight: 100
 行化	xing2 hua4
 行化如神	xing2 hua4 ru2 shen2
 行匣	xing2 xia2
+行匣	xing2 jia2	80%
 行千里路	xing2 qian1 li3 lu4
 行卷	xing2 juan4
 行卷	xing2 juan3
@@ -110485,6 +110499,7 @@ min_phrase_weight: 100
 話分兩頭	hua4 fen1 liang3 tou2
 話到嘴邊留三分	hua4 dao4 zui3 bian1 liu2 san1 fen1
 話匣子	hua4 xia2 zi5
+話匣子	hua4 jia2 zi5	80%
 話卡	hua4 ka3
 話又說回來	hua4 you4 shuo1 hui2 lai2
 話差	hua4 cha1
@@ -118560,6 +118575,7 @@ min_phrase_weight: 100
 電動轉盤	dian4 dong4 zhuan4 pan2
 電化教育	dian4 hua4 jiao4 yu4
 電匣子	dian4 xia2 zi5
+電匣子	dian4 jia2 zi5	80%
 電卷星飛	dian4 juan3 xing1 fei1
 電卷風馳	dian4 juan3 feng1 chi2
 電器行	dian4 qi4 hang2
@@ -121290,6 +121306,7 @@ min_phrase_weight: 100
 黑冠麻鷺	hei1 guan1 ma2 lu4
 黑冠麻鷺	hei1 guan4 ma2 lu4
 黑匣子	hei1 xia2 zi5
+黑匣子	hei1 jia2 zi5	80%
 黑咕籠咚	hei1 gu1 long2 dong1
 黑咕隆咚	hei1 gu1 long2 dong1
 黑塞哥維那	hei1 se4 ge1 wei2 na4
@@ -121602,4 +121619,4 @@ min_phrase_weight: 100
 𣝓弧	yan3 hu2
 𣝓絲	yan3 si1
 𧑗蝦	ning2 xia1
-##### @結束 END - 121605 #####
+##### @結束 END - 121622 #####
