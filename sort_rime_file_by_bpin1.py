@@ -160,6 +160,12 @@ shutil.copyfile("./rimefiles/punct_bopomo_double.yaml", "./"+sort_rime+"/"+rime_
 shutil.copytree("./rimefiles/雙拼注音鍵位說明圖示/", "./"+sort_rime+"/其他/雙拼注音鍵位說明圖示/")
 
 
+#複製檔案(注音洋蔥雙拼mix-in版)
+shutil.copyfile("./rimefiles/bopomo_onion_double_mixin.extended.dict.yaml", "./"+sort_rime+"/"+rime_files+"/bopomo_onion_double_mixin.extended.dict.yaml")
+shutil.copyfile("./rimefiles/bopomo_onion_double_mixin_s1_t2.schema.yaml", "./"+sort_rime+"/"+rime_files+"/bopomo_onion_double_mixin_s1_t2.schema.yaml")
+shutil.copyfile("./rimefiles/bopomo_onion_double_mixin_phrase.txt", "./"+sort_rime+"/"+rime_files+"/bopomo_onion_double_mixin_phrase.txt")
+
+
 #複製檔案(地球拼音洋蔥mix-in版)
 shutil.copyfile("./rimefiles/ocm_mixin_jp.dict.yaml", "./"+sort_rime+"/"+rime_files+"/ocm_mixin_jp.dict.yaml")
 shutil.copyfile("./rimefiles/ocm_mixin_kr.dict.yaml", "./"+sort_rime+"/"+rime_files+"/ocm_mixin_kr.dict.yaml")
@@ -171,8 +177,8 @@ shutil.copyfile("./rimefiles/opencc/back_mark_ocm.json", "./"+sort_rime+"/"+rime
 shutil.copyfile("./rimefiles/opencc/back_mark_ocm.txt", "./"+sort_rime+"/"+rime_files+"/opencc/back_mark_ocm.txt")
 
 
-#五個注音拼音方案開啟default.custom檔
-shutil.copyfile("./rimefiles/其他/五個注音拼音方案開啟default.custom檔/default.custom.yaml", "./"+sort_rime+"/"+rime_files+"/default.custom.yaml")
+#六個注音拼音方案開啟default.custom檔
+shutil.copyfile("./rimefiles/其他/六個注音拼音方案開啟default.custom檔/default.custom.yaml", "./"+sort_rime+"/"+rime_files+"/default.custom.yaml")
 
 
 #各方案default.custom

@@ -123,9 +123,6 @@ zh_cn:
   tips: all
   tags: [ abc ]
 
-charset_cjk_filter_plus:
-  tags: [ abc, reverse2_lookup ]
-
 emoji_switch:
   opencc_config: emoji_t.json
   option_name: emoji_segestion
@@ -178,6 +175,9 @@ punct_mark:
 
 punct_preedit_revise_filter:
   tags: [ punct ]
+
+charset_cjk_filter_plus:
+  tags: [ abc, reverse2_lookup ]
 
 # only_cjk_filter:
 #   tags: [ abc ]
@@ -407,6 +407,7 @@ bpm_reverse_lookup:
     - xform/eh/E/
     - xform/([iv])e/$1E/
     - xform/1//
+    # - xform/＊(\w+)/\{$1\}/ #反查外掛使用[;]才需要。
     - 'xlit|bpmfdtnlgkhjqxZCSrzcsiuvaoeEAIOUMNKGR2345|ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄓㄔㄕㄖㄗㄘㄙㄧㄨㄩㄚㄛㄜㄝㄞㄟㄠㄡㄢㄣㄤㄥㄦˊˇˋ˙|'
 ################################### 符號處理 ####################################
 punctuator:
@@ -444,6 +445,7 @@ recognizer:
     ### 以下一個，原本使用 ###
     # emoji_series: "^;[a-z]*$|^;[a-z][;/]$|^;;[-0-9a-z][;/]?$|^;[0-9]$|^;[0-9]-[0-9]?$"
     reverse2_lookup: "=[a-z]*$"
+    # reverse2_lookup: "=(?![;])[a-z;]*'?$" #這樣寫「=」「;」才不會打不出來
     # lua: "^[a-z][-_.0-9a-z]*@.*$|^(https?:|ftp:|mailto:|file:).*$|(?<![=`])`[a-z]*$|(?<![=`])`[;/'][a-z.,/'-]*$|(?<![=`])`[rq0-9.-][asrvxqwymd0-9.,/()^*+-]*$|(?<![=`])`[xucoi][0-9a-f]+$"
     email_url_translator: "^[a-z][-_.0-9a-z]*@.*$|^(https?:|ftp:|mailto:|file:).*$"
     mf_translator: "(?<![=`])`[a-z,]*$|(?<![=`])`[;/'][a-z.,/'-]*$|(?<![=`])`[rq0-9.-][asrvxqwymd0-9.,/()^*+-]*$|(?<![=`])`[xucoi][0-9a-f]+$"

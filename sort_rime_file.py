@@ -17,6 +17,7 @@ rime_files_7=rime_ocm_folder+"/ocm_plus"
 rime_files_8=rime_ocm_folder+"/ocm_mixin"
 rime_files_9="洋蔥行列30"
 rime_files_10="洋蔥行列10"
+rime_files_11="注音洋蔥雙拼mixin版"
 the_name="洋蔥電腦RIME方案"
 
 
@@ -31,6 +32,7 @@ os.makedirs("./"+sort_rime+"/"+rime_files_7+"/opencc/", exist_ok=True)
 os.makedirs("./"+sort_rime+"/"+rime_files_8+"/opencc/", exist_ok=True)
 os.makedirs("./"+sort_rime+"/"+rime_files_9+"/", exist_ok=True)
 os.makedirs("./"+sort_rime+"/"+rime_files_10+"/", exist_ok=True)
+os.makedirs("./"+sort_rime+"/"+rime_files_11+"/opencc/", exist_ok=True)
 
 
 #複製檔案(注音洋蔥純注音版)
@@ -629,6 +631,95 @@ shutil.copyfile("./rimefiles/mixin_bpmf.dict.yaml", "./"+sort_rime+"/"+rime_file
 shutil.copyfile("./rimefiles/各方案default.custom/洋蔥行列10_custom/default.custom.yaml", "./"+sort_rime+"/"+rime_files_10+"/default.custom.yaml")
 
 
+#複製檔案(注音洋蔥雙拼mixin版)
+shutil.copyfile("./rimefiles/essay-zh-hant-mc-mixin.txt", "./"+sort_rime+"/"+rime_files_11+"/essay-zh-hant-mc-mixin.txt")
+shutil.copyfile("./rimefiles/essay-jp-onion.txt", "./"+sort_rime+"/"+rime_files_11+"/essay-jp-onion.txt")
+shutil.copyfile("./rimefiles/bopomo_onion_double_mixin.extended.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/bopomo_onion_double_mixin.extended.dict.yaml")
+shutil.copyfile("./rimefiles/bopomo_onion_double_mixin_s1_t2.schema.yaml", "./"+sort_rime+"/"+rime_files_11+"/bopomo_onion_double_mixin_s1_t2.schema.yaml")
+shutil.copyfile("./rimefiles/bopomo_onion_double_mixin_phrase.txt", "./"+sort_rime+"/"+rime_files_11+"/bopomo_onion_double_mixin_phrase.txt")
+shutil.copyfile("./rimefiles/cangjie5.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/cangjie5.dict.yaml")
+shutil.copyfile("./rimefiles/cangjie5.schema.yaml", "./"+sort_rime+"/"+rime_files_11+"/cangjie5.schema.yaml")
+shutil.copyfile("./rimefiles/rime.lua", "./"+sort_rime+"/"+rime_files_11+"/rime.lua")
+shutil.copytree("./rimefiles/lua/", "./"+sort_rime+"/"+rime_files_11+"/lua/")
+shutil.copyfile("./rimefiles/terra_pinyin_onion_add.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/terra_pinyin_onion_add.dict.yaml")
+shutil.copyfile("./rimefiles/terra_pinyin_onion.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/terra_pinyin_onion.dict.yaml")
+shutil.copyfile("./rimefiles/mixin_bpmf.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/mixin_bpmf.dict.yaml")
+shutil.copyfile("./rimefiles/symbols_bpmf.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/symbols_bpmf.dict.yaml")
+shutil.copyfile("./rimefiles/symbols_bpmf_double.schema.yaml", "./"+sort_rime+"/"+rime_files_11+"/symbols_bpmf_double.schema.yaml")
+shutil.copyfile("./rimefiles/element_bopomo_double.yaml", "./"+sort_rime+"/"+rime_files_11+"/element_bopomo_double.yaml")
+shutil.copyfile("./rimefiles/punct_bopomo_double.yaml", "./"+sort_rime+"/"+rime_files_11+"/punct_bopomo_double.yaml")
+shutil.copyfile("./rimefiles/lua_custom_phrase.txt", "./"+sort_rime+"/"+rime_files_11+"/lua_custom_phrase.txt")
+
+shutil.copyfile("./rimefiles/cyrillic.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/cyrillic.dict.yaml")
+shutil.copyfile("./rimefiles/cyrillic.extended.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/cyrillic.extended.dict.yaml")
+shutil.copyfile("./rimefiles/cyrillic.schema.yaml", "./"+sort_rime+"/"+rime_files_11+"/cyrillic.schema.yaml")
+shutil.copyfile("./rimefiles/space.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/space.dict.yaml")
+shutil.copyfile("./rimefiles/space_f.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/space_f.dict.yaml")
+
+# shutil.copyfile("./rimefiles/easy_en_super.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/easy_en_super.dict.yaml")
+# shutil.copyfile("./rimefiles/easy_en_super_original.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/easy_en_super_original.dict.yaml")
+# shutil.copyfile("./rimefiles/easy_en_super.schema.yaml", "./"+sort_rime+"/"+rime_files_11+"/easy_en_super.schema.yaml")
+shutil.copyfile("./rimefiles/easy_en_lcomment.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/easy_en_lcomment.dict.yaml")
+shutil.copyfile("./rimefiles/easy_en_lcomment.schema.yaml", "./"+sort_rime+"/"+rime_files_11+"/easy_en_lcomment.schema.yaml")
+shutil.copyfile("./rimefiles/easy_en_lower.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/easy_en_lower.dict.yaml")
+shutil.copyfile("./rimefiles/easy_en_lower.schema.yaml", "./"+sort_rime+"/"+rime_files_11+"/easy_en_lower.schema.yaml")
+shutil.copyfile("./rimefiles/easy_en_upper.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/easy_en_upper.dict.yaml")
+shutil.copyfile("./rimefiles/easy_en_upper.schema.yaml", "./"+sort_rime+"/"+rime_files_11+"/easy_en_upper.schema.yaml")
+
+shutil.copyfile("./rimefiles/fullshape.extended.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/fullshape.extended.dict.yaml")
+shutil.copyfile("./rimefiles/fullshape.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/fullshape.dict.yaml")
+shutil.copyfile("./rimefiles/fullshape.schema.yaml", "./"+sort_rime+"/"+rime_files_11+"/fullshape.schema.yaml")
+shutil.copyfile("./rimefiles/greek.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/greek.dict.yaml")
+shutil.copyfile("./rimefiles/greek.extended.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/greek.extended.dict.yaml")
+shutil.copyfile("./rimefiles/greek.schema.yaml", "./"+sort_rime+"/"+rime_files_11+"/greek.schema.yaml")
+
+shutil.copyfile("./rimefiles/phrases.cht_en_w.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.cht_en_w.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.cht.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.cht.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.chtp.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.chtp.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.chtp_jp.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.chtp_jp.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.cyr_all.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.cyr_all.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.en_l_w.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.en_l_w.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.en_o_w.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.en_o_w.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.en_u_w.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.en_u_w.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.fs_all.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.fs_all.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.gr_all.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.gr_all.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.jp_hk_more.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.jp_hk_more.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.jp_hk.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.jp_hk.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.jp_hkkreduce.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.jp_hkkreduce.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.kr_more.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.kr_more.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.kr.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.kr.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.la_py_w.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.la_py_w.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.la_eu_w.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.la_eu_w.dict.yaml")
+
+shutil.copyfile("./rimefiles/jpnin1_phrase.txt", "./"+sort_rime+"/"+rime_files_11+"/jpnin1_phrase.txt")
+shutil.copyfile("./rimefiles/jpnin1.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/jpnin1.dict.yaml")
+shutil.copyfile("./rimefiles/jpnin1_hw.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/jpnin1_hw.dict.yaml")
+shutil.copyfile("./rimefiles/jpnin1.extended.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/jpnin1.extended.dict.yaml")
+shutil.copyfile("./rimefiles/jpnin1.schema.yaml", "./"+sort_rime+"/"+rime_files_11+"/jpnin1.schema.yaml")
+shutil.copyfile("./rimefiles/phrases.jp_hkk.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.jp_hkk.dict.yaml")
+shutil.copyfile("./rimefiles/phrases.jp_hkkseg.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.jp_hkkseg.dict.yaml")
+# shutil.copyfile("./rimefiles/phrases.jp_hkup_w.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.jp_hkup_w.dict.yaml")
+# shutil.copyfile("./rimefiles/phrases.jp_hkmoreup_w.dict.yaml", "./"+sort_rime+"/"+rime_files_11+"/phrases.jp_hkmoreup_w.dict.yaml")
+
+shutil.copyfile("./rimefiles/opencc/back_mark.json", "./"+sort_rime+"/"+rime_files_11+"/opencc/back_mark.json")
+shutil.copyfile("./rimefiles/opencc/back_mark_series.json", "./"+sort_rime+"/"+rime_files_11+"/opencc/back_mark_series.json")
+shutil.copyfile("./rimefiles/opencc/back_mark_script.txt", "./"+sort_rime+"/"+rime_files_11+"/opencc/back_mark_script.txt")
+shutil.copyfile("./rimefiles/opencc/back_mark_table.txt", "./"+sort_rime+"/"+rime_files_11+"/opencc/back_mark_table.txt")
+shutil.copyfile("./rimefiles/opencc/punct_mark.json", "./"+sort_rime+"/"+rime_files_11+"/opencc/punct_mark.json")
+shutil.copyfile("./rimefiles/opencc/punct_mark.txt", "./"+sort_rime+"/"+rime_files_11+"/opencc/punct_mark.txt")
+shutil.copyfile("./rimefiles/opencc/emoji_t.json", "./"+sort_rime+"/"+rime_files_11+"/opencc/emoji_t.json")
+shutil.copyfile("./rimefiles/opencc/emoji_t.txt", "./"+sort_rime+"/"+rime_files_11+"/opencc/emoji_t.txt")
+shutil.copyfile("./rimefiles/opencc/bpm_moedict_big5e_hkscs_jis.json", "./"+sort_rime+"/"+rime_files_11+"/opencc/bpm_moedict_big5e_hkscs_jis.json")
+shutil.copyfile("./rimefiles/opencc/bpm_moedict_big5e_hkscs_jis.txt", "./"+sort_rime+"/"+rime_files_11+"/opencc/bpm_moedict_big5e_hkscs_jis.txt")
+shutil.copyfile("./rimefiles/opencc/ocm_moedict_big5e_hkscs_jis.json", "./"+sort_rime+"/"+rime_files_11+"/opencc/ocm_moedict_big5e_hkscs_jis.json")
+shutil.copyfile("./rimefiles/opencc/ocm_moedict_big5e_hkscs_jis.txt", "./"+sort_rime+"/"+rime_files_11+"/opencc/ocm_moedict_big5e_hkscs_jis.txt")
+
+shutil.copyfile("./rimefiles/各方案default.custom/注音洋蔥雙拼mixin版_custom/default.custom.yaml", "./"+sort_rime+"/"+rime_files_11+"/default.custom.yaml")
+
+# shutil.copytree("./rimefiles/custom檔_雙拼注音不開頭簡拼/", "./"+sort_rime+"/"+rime_files_11+"/custom檔_雙拼注音不開頭簡拼/")
+shutil.copytree("./rimefiles/雙拼注音鍵位說明圖示/", "./"+sort_rime+"/"+rime_files_11+"/雙拼注音鍵位說明圖示/")
+
+
 #其他
 shutil.copytree("./rimefiles/其他/", "./"+sort_rime+"/其他/")
 
@@ -658,6 +749,7 @@ os.rename("./"+sort_rime+"/"+rime_ocm_folder+"/", "./"+sort_rime+"/"+rime_ocm_fo
 
 os.rename("./"+sort_rime+"/"+rime_files_9+"/", "./"+sort_rime+"/"+rime_files_9+"_"+localtime)
 os.rename("./"+sort_rime+"/"+rime_files_10+"/", "./"+sort_rime+"/"+rime_files_10+"_"+localtime)
+os.rename("./"+sort_rime+"/"+rime_files_11+"/", "./"+sort_rime+"/"+rime_files_11+"_"+localtime)
 
 os.rename("./"+sort_rime+"/", "./"+the_name+"_"+localtime)
 

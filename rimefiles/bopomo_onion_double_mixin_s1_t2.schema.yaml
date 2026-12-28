@@ -1,0 +1,917 @@
+# Rime schema settings
+# encoding: utf-8
+# 《洋蔥 雙拼注音 mixin S1 T2 設定頁》
+#
+# mixin為：外語混打，包含「拉丁」「日文」「韓文」。
+# S1為：一聲「空白」、二聲「/」、三聲「,」、四聲「;」、輕聲「.」。
+# T2為：Type 2，每個中文字須按 2 鍵，除「聲調」和「ㄧㄨㄩ」可簡化，其他不簡化。
+
+schema:
+  schema_id: bopomo_onion_double_mixin_s1_t2
+  name: "☆注音(洋蔥雙拼mix-in版 S1 T2 )☆"
+  version: "202612"
+  author:
+    - 『洋蔥』
+  description: |
+    中文使用洋蔥雙拼注音鍵位
+    日文 平假名 尾綴為：「 , 」
+    日文 片假名 尾綴為：「 . 」
+    拉丁 小寫 尾綴為：「 空格鍵 」
+    拉丁 大寫 尾綴為：「 ; 」
+    拉丁 組合字母 次尾綴為：「 qq 」 尾綴為：「 ; 」
+    韓文 一般字母 尾綴為：「 / 」
+    韓文 單音字母 尾綴為：「 / 」
+    韓文 單音組合字母 次尾綴為：「 ww 」 尾綴為：「 / 」
+    外文組合字母之次尾綴不可省略
+    中文和全部外文（含拉丁組合字母、韓文單音字母和單音組合字母），皆可同時省略尾綴（聲調）。
+
+  dependencies:
+    - cangjie5
+    - symbols_bpmf_double
+    - easy_en_lower
+    - easy_en_upper
+    # - easy_en_super
+    - fullshape
+    - greek
+    - cyrillic
+    - jpnin1
+
+switches:
+  - name: ascii_mode
+    reset: 0
+    states: ["中文", "英文"]
+  - name: full_shape
+    reset: 0
+    states: ["半形", "全形"]
+  - name: ascii_punct
+    reset: 0
+    states: ["。，", "．，"]
+  - name: simplification
+    reset: 0
+    states: ["原體", "简体"]
+  - name: character_range_bhjm
+    reset: 1
+    states: ["完整", "精簡"]
+  # - name: only_cjk_filter
+  #   reset: 1
+  #   states: ["完全", "CJK"]
+#   - options: [ utf8, big5, gbk]
+# #    reset: 0
+#     states:
+#       - UTF-8
+#       - BIG5
+#       - GBK
+  - name: emoji_segestion
+    reset: 1
+    states: [ 🈚️, 🈶️ ]
+  - name: back_mark
+    reset: 1
+    # states: [ 無註, 註釋 ]
+  # - name: back_mark_series
+  #   reset: 1
+  #   # states: [ 無註, 註釋 ]
+  - name: punct_mark
+    reset: 1
+    # states: [ 無, 註 ]
+  - name: unicode_comment
+    reset: 0
+    states: [ '🄽', '🅄' ]
+    # states: [ 'nil', 'Unicode(URL)' ]
+  # - name: debug_comment
+  #   reset: 1 #0
+    # states: [ 'Ⓝ', 'Ⓓ' ]
+    # states: [ 'normal', 'Debug' ]
+  # - name: return_mode
+  #   reset: 0
+  #   states: [ "Return & Space", "Space" ]
+  #   # abbrev: [ 'R&S', 'S' ]  # 無效
+  - name: en_sort
+    reset: 0
+    states: [ 個排, 序排 ]
+
+engine:
+  filters:
+    - simplifier@character_range_bhjm
+    - lua_filter@mix_cf2_ppr_filter
+#    - charset_filter@big5
+#    - charset_filter@gbk
+    # - lua_filter@charset_cjk_filter_plus
+    - reverse_lookup_filter@e_reverse_lookup #為用 en_sort_filter 判斷 os 是否會因 comment 過長崩潰，去刪節 comment 長度，故移前。
+    - lua_filter@en_sort_filter  #lua_filter 一定要放在 uniquifier 之前，因某些計算會先算，如抓取候選條，會去重不到。
+    - lua_filter@convert_english_filter
+    - lua_filter@convert_japan_filter
+    - simplifier@emoji_switch
+    - simplifier@zh_cn
+    - lua_filter@back_mark_filter@back_mark
+    - lua_filter@back_mark_filter@back_mark_series
+    # - simplifier@back_mark
+    # - simplifier@back_mark_series
+    - simplifier@punct_mark
+    - reverse_lookup_filter@bpm_reverse_lookup
+    - uniquifier
+    - lua_filter@comment_filter_unicode  # unicode 和 debug 分開，同時開啟無法記憶
+    # - lua_filter@comment_filter_debug  # unicode 和 debug 分開，同時開啟無法記憶
+    # - lua_filter@comment_filter_unicode_debug
+  processors:
+    # - lua_processor@lua_tran_kp  #使 lua 之 mf_translator 數字和計算機功能可用小鍵盤輸入。
+    # - lua_processor@mix_kp_return  #合併 lua_tran_kp 和 return 上屏模式切換。
+    - lua_processor@mix_kp_space
+    - ascii_composer
+    - recognizer
+    - key_binder
+    - recognizer@recognizer2
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+    # - fluency_editor
+  segmentors:
+    - ascii_segmentor
+    - matcher
+    - matcher@recognizer2
+    - abc_segmentor
+    - affix_segmentor@emoji_series
+    - affix_segmentor@easy_en
+    # - affix_segmentor@easy_en_upper
+    # - affix_segmentor@easy_en_script
+    - affix_segmentor@japan
+    - affix_segmentor@cyr2
+    - affix_segmentor@gr2
+    - affix_segmentor@fs2
+    - affix_segmentor@reverse2_lookup
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - punct_translator
+    - lua_translator@lua_custom_phrase
+    - table_translator@emoji_series
+    - table_translator@easy_en
+    - table_translator@easy_en_upper
+    # - script_translator@easy_en_script
+    - script_translator@japan
+    - script_translator@cyr2
+    - script_translator@gr2
+    - script_translator@fs2
+    - script_translator@reverse2_lookup
+    - script_translator
+    - lua_translator@mf_translator
+    # - lua_translator@t_translator
+    - lua_translator@email_url_translator
+    - lua_translator@instruction_dbpmf
+################################# lua 引用 ####################################
+mf_translator:
+  prefix: "'/"
+  # prefix: "`"
+
+lua_custom_phrase:
+  user_dict: "bopomo_onion_double_mixin_phrase"
+  # user_dict: "bopomo_onion_double_phrase"
+  # user_dict: "lua_custom_phrase"
+################################### 濾鏡 ######################################
+zh_cn:
+  opencc_config: tw2s.json
+  tips: all
+  tags: [ abc ]
+
+emoji_switch:
+  opencc_config: emoji_t.json
+  option_name: emoji_segestion
+  tags: [ abc ]
+#  tips: all #在emoji後面加註文字
+
+back_mark_series:
+  opencc_config: back_mark_series.json
+  option_name: back_mark
+  tags: [ emoji_series ]
+
+back_mark:
+  opencc_config: back_mark.json
+  option_name: back_mark
+  tags: [ abc, fs2, japan ]
+
+# back_mark_series:
+#   opencc_config: back_mark_series.json
+#   option_name: back_mark_series
+#   show_in_comment: true
+#   tags: [ emoji_series ]
+#   tips: all #char #none
+#   comment_format:
+#     - erase/^.*〕.+$/  #去除一個條目有多個轉換。
+#     - erase/^.+〔.*$/  #去除一個條目有多個轉換。
+#     - xform/^/  /  #沒 comment 的條目不會因此多兩空白。
+#     - xform/@/ /
+
+# back_mark:
+#   opencc_config: back_mark.json
+#   option_name: back_mark
+#   show_in_comment: true
+#   tags: [ abc ]
+#   tips: char #all #none
+#   comment_format:
+#     # - erase/^.*〕.+$/  #去除一個條目有多個轉換。
+#     # - erase/^.+〔.*$/  #去除一個條目有多個轉換。
+#     - xform/^/  /  #沒 comment 的條目不會因此多兩空白。
+#     - xform/@/ /
+
+punct_mark:
+  opencc_config: punct_mark.json
+  option_name: punct_mark
+  show_in_comment: true
+  tags: [ punct ]
+  tips: all
+  comment_format:
+    - erase/^.*〔.*〕.+$/
+    - erase/^.+〔.*〕$/
+
+en_sort_filter:
+  tags: [ easy_en ]
+
+convert_english_filter:
+  tags: [ easy_en ]
+
+convert_japan_filter:
+  tags: [ japan ]
+
+character_range_bhjm:
+  opencc_config: ocm_moedict_big5e_hkscs_jis.json #ocm_big5e_hkscs_jis.json #bpm_big5e_hkscs_jis.json #big5e_hkscs_jis.json #big5ehkscsjpk.json #s2tw.json #t2tw.json
+  option_name: character_range_bhjm
+  tags: [ abc, reverse2_lookup ]
+#  tips: all
+
+# mix_cf2_ppr_filter:
+#   tags: [ abc, reverse2_lookup, punct ]
+
+# charset_cjk_filter_plus: #需要開啟，否則 lua_translator 中的 Unicode 將被遮屏。
+#   tags: [ abc, reverse2_lookup ]
+
+# only_cjk_filter:
+#   tags: [ abc ]
+
+# big5:
+#   tags: [ abc ]
+# gbk:
+#   tags: [ abc ]
+################################### 選單 ######################################
+menu:
+  alternative_select_keys: "1234567890"
+  page_size: 8 #6
+################################### 拼寫 ######################################
+speller:
+  alphabet: "abcdefghijklmnopqrstuvwxyz; ,./"
+  initials: "abcdefghijklmnopqrstuvwxyz"
+  finals: "; ,./"
+  delimiter: "\\" #"\\`" #" \\" " `" #"`" #"\\"
+  use_space: true
+  algebra:
+##### 非正確注音（補空碼或慣用發音）轉寫 #####
+    - xform/[)(]//
+##### 去掉「e」空格編碼 #####
+    - erase|^ｅ$|
+##### 韓文HNC轉寫開始 #####
+    - derive/^(!)l/$1r/
+    - derive/^(![^!]+)l/$1r/
+    - derive/^(!)x/$1ng/
+    - derive/^(![^!]+)x/$1ng/
+    - derive/^(![^!]*)i/$1y/
+    - derive/^(![^!]*)y([aueo])/$1i$2/
+    - derive/^(!)p/$1f/
+    - derive/^(![^!]+)p$/$1f/
+##### 韓文HNC轉寫結束 #####
+##### 日文轉寫開始 #####
+## 符號
+    - derive|^(!!)-$|$1ev|
+    - derive|^(!!)[/]$|$1av|
+    - derive|^(!!),,$|$1sv|
+    - derive|^(!!)[.];$|$1ov|
+    - derive|^(!!),;$|$1vv|
+    - derive|^(!!)--$|$1eev|
+    - derive|^(!!)-$|$1!ev|
+    - derive|^(!!)[/]$|$1!av|
+    - derive|^(!!),,$|$1!sv|
+    - derive|^(!!)[.];$|$1!ov|
+    - derive|^(!!),;$|$1!vv|
+    - derive|^(!!)--$|$1!eev|
+    - derive/^(!!)xx$/$1shime/
+    - derive/^(!!)xx$/$1sime/
+    - derive/^(!!)(xx)$/$1!$2/
+    - derive/^(!!)(shime)$/$1!$2/
+    - derive/^(!!)(sime)$/$1!$2/
+    - derive/^(!!)noma$/$1dou/
+    - derive/^(!!)dou$/$1onaji/
+    - derive/^(!!)dou$/$1onazi/
+    - derive/^(!!)dou$/$1odoriji/
+    - derive/^(!!)dou$/$1odorizi/
+## 小字
+    - derive/^(!!!?)xtu$/$1ltu/
+    - derive/^(!!!?)xtu$/$1xtsu/
+    - derive/^(!!!?)xtu$/$1ltsu/
+    - derive/^(!!!?)x([aeiou])/$1l$2/
+    - derive/^(!!!?)x(y[auo]|wa)$/$1l$2/
+    - derive/^(!!!?)xke$/$1lke/
+    - derive/^(!!)xke$/$1ke/
+    - derive/^(!!!?)xka$/$1lka/
+    - derive/^(!!)xka$/$1ka/
+## 促音+拗音
+    - derive/^(!!!?)ssh([auo])$/$1ssy$2/
+    - derive/^(!!!?)cch([auo])$/$1ccy$2/
+    - derive/^(!!!?)cch([auo])$/$1tty$2/
+    - derive/^(!!!?)jj([auo])$/$1zzy$2/ #っじゃ
+    - derive/^(!!!?)jj([auo])$/$1jjy$2/ #っじゃ
+    - derive/^(!!!?)ddy([auo])$/$1zzy$2/ #っぢゃ
+    - derive/^(!!!?)ddy([auo])$/$1jj$2/ #っぢゃ
+## 促音
+    - derive/^(!!!?)cchi$/$1tti/
+    - derive/^(!!!?)sshi$/$1ssi/
+    - derive/^(!!!?)ffu$/$1hhu/
+    - derive/^(!!!?)ttsu$/$1ttu/
+    - derive/^(!!!?)jji$/$1zzi/
+## 拗音
+    - derive/^(!!!?)sh([auo])$/$1sy$2/
+    - derive/^(!!!?)ch([auo])$/$1cy$2/
+    - derive/^(!!!?)ch([auo])$/$1ty$2/
+    - derive/^(!!!?)j([auo])$/$1jy$2/
+    - derive/^(!!!?)j([auo])$/$1zy$2/
+    - derive/^(!!!?)dy([auo])$/$1j$2/
+    - derive/^(!!!?)dy([auo])$/$1zy$2/
+## 一般
+    - derive/^(!!!?)shi$/$1si/
+    - derive/^(!!!?)chi$/$1ti/
+    - derive/^(!!!?)tsu$/$1tu/
+    - derive/^(!!!?)fu$/$1hu/
+    - derive/^(!!!?)ji$/$1zi/
+    # - derive/^(!!!?)u$/$1wu/  #少用精簡
+## 特殊
+    - xform/^(!!!?)dvyu$/$1dyu/ # デュ #特殊片假名被其他正則不轉寫。
+##### 日文轉寫結束 #####
+### 日文特殊符號轉平假名尾綴也可輸入
+    # - derive/^\!\!(noma|dou|onaji|onazi|odoriji|odorizi)$/\!\!\!$1/
+##### 把外語言轉大寫或帶符號，不被注音正則影響 #####
+    - erase|^@[/;,.-]+$| #消除英文標點符號(非[a-z]編碼)
+    - erase|^!![/;,.-]+$| #消除日文標點符號(非[a-z]編碼)
+    # - 'xlit|/;,.-|%"<>_|' #注音佔用到的五個符號鍵位 #A|
+    # - 'xlit|/;,.-"|斜分逗點橫分|'
+### 各語言標點、組合字符先行轉寫（標點適應方案，多轉其他編碼） ###
+    # - derive/^!!(<<)$/$1< / #日語波浪符「〜」增加輸入方式（,,,）
+    # - derive/^!!(<<)$/$1> / #日語波浪符「〜」增加輸入方式（,,.）
+    # - derive/^!!(_)$/$1< / #日語長音「ー」增加輸入方式（-,）
+    # - derive/^!!(_)$/$1> / #日語長音「ー」增加輸入方式（-.）
+    # - derive/^@(<<)$/$1" / #拉丁波浪符「~」增加輸入方式（,,;）
+    # - derive/^@(_)$/$1" / #拉丁連字號「-」增加輸入方式（-;）
+#############################################
+### 拉丁 ###
+    # - xform|^@([%"<>_]+)$|$1 | #拉丁(標點)
+    - xform|^@;;([a-z]+)$|\U$1\EQQ;| #拉丁(組合字符尾綴)「;;」
+    - xform|^@([a-z]+)"$|\U$1\E;| #拉丁(大寫尾綴)「;」
+    - xform|^@([a-z]+)$|\U$1\E | #拉丁(小寫尾綴)「/」
+### 日語 ###
+    - xform|^!!!!([a-z]+)$|\U$1\EQQ,| #日語(濁点與半濁点)
+    - derive|^([A-Z]+QQ),$|$1\.| #日語(濁点與半濁点)
+    # - xform|^!!([%"<>_]+)$|$1 | #日語(標點)
+    - xform|^!!([a-z]+)$|\U$1\E\.| #日語(片假名尾綴)
+    - xform|^!!!([a-z]+)$|\U$1\E,| #日語(平假名尾綴)
+### 韓語 ###
+    - xform|^!([a-z]+)$|\U$1\E\/| #韓語(一般字母無次尾綴)
+    - xform|^!([a-z]+)\/\/$|\U$1\EWW\/| #韓語(會合併單音尾綴) 單音與拉丁同次後綴碼，需先轉走
+    - xform|^!([a-z]+)\/$|\U$1\E\/| #韓語(普通單音尾綴) 單音與拉丁同次後綴碼，需先轉走
+###########
+    - xform/Z/`Q/
+    - xform/C/`W/
+    - xform/S/`T/
+    - xform/E/`Y/
+    - xform/A/`P/
+    - xform/I/`D/
+    - xform/O/`F/
+    - xform/U/`H/
+    - xform/M/`J/
+    - xform/N/`L/
+    - xform/K/`X/
+    - xform/G/`V/
+    - xform/R/`B/
+########################################
+    - xform/iu/iU/ #iou
+    - xform/ui/uI/ #uei
+    - xform/ong/ung/
+    - xform/yi?/i/
+    - xform/wu?/u/
+    - xform/iu/v/
+    - xform/([jqx])u/$1v/
+    - xform/([iuv])n/$1en/
+    - xform/zhi?/Z/
+    - xform/chi?/C/
+    - xform/shi?/S/
+    - xform/([zcsr])i/$1/
+    - xform/ai/A/
+    - xform/ei/I/
+    - xform/ao/O/
+    - xform/ou/U/
+    - xform/ang/K/
+    - xform/eng/G/
+    - xform/an/M/
+    - xform/en/N/
+    - xform/er/R/
+    - xform/eh/E/
+    - xform/([iv])e/$1E/
+##### 內嵌注音文 #####（注音雙拼單已有調出單注音方式，故這裡不再輸出單注音）
+    - erase|^＊([bpmfdtnlgkhjqxZCSrzcsiuvaoeEAIOUMNKGR12345])$|| #消除單個注音
+    # - xform|^＊＊|| #開頭「＊＊」使注音文不被前面縮略，該正則回復。
+    - xform|^＊＊(.+)$|$1~|  #開頭「＊＊」轉成末尾「~」，使注音文不被後面簡化給縮略。
+##### 多國語言轉回正常 #####
+    - xform/`Q/Z/
+    - xform/`W/C/
+    - xform/`T/S/
+    - xform/`Y/E/
+    - xform/`P/A/
+    - xform/`D/I/
+    - xform/`F/O/
+    - xform/`H/U/
+    - xform/`J/M/
+    - xform/`L/N/
+    - xform/`X/K/
+    - xform/`V/G/
+    - xform/`B/R/
+##### 多國語言防衝突，先轉小寫和開頭加「`」開 #####
+    - xform|^([A-Z]+)([ ,./;])$|`\L$1\E$2|
+###########################
+    - xform/^([bpmfdtnlgkhjqxZCSrzcs])v(\d~?)$/$1y$2/
+    - xform/^v/y/
+    - xform/^([bpmfdtnlgkhjqxZCSrzcs])iO/$1q/
+    - xform/^([bpmfdtnlgkhjqxZCSrzcs])iU/$1c/
+    - xform/^([bpmfdtnlgkhjqxZCSrzcs])(uA|iM)/$1m/
+    - xform/^([bpmfdtnlgkhjqxZCSrzcs])uo/$1o/
+    - xform/^([bpmfdtnlgkhjqxZCSrzcs])iE/$1p/
+    - xform/^([bpmfdtnlgkhjqxZCSrzcs])[vu]N/$1v/
+    - xform/^([bpmfdtnlgkhjqxZCSrzcs])[vu]G/$1b/
+    - xform/^([bpmfdtnlgkhjqxZCSrzcs])(vE|uI)/$1l/
+    - xform/^([bpmfdtnlgkhjqxZCSrzcs])[ui]a/$1z/
+    - xform/^([bpmfdtnlgkhjqxZCSrzcs])[ui]K/$1x/
+    - xform/^([bpmfdtnlgkhjqxZCSrzcs])[vu]M/$1n/
+    - xform/^([bpmfdtnlgkhjqxZCSrzcs])iN/$1r/
+    - xform/^([bpmfdtnlgkhjqxZCSrzcs])iG/$1t/
+    - xform/^([aoeEAIOUMNKGR]\d~?)$/o$1/
+    - xform/^([rZSCzscyui])(\d~?)$/$1i$2/
+    - derive/^([yui])i(\d~?)$/$1e$2/
+    - 'xlit|ORUAKMNGEIZSC|wrdjshfgkkwav|'
+##### 容錯碼 #####
+## （可放前面，放後面，用兩碼加聲調下，改寫較直覺容易）
+## （只有兩碼兩碼輸出才設容錯碼，雙拼可簡化版則沒有）
+    # - derive/^([jqx])y/$1u/  #「ㄐㄑㄒ」+「ㄩ」→「ㄐㄑㄒ」+「ㄨ」
+    # - derive/^([bpmdt])i/$1y/  #「ㄅㄆㄇㄉㄊ」+「ㄧ」→「「ㄅㄆㄇㄉㄊ」」+「ㄩ」
+    # - derive/^([fgkh])u/$1y/  #「ㄈㄍㄎㄏ」+「ㄨ」→「「ㄈㄍㄎㄏ」」+「ㄩ」
+    # - derive/^([fgkh])u/$1i/  #「ㄈㄍㄎㄏ」+「ㄨ」→「「ㄈㄍㄎㄏ」」+「ㄧ」
+    # - derive/^([rwavzsc])i/$1y/  #「ㄖㄓㄔㄕㄖㄗㄘㄙ」+「ㄧ」→「「ㄖㄓㄔㄕㄖㄗㄘㄙ」」+「ㄩ」
+###########################
+    #關# - derive/^([a-z][a-z])\d$/$1/
+    - abbrev/^([a-z][a-z])\d$/$1/
+    #關# - abbrev/^([yui])i\d$/$1/ #
+    #關關# - derive/^([yui])i(\d)$/$1$2/
+    #關# - abbrev/^([yui])i(\d)$/$1$2/
+    #關# - abbrev/^([abcdfghjklmnopqrstvwxz])[a-z](\d)$/$1$2/
+##### 多國語言最後處理 #####
+    #關# - derive|^`([a-z]+)[ ,./;]$|$1|  #多國語言簡化，去掉尾綴。
+    - abbrev|^`([a-z]+)[ ,./;]$|$1|  #多國語言簡化，去掉尾綴。
+    - xform|^`([a-z]+[ ,./;])$|$1|  #多國語言防衝突，轉回。
+###########################
+    - xform|~||  #開頭「＊＊」轉成末尾「~」，使注音文不被前面簡化給縮略。此條回復。
+    #之前聲調# - "xlit|12345|;/.,'|"
+    - "xlit|12345| /,;.|"
+##### 內嵌單注音 #####
+    # - "xlit|１２３４５ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ| /,;.abcdefghijklmnopqrstuvwxyz|"
+    - "xlit|１２３４５ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ| /,;.ABCDEFGHIJKLMNOPQRSTUVWXYZ|"
+    ##### e注音+空白（不局限，較混雜）
+    # - derive|^([A-Z][A-Z])$|\L$1\E |
+    # - xform|^([A-Z][A-Z])$|\L$1\E|
+    # #關# - abbrev|^([A-Z][A-Z])$|\L$1\E|
+    # - xform|^([E])([ /,;.])$|\L$1\E$2|
+    ##### e注音+空白（局限單個外語字用）
+    - abbrev|^([A-Z][A-Z])$|\L$1\E|
+    - xform|^([A-Z][A-Z])$|\L$1\E |  #e注音+空白
+    - xform|^([E])([ /,;.])$|\L$1\E$2|  #聲調
+################################### 主翻譯器 ###################################
+translator:
+  dictionary: bopomo_onion_double_mixin.extended
+  prism: bopomo_onion_double_mixin_s1_t2
+  # enable_charset_filter: false
+  enable_completion: false #true  #次新版該條目為詞條自動補全，最新版改於下方條目控制，最新版於 script_translator 時，該條目只補全單字音節。
+  enable_word_completion: false  # 大於 4 音節的詞條自動補全，librime > 1.11.2
+  enable_user_dict: true
+  # initial_quality: 0
+  preedit_format:
+###############
+    - xform/\\/@/
+    - xform|^([a-z@,./ ;]+)$|\U$1\E\t（$1）|
+    - xform|([A-Z]),|$1，|
+    - xform|([A-Z])[.]|$1．|
+    - xform|([A-Z])[/]|$1／|
+    - xform|([A-Z]);|$1；| #一聲變四聲
+    - xform|([A-Z]) |$1␣| #＇ #空白成一聲
+    - "xlit|ABCDEFGHIJKLMNOPQRSTUVWXYZ|ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ|"
+###############
+    # - 'xform/([a-z])([a-z])e/$2$1☯/'
+##### 容錯碼備註 #####
+    # - 'xform|([jqx])([u])|$1y!|'  #「ㄐㄑㄒ」+「ㄩ」→「ㄐㄑㄒ」+「ㄨ」
+    # - 'xform|([bpmdt])([y])|$1i!|'  #「ㄅㄆㄇㄉㄊ」+「ㄧ」→「「ㄅㄆㄇㄉㄊ」」+「ㄩ」
+    # - 'xform|([fgkh])([y])|$1u!|'  #「ㄈㄍㄎㄏ」+「ㄨ」→「「ㄈㄍㄎㄏ」」+「ㄩ」
+    # - 'xform|([fgkh])([i])|$1u!|'  #「ㄈㄍㄎㄏ」+「ㄨ」→「「ㄈㄍㄎㄏ」」+「ㄧ」
+    # - 'xform|([rwvazsc])([y])|$1i!|'  #「ㄖㄓㄔㄕㄖㄗㄘㄙ」+「ㄧ」→「「ㄖㄓㄔㄕㄖㄗㄘㄙ」」+「ㄩ」
+###############
+    - 'xform/([a-z])([a-z])/$1\U$2\E/'
+    - "xlit|ASDFGHJYUIEW|ㄚㄤㄡㄣㄥㄢㄞㄩㄨㄧㄜㄠ|"
+    - 'xform/([wraszcviuy])ㄧ/$1ㄭ/' #iuy
+    - 'xform/([iuy])ㄜ/$1ㄭ/'
+    - 'xform/Q/:ㄧㄠ/'
+    - 'xform/R/:ㄧㄣ\|ㄦ/'
+    - 'xform/T/:ㄧㄥ/'
+    - 'xform/O/:ㄛ\|ㄨㄛ/'
+    - 'xform/P/:ㄧㄝ/'
+    - 'xform/K/:ㄟ\|ㄝ/'
+    - 'xform/L/:ㄩㄝ\|ㄨㄟ/'
+    - 'xform/Z/:ㄧㄚ\|ㄨㄚ/'
+    - 'xform/X/:ㄧㄤ\|ㄨㄤ/'
+    - 'xform/C/:ㄧㄡ/'
+    - 'xform/V/:ㄨㄣ\|ㄩㄣ/'
+    - 'xform/B/:ㄨㄥ\|ㄩㄥ/'
+    - 'xform/N/:ㄨㄢ\|ㄩㄢ/'
+    - 'xform/M/:ㄧㄢ\|ㄨㄞ/'
+#######
+    - 'xform/(o):ㄧㄣ\|ㄦ/$1:ㄦ/'
+    - 'xform/([bpmdtnljqx]):ㄧㄣ\|ㄦ/$1:ㄧㄣ/'
+    - 'xform/([bmfiuo]):ㄛ\|ㄨㄛ/$1:ㄛ/'
+    - 'xform/([dtngkhwvarzcs]):ㄛ\|ㄨㄛ/$1:ㄨㄛ/'
+    - 'xform/([bpmfdtnlgkhwvarzcsu]):ㄟ\|ㄝ/$1:ㄟ/' #v
+    - 'xform/([yi]):ㄟ\|ㄝ/$1:ㄝ/'
+    - 'xform/([dtgkhwvarzcs]):ㄩㄝ\|ㄨㄟ/$1:ㄨㄟ/'
+    - 'xform/([jqxl]):ㄩㄝ\|ㄨㄟ/$1:ㄩㄝ/'
+    - 'xform/([pdnljqx]):ㄧㄚ\|ㄨㄚ/$1:ㄧㄚ/'
+    - 'xform/([gkhavw]):ㄧㄚ\|ㄨㄚ/$1:ㄨㄚ/'
+    - 'xform/([dnljqx]):ㄧㄤ\|ㄨㄤ/$1:ㄧㄤ/'
+    - 'xform/([ghavw]):ㄧㄤ\|ㄨㄤ/$1:ㄨㄤ/' #[gkhavw]ㄎㄧㄤ
+    - 'xform/([k]):ㄧㄤ\|ㄨㄤ/$1:ㄨㄤ\|ㄧㄤ/' #校正：ㄎㄧㄤ少用，ㄎㄨㄤ較常用
+    - xform ([k]):ㄨㄤ\|ㄧㄤ([;,./]) $1:ㄨㄤ$2
+    - 'xform/([dtnlgkhwvarzcs]):ㄨㄣ\|ㄩㄣ/$1:ㄨㄣ/'
+    - 'xform/([jqx]):ㄨㄣ\|ㄩㄣ/$1:ㄩㄣ/'
+    - 'xform/([dtnlgkhwvarzcs]):ㄨㄥ\|ㄩㄥ/$1:ㄨㄥ/'
+    - 'xform/([jqx]):ㄨㄥ\|ㄩㄥ/$1:ㄩㄥ/'
+    - 'xform/([dtngkhwvarzcs]):ㄨㄢ\|ㄩㄢ/$1:ㄨㄢ/' #l
+    - 'xform/([jqx]):ㄨㄢ\|ㄩㄢ/$1:ㄩㄢ/'
+    - 'xform/([bpmdtnljqx]):ㄧㄢ\|ㄨㄞ/$1:ㄧㄢ/'
+    - 'xform/([gkhwva]):ㄧㄢ\|ㄨㄞ/$1:ㄨㄞ/'
+#######
+    #關# - "xform|([（@][abcdfghjklmnopqrstvwxz])([;/, .])|$1⁎$2|"  #只有聲母加聲調時，其可能省略韻母之提示。
+    #關# - "xform|([（@][yui])([;/, .])|$1₊$2|"  #只有ㄧㄨㄩ加聲調時，其可能省略韻母之提示。
+    #之前聲調# - "xlit|bpmfdtnlgkhjqxrzcsiuywvao;/.,'|ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄖㄗㄘㄙㄧㄨㄩㄓㄔㄕ◌ˉˊˇˋ˙|"
+    #之前聲調# - "xlit|bpmfdtnlgkhjqxrzcsiuywvao;/,'.|ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄖㄗㄘㄙㄧㄨㄩㄓㄔㄕ◌ˉˊˇˋ˙|"
+    - "xlit|bpmfdtnlgkhjqxrzcsiuywvao /,;.|ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄖㄗㄘㄙㄧㄨㄩㄓㄔㄕ◌ˉˊˇˋ˙|"
+##### 內嵌單注音修正 #####
+    - 'xform|e[^@）]+([@）])|注$1|'
+    - 'xform|e([@）])|空$1|'
+    - 'xform|\t（空）$|\t《雙拼注音鍵位說明》|'
+    #關# - 'xform|\t（e）$|\t《雙拼注音鍵位說明》|'
+#####
+    # - 'xform|e[^@）]+([@）])|㊟$1|'
+    # - 'xform|e([@）])|∅$1|'
+    # - 'xform|\t（∅）$|\t《雙拼注音鍵位說明》|'
+############################
+    - "xlit|ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ，．／；␣@|abcdefghijklmnopqrstuvwxyz,./;ₛ |" #₋ₛ
+    # - "xlit|ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ，．／；␣@|ABCDEFGHIJKLMNOPQRSTUVWXYZ,./;ₛ |" #₋ₛ
+    - 'xform/://'
+########################################################
+  # #### grammar 組句校正 ####
+  # ## 以下三項不用開啟，開啟末尾「grammar:/hant?」即可匯入，除非要修改grammar設定。
+  # # contextual_suggestions: true  #是否使用語言模型優化輸出結果〔需配合grammar使用〕
+  # # max_homophones: 7  #最大同音簇長度〔需配合grammar使用〕
+  # # max_homographs: 7  #最大同形簇長度〔需配合grammar使用〕
+  # max_sentences: 5 #10  #支持多句子候選輸出〔需配合grammar最大同音簇長度max_homophones大於1使用〕
+################################### 調出 Easy 英語 ######################################
+easy_en:
+  tag: easy_en
+  dictionary: easy_en_lower #easy_en_super #easy_en_b
+  # enable_encoder: false
+  # encode_commit_history: false
+  enable_sentence: false
+  enable_completion: true
+  # sentence_over_completion: false
+  enable_user_dict: false
+  # strict_spelling: false
+  # spelling_hints: 2
+  # initial_quality: 1000
+  prefix: "'."
+  # suffix: " "
+  tips: "《Easy》▶"
+  closing_tips: "◀《Easy》"
+  extra_tags:
+    - easy_en_upper
+    # - easy_en_script
+  preedit_format:
+    - xform/^/《Easy》/
+    # - xform/》;/》; /
+    # - xform|》[/]|》/ |
+    # - xform|》'|》' |
+    - 'xform/\\/ /'
+    # - 'xform/^ˉ/ /'
+  comment_format:
+    - xform/.+//  #刪除尚未輸入完整碼之提示 ~abc
+  #   # - xform|[~a-z;/.'-]+||
+  #   - xform/^.+⌗// #easy_en_super用
+  #   - xform|^[ a-z;/.'-]+|| #easy_en_super用
+  #   - xform/@@/\n          /
+  #   - xform/@/ /
+
+# easy_en_script:
+#   __include: /easy_en
+#   tag: easy_en_script
+#   # enable_encoder: true
+#   enable_completion: false
+#   enable_sentence: false
+#   enable_user_dict: false
+#   # spelling_hints: 1
+#   # initial_quality: 0
+#   extra_tags: []
+#   # comment_format: []
+
+easy_en_upper:
+  tag: easy_en_upper
+  dictionary: easy_en_upper
+  # enable_encoder: false
+  # encode_commit_history: false
+  enable_sentence: false
+  enable_completion: false
+  # sentence_over_completion: false
+  enable_user_dict: false
+  preedit_format:
+    - xform/^/《Easy》/
+    - xform/\\/ /
+
+e_reverse_lookup:
+  tags: [ easy_en ]
+  overwrite_comment: true
+  dictionary: easy_en_lcomment #easy_en_super
+  comment_format:
+    # - xform/^.+⌗// #easy_en_super用
+    # - xform|^[ a-z;/.'-]+|| #easy_en_super用
+    - xform/@@/\n          /
+    - xform/@/ /
+################################『日語假名輸入漢字』##################################
+japan:
+  tag: japan
+  dictionary: jpnin1.extended
+  # enable_charset_filter: false
+  enable_completion: false
+  enable_user_dict: true
+  prefix: "',"
+  suffix: "'"
+  tips: "《純日語》▶"
+  closing_tips: "◀《純日語》"
+  disable_user_dict_for_patterns:
+    - ^-{1,2}$
+    # - ^[.]$
+    # - ^[aiueohn]$
+    # - ^[kstnhmrgzdbp][aiueo]$
+    # - ^[sc]hi$
+    # - ^tsu$
+    # - ^fu$
+    # - ^y[auo]$
+    # - ^w[ao]$
+    # - ^n$
+    # - ^[kgsztnhbpmr]y[auo]$
+    # - ^[sc]h[auo]$
+    # - ^j[auo]$
+  preedit_format:
+    - xform/'[[]'?/A/
+    - xform/^/《純日語》/
+    - xform/^《純日語》(.+)A$/$1《純日語》/
+    - xform/A//
+    - "xlit|abcdefghijklmnopqrstuvwxyz|ABCDEFGHIJKLMNOPQRSTUVWXYZ|"
+    - 'xform/\\/ /'
+########################### 西里爾字母 ###################################
+cyr2:
+  tag: cyr2
+  dictionary: cyrillic.extended
+  # enable_charset_filter: false
+  enable_completion: false
+  enable_user_dict: true
+  prefix: "']"
+  suffix: "'"
+  tips: "《俄》▶"
+  closing_tips: "◀《俄》"
+  disable_user_dict_for_patterns:
+    - ^[a-z]{1}[;/]?$
+    - ^b[fir][;/]?$
+    - ^eb[;/]?$
+    - ^nu[;/]?$
+    - ^rk[;/]?$
+    - ^wy[;/]?$
+    - ^[a-z]+;;$
+  preedit_format:
+    - xform/^/《俄》/
+    - 'xform/\\/ /'
+############################# 希臘字母 #################################
+gr2:
+  tag: gr2
+  dictionary: greek.extended
+  # enable_charset_filter: false
+  enable_completion: false
+  enable_user_dict: true
+  prefix: "'["
+  suffix: "'"
+  tips: "《希》▶"
+  closing_tips: "◀《希》"
+  disable_user_dict_for_patterns:
+    - ^[a-z]{1}[;/]?$
+  preedit_format:
+    - xform/^/《希》/
+    - 'xform/\\/ /'
+################################### 全形 ######################################
+fs2:
+  tag: fs2
+  dictionary: fullshape.extended
+  prism: fullshape
+  # enable_charset_filter: false
+  enable_completion: false
+  enable_user_dict: true
+  prefix: "'="
+  suffix: "'"
+  tips: "《全》▶"
+  closing_tips: "◀《全》"
+  disable_user_dict_for_patterns:
+    - ^[-a-z,./]{1}[;/]?$
+  preedit_format:
+    - xform/^/《全》/
+    - 'xform/\\/ /'
+############################## 以下為系列符號 ##########################################
+emoji_series:
+  tag: emoji_series
+  dictionary: symbols_bpmf
+  prism: symbols_bpmf_double
+  # enable_charset_filter: false
+  # enable_encoder: false
+  # encode_commit_history: false
+  enable_sentence: false
+  enable_completion: false
+  # sentence_over_completion: false
+  enable_user_dict: true
+  prefix: ";"
+  # suffix: "'"
+  tips: "《emoji集》▶"
+  closing_tips: "◀《emoji集》"
+  preedit_format:
+    __include: element_bopomo_double:/preedit_format
+################################ 以下為使用ooo反查注音 #############################
+reverse2_lookup:
+  tag: reverse2_lookup
+  dictionary: cangjie5
+  # enable_charset_filter: false
+  enable_completion: false
+  enable_user_dict: true
+  prefix: "="
+  # suffix: "'"
+  tips: "《反查》▶"
+  closing_tips: "◀《反查》"
+  preedit_format:
+#    - "xlit|abcdefghijklmnopqrstuvwxyz|ABCDEFGHIJKLMNOPQRSTUVWXYZ|"
+    - "xlit|abcdefghijklmnopqrstuvwxyz|日月金木水火土竹戈十大中一弓人心手口尸廿山女田難卜符|"
+    - xform/^/《反查》/
+#    - 'xform/`/  /'
+    - 'xform/\\/ /'
+
+bpm_reverse_lookup:
+  tags: [ reverse2_lookup ]
+  overwrite_comment: true
+  dictionary: bopomo_onion_double.extended
+  comment_format:
+    - xform/iu/iU/ #iou
+    - xform/ui/uI/ #uei
+    - xform/ong/ung/
+    - xform/yi?/i/
+    - xform/wu?/u/
+    - xform/iu/v/
+    - xform/([jqx])u/$1v/
+    - xform/([iuv])n/$1en/
+    - xform/zhi?/Z/
+    - xform/chi?/C/
+    - xform/shi?/S/
+    - xform/([zcsr])i/$1/
+    - xform/ai/A/
+    - xform/ei/I/
+    - xform/ao/O/
+    - xform/ou/U/
+    - xform/ang/K/
+    - xform/eng/G/
+    - xform/an/M/
+    - xform/en/N/
+    - xform/er/R/
+    - xform/eh/E/
+    - xform/([iv])e/$1E/
+    - xform/1//
+    # - xform/＊(\w+)/\{$1\}/ #反查外掛使用[;]才需要。
+    - 'xlit|bpmfdtnlgkhjqxZCSrzcsiuvaoeEAIOUMNKGR2345|ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄓㄔㄕㄖㄗㄘㄙㄧㄨㄩㄚㄛㄜㄝㄞㄟㄠㄡㄢㄣㄤㄥㄦˊˇˋ˙|'
+################################### 符號處理 ####################################
+punctuator:
+  import_preset: punct_bopomo_double
+  full_shape:
+    #無法作用# "`" : {commit: "｀"}
+    '`' : '｀' #直出，等同{commit: "｀"}。
+    #原本# '/' : [ "、", "—", "──", "——", "⸺", "‧", "·", "●", "•", "・", "･" ]
+    #無法作用# '/' : {commit: "！"}
+    '/' : '！' #直出，等同{commit: "！"}。
+    "'" : [ "、", "—", "──", "——", "⸺", "‧", "·", "●", "•", "・", "･" ]
+  half_shape:
+    #無法作用# "`" : {commit: "`"}
+    '`' : '`' #直出，等同{commit: "`"}。
+    #原本# '/' : [ "、", "—", "──", "——", "⸺", "‧", "·", "●", "•", "・", "･" ]
+    #無法作用# '/' : {commit: "！"}
+    '/' : '！' #直出，等同{commit: "！"}。
+    "'" : [ "、", "—", "──", "——", "⸺", "‧", "·", "●", "•", "・", "･" ]
+  symbols:
+    #原本# "//" : [ "…", "⋯", "‥" ]
+    #原本# "///" : [ "……", "⁘", "⁙", "⁛" ]
+    "//" : []
+    "///" : []
+    "''" : [ "…", "⋯", "‥" ]
+    "'''" : [ "……", "⁘", "⁙", "⁛" ]
+################################# 按鍵處理 ######################################
+key_binder:
+  import_preset: default
+  bindings:
+    __include: element_bopomo_double:/key_binder_s1
+    __patch:
+      /@21/toggle: character_range_bhjm
+      /@24/toggle: character_range_bhjm
+      /@27/unset_option: character_range_bhjm
+      /@30/set_option: character_range_bhjm
+      /@33/set_option: character_range_bhjm
+    __append:
+    ## 上排切換(Mac)
+      - {accept: Control+Shift+9, toggle: en_sort, when: always} #誤按沒警示，避免誤按，可關閉！(「排序Easy如同英漢字典」開關）
+    ## 上排切換(Win)
+      - {accept: Control+Shift+parenleft, toggle: en_sort, when: always} #誤按沒警示，避免誤按，可關閉！(「排序Easy如同英漢字典」開關）
+    ## 切換樣態
+      - {accept: Control+equal, set_option: en_sort, when: always} #「easy」選單排序是否照英漢字典順序
+    ## 初始樣態(Mac)
+      - {accept: Control+Shift+equal, unset_option: en_sort, when: always} #「easy」選單排序是否照英漢字典順序
+    ## 初始樣態(Win)
+      - {accept: Control+Shift+plus, unset_option: en_sort, when: always} #「easy」選單排序是否照英漢字典順序
+
+editor:
+  bindings:
+    __include: element_bopomo_double:/editor
+    Return: confirm #使用 express_editor 時開啟 #commit_composition
+    KP_Enter: confirm #使用 express_editor 時開啟 #commit_composition
+########################## 用正則調出各種功能 ##############################
+recognizer:
+  patterns:
+    # uppercase: "^[A-Z][-_+.'0-9A-Za-z]*$"
+    # url: "^(https?:|ftp:|mailto:|file:).*$"
+    # email: "^[a-z][-_.0-9a-z]*@.*$"
+    ### 以下 ascii_punct 時按「`」欲不直接上屏，可增加：(?<![=`])`$|
+    punct: "(?<![='])'$|;;$|[']['][']?$|=(=?([[][[]?|[]][]]?|,,?|[.][.]?)|=(=?|9|0|''?)|``?|[0-9]|--?|;;?|[./]?[/]|'(=')?|''(='')?|[[]=[]]|[[][[]=[]][]]|9=0|,,=[.][.])$|([[][[]?|[]][]]?)'?$|[[]([]]|[[][]][]]|'[]]'|[[]'[]][]]')$"
+    #再整理：
+    # punct: ";;$|[/][/][/]?$|=(=?([[][[]?|[]][]]?|,,?|[.][.]?)|=(=?|9|0|''?)|``?|[0-9]|--?|;;?|[./]?[/]|'(=')?|''(='')?|[[]=[]]|[[][[]=[]][]]|9=0|,,=[.][.])$|([[][[]?|[]][]]?)'?$|[[]([]]|[[][]][]]|'[]]'|[[]'[]][]]')$"  #[[]([[]|[[]?')$|[]]([]]|[]]?')$
+    #原始# punct: ";;$|[[][[]?'?$|[]][]]?'?$|[[][]]$|[[][[][]][]]$|[[]'[]]'$|[[][[]'[]][]]'$|///?$|===?$|=``?$|=''?$|=''?=''?$|=[][][][]?$|=[][][][]?=[][][][]?$|=[-,./;][-,./;]?$|=,,=[.][.]$|=[0-9]$|=9=0$|==[].,90'[]+$"
+    # punct: ";;$|[[][[]?'?$|[]][]]?'?$|[[][]]$|[[][[][]][]]$|[[]'[]]'$|[[][[]'[]][]]'$|///?$|===?$|=``?$|=''?$|=''?=''?$|=[][][][]?$|=[][][][]?=[][][][]?$|=[-,./;][-,./;]?$|=,,=[.][.]$|=[0-9]$|=9=0$|==[].,90'[]+$|^e[a-z,./;'][a-z]?[,./;']?$"
+    ### 以下完成度高，但有bug，輸入中文接「 ;; 」後，再接「 ;[a-z] 」無法作用！
+    ### 以下[a-z]與[0-9]和[0-9]-[0-9]分開，使其可「數字鍵選字」！
+    ### 以下[-0-9]其中[-]為避免誤按跳掉！
+    ### 以下四則可使用：
+    ### 以下兩則用「(?:」精簡：
+    # emoji_series: "(?<!;);(?:[a-z]*|[a-z][;/]|[-0-9]|[0-9]-[0-9]?)$|(?<![a-z;]);;(?:[-0-9a-z]|[a-z][;/])$|(?<=[a-z;];);(?:[a-z]+|;?[a-z][;/]|[-0-9]|[0-9]-[0-9]?|;[-0-9a-z])$"
+    # emoji_series: "(?<!;);(?:[a-z]*|[a-z][;/])$|(?<=[a-z;];);[a-z]+[;/]?$|(?<![a-z;]);;[-0-9a-z][;/]?$|(?<=[a-z;];);;[-0-9a-z][;/]?$|(?<!;);[-0-9]$|(?<=[a-z;];);[-0-9]$|(?<!;);[0-9]-[0-9]?$|(?<=[a-z;];);[0-9]-[0-9]?$"
+    ### 以下兩則承上再修正「`[a-z]+」接「 ; 」和「 ;; 」問題！#
+    # emoji_series: "(?<!;);(?:[a-z]*|[a-z][;/]|[-0-9]|[0-9]-[0-9]?)$|(?<![a-z;]);;(?:[-0-9a-z]|[a-z][;/])$|(?<=[a-z;];);(?:[a-z]+|;?[a-z][;/]|[-0-9]|[0-9]-[0-9]?|;[-0-9a-z])$|(?:(?<=`[a-z])|(?<=`[a-z]{2})|(?<=`[a-z]{3})|(?<=`[a-z]{4}));;(?:[-0-9a-z]|[a-z][;/])$"
+    # emoji_series: "(?<!;);(?:[a-z]*|[a-z][;/])$|(?<=[a-z;];);[a-z]+[;/]?$|(?<![a-z;]);;[-0-9a-z][;/]?$|(?<=[a-z;];);;[-0-9a-z][;/]?$|(?<!;);[-0-9]$|(?<=[a-z;];);[-0-9]$|(?<!;);[0-9]-[0-9]?$|(?<=[a-z;];);[0-9]-[0-9]?$|(?<=`[a-z]);;[-0-9a-z][;/]?$|(?<=`[a-z]{2});;[-0-9a-z][;/]?$|(?<=`[a-z]{3});;[-0-9a-z][;/]?$|(?<=`[a-z]{4});;[-0-9a-z][;/]?$"
+    ### 以下一個，原本使用 ###
+    # emoji_series: "^;[a-z]*$|^;[a-z][;/]$|^;;[-0-9a-z][;/]?$|^;[0-9]$|^;[0-9]-[0-9]?$"
+    reverse2_lookup: "=[a-z]*$"
+    # reverse2_lookup: "=(?![;])[a-z;]*'?$" #這樣寫「=」「;」才不會打不出來
+    easy_en: "'[.]['a-z,./;-]*$"
+    japan: "',[a-z,./;-]*'?$"
+    cyr2: "'[]][a-z,./;-]*'?$"
+    gr2: "'[[][a-z,./;-]*'?$"
+    fs2: "'=[0-9a-z,./;-]*'?$"
+    # lua: "^[a-z][-_.0-9a-z]*@.*$|^(https?:|ftp:|mailto:|file:).*$|(?<![=`])`[a-z]*$|(?<![=`])`[;/'][a-z.,/'-]*$|(?<![=`])`[rq0-9.-][asrvxqwymd0-9.,/()^*+-]*$|(?<![=`])`[xucoi][0-9a-f]+$"
+    email_url_translator: "^[a-z][-_.0-9a-z]*@.*$|^(https?:|ftp:|mailto:|file:).*$"
+    mf_translator: "'/[-+*^/.,'();0-9a-z]*$"
+
+recognizer2:
+  patterns:
+    ### 以下完成度高，但有bug，輸入中文接「 ;; 」後，再接「 ;[a-z] 」無法作用！
+    ### 以下[a-z]與[0-9]和[0-9]-[0-9]分開，使其可「數字鍵選字」！
+    ### 以下[-0-9]其中[-]為避免誤按跳掉！
+    ### 以下四則可使用：
+    ### 以下兩則用「(?:」精簡（第一則，其「`[a-z]+」接「 ; 」和「 ;; 」皆無法作用！）：
+    # emoji_series: "(?:(?<![a-z;])|(?<=[a-z;];));(?:[a-z]*|[-0-9]|[0-9]-[0-9]?|;[-0-9a-z]|;?[a-z][;/])$"
+    emoji_series: ";(?:[a-z]*|[a-z][;/]|[-0-9]|[0-9]-[0-9]?)$|(?:(?<![a-z;])|(?<=[a-z;];));;(?:[-0-9a-z]|[a-z][;/])$"
+    ### 以下兩則承上再修正「`[a-z]+」接「 ; 」和「 ;; 」問題！#
+    # emoji_series: "(?:(?<![a-z;])|(?<=[a-z;];)|(?<=`[a-z])|(?<=`[a-z]{2})|(?<=`[a-z]{3})|(?<=`[a-z]{4}));(?:[a-z]*|[-0-9]|[0-9]-[0-9]?|;[-0-9a-z]|;?[a-z][;/])$"
+    # emoji_series: ";(?:[a-z]*|[a-z][;/]|[-0-9]|[0-9]-[0-9]?)$|(?:(?<![a-z;])|(?<=[a-z;];)|(?<=`[a-z])|(?<=`[a-z]{2})|(?<=`[a-z]{3})|(?<=`[a-z]{4}));;(?:[-0-9a-z]|[a-z][;/])$"
+
+# ## 以下不用開啟，開啟末尾「grammar:/hant?」即可匯入，除非要修改grammar設定。
+# grammar:
+#   # language: zh-hans-t-essay-bgw
+#   language: zh-hant-t-essay-bgw
+
+# __patch:
+#   # 使用八股文語言模型
+#   - grammar:/hant?
+#   # 用家自選配置
+#   - bopomo_onion_double.custom:/patch?
