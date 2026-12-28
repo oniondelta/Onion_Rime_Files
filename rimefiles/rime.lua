@@ -63,6 +63,7 @@
 --      - lua_filter@mix30_nil_comment_up_filter     --（關）（onion-array30） 合併 array30_nil_filter 和 array30_comment_filter 和 array30_spaceup_filter，三個 lua filter 太耗效能。
 --      - lua_filter@mix30_nil_comment_new_filter    --（引lua資料夾）（onion-array30） 合併 array30_nil_filter 和 array30_comment_filter，兩個 lua filter 太耗效能。
 --      - lua_filter@mix_cf2_miss_filter             --（引lua資料夾）（bopomo_onionplus 和 bo_mixin 全系列） 合併 charset_filter2 和 missing_mark_filter，兩個 lua filter 太耗效能。
+--      - lua_filter@mix_cf2_ppr_filter              --（引lua資料夾）（bopomo_onion_double_mixin 系列） 合併 charset_filter2 和 punct_preedit_revise_filter，兩個 lua filter 太耗效能。
 --      - lua_filter@mix_cf2_cfp_filter              --（引lua資料夾）（dif1） 合併 charset_filter2 和 comment_filter_plus，兩個 lua filter 太耗效能。
 --      - lua_filter@mix_cf2_cfp_smf_filter          --（關）（ocm_mixin） 合併 charset_filter2 和 comment_filter_plus 和 symbols_mark_filter，三個 lua filter 太耗效能。
 --      - lua_filter@ocm_mixin_filter                --（引lua資料夾）（ocm_mixin）同上條目，comment 附加改用 opencc 方式。
@@ -182,6 +183,11 @@ array30_nil_filter = require("filter_array30_nil_filter")
 --- mix_cf2_miss_filter （bopomo_onionplus 和 bo_mixin 全系列）
 -- 合併 charset_filter2 和 missing_mark_filter，兩個 lua filter 太耗效能。
 mix_cf2_miss_filter = require("filter_mix_cf2_miss_filter")
+
+
+--- mix_cf2_ppr_filter （bopomo_onion_double_mixin 系列）
+-- 合併 charset_filter2 和 punct_preedit_revise_filter，兩個 lua filter 太耗效能。
+mix_cf2_ppr_filter = require("filter_mix_cf2_ppr_filter")
 
 
 --- mix_cf2_cfp_filter （dif1）

@@ -117,7 +117,8 @@ local function filter(inp, env)
             cand_text == "\t" and change_comment(cand,"〔Tab製表符〕") or
             -- o_ascii_punct and c_input == "'" and cand_apostrophe or
             -- o_ascii_punct and c_input == "'" and Candidate("simp_apostrophe", 0, 1, "'", "〔半角〕") or
-            o_ascii_punct and c_input == "'" and Candidate("simp_apostrophe", cand.start, cand._end, "'", "〔半角〕") or
+            -- o_ascii_punct and c_input == "'" and Candidate("simp_apostrophe", cand.start, cand._end, "'", "〔半角〕") or
+            o_ascii_punct and (c_input == "'" or string.match(c_input, "[^=']'$")) and Candidate("simp_apostrophe", cand.start, cand._end, "'", "〔半角〕") or
             cand
            )
     end

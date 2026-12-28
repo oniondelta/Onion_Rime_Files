@@ -26,10 +26,11 @@ local function init(env)
   -- env.ar30 = string.match(schema_id, "^onion%-array30")  --^on
   -- env.ar30 = string.match(schema_id, "^onion%-array10")  --^on
   if bd then
-    function env.c1(n) return string.match(n, "^`$") or string.match(n, "[^=`]`$") end
+    --- n == "`" 等同於 string.match(n, "^`$")。
+    function env.c1(n) return n == "`" or string.match(n, "[^=`]`$") end
     function env.c2(n) return false end
-    function env.c3(n) return string.match(n, "^;$") or string.match(n, "[^=];$") end
-    function env.c4(n) return string.match(n, "^;;$") or string.match(n, "[^=];;$") end
+    function env.c3(n) return n == ";" or string.match(n, "[^=];$") end
+    function env.c4(n) return n == ";;" or string.match(n, "[^=];;$") end
     function env.c5(n) return string.match(n, "=./$") end
     -- function env.c5(n) return true end
   elseif ar30 then
