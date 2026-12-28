@@ -7,6 +7,7 @@ local function hotkeys(n)
   local s_1 = string.match( n, "^bo_mixin")
   local s_2 = string.match( n, "^bopomo_onionplus")
   local s_3 = string.match( n, "^bopomo_onion_double")
+  local s_3_m = string.match( n, "^bopomo_onion_double_mixin")
   local s_4 = string.match( n, "^onion[-]array30")
   local s_5 = string.match( n, "^ocm_")
   local s_6 = string.match( n, "^dif1")
@@ -253,9 +254,9 @@ local function hotkeys(n)
       , { "➂🄋", "　［shift］+［ up / down ］翻頁（打字時）" }
       , { "➂➀", "　［shift］+［ tab / space ］翻頁（選字/打字時）" }
       , { "➂➁", " • 選字" }
-      , { "➂➂", "　［ 123456 ］選字" }
-      , { "➂➃", "　［ KP_1~6 ］選字（右邊數字小鍵盤）" }
-      , { "➂➄", "　［control］+［ 123456 ］選字？！" }
+      , { "➂➂", "　［ 12345678 ］選字" }
+      , { "➂➃", "　［ KP_1~8 ］選字（右邊數字小鍵盤）" }
+      , { "➂➄", "　［control］+［ 12345678 ］選字？！" }
       , { "➂➅", "　（↑ Mac 會鍵位衝突）" }
       , { "➂➆", "『 刪除自動記憶字詞 』" }
       , { "➂➇", "　［ shift / control ］+［BackSpace］ Win 刪記憶字詞" }
@@ -308,6 +309,16 @@ local function hotkeys(n)
       , { "➌➐", "　※ ［control］+［shift］+［  -  or  =  ］於 Win 易衝突，或關閉" }
       , { "➌➑", "　※ 雙拼 S1 和 S1 T2 版：切變換 Enter 上屏中文或原始輸入，全移除" }
       }
+
+    if s_3_m then
+      k1_table[1][2] = "〖注音雙拼 mixin 〗"
+      k2_table[1][2] = "〖注音雙拼 mixin 〗"
+      k2_table[15][2] = "　［control］+［shift］+［  9  ］變換《Easy》英文排序"
+      k2_table[25][2] = "　［control］+［  =  ］切換《Easy》英文排序為序排"
+      k2_table[34][2] = "　［control］+［shift］+［  =  ］切換《Easy》英文排序為個排"
+      -- table.remove(k2_table, 39)  -- 移除某一項
+      table.remove(k2_table)  -- 移除最後一項
+    end
 
   elseif s_4 then
     k1_table = {

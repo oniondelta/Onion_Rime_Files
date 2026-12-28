@@ -846,11 +846,11 @@ key_binder:
     ## 上排切換(Win)
       - {accept: Control+Shift+parenleft, toggle: en_sort, when: always} #誤按沒警示，避免誤按，可關閉！(「排序Easy如同英漢字典」開關）
     ## 切換樣態
-      - {accept: Control+equal, set_option: en_sort, when: always} #「easy」選單排序是否照英漢字典順序
+#win易快捷鍵衝突，mac可打開#      - {accept: Control+equal, set_option: en_sort, when: always} #「easy」選單排序是否照英漢字典順序
     ## 初始樣態(Mac)
-      - {accept: Control+Shift+equal, unset_option: en_sort, when: always} #「easy」選單排序是否照英漢字典順序
+#win易快捷鍵衝突，mac可打開#      - {accept: Control+Shift+equal, unset_option: en_sort, when: always} #「easy」選單排序是否照英漢字典順序
     ## 初始樣態(Win)
-      - {accept: Control+Shift+plus, unset_option: en_sort, when: always} #「easy」選單排序是否照英漢字典順序
+#win易快捷鍵衝突，mac可打開#      - {accept: Control+Shift+plus, unset_option: en_sort, when: always} #「easy」選單排序是否照英漢字典順序
 
 editor:
   bindings:
