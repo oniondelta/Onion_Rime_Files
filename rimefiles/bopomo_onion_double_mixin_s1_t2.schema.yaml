@@ -803,8 +803,9 @@ bpm_reverse_lookup:
     - xform/er/R/
     - xform/eh/E/
     - xform/([iv])e/$1E/
-    - xform/1//
     # - xform/[＊]+(\w+)/\{$1\}/ #反查外掛使用[;]才需要。
+    # - xform/1\}/ˉ\}/
+    - xform/1//
     - 'xlit|bpmfdtnlgkhjqxZCSrzcsiuvaoeEAIOUMNKGR2345|ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄓㄔㄕㄖㄗㄘㄙㄧㄨㄩㄚㄛㄜㄝㄞㄟㄠㄡㄢㄣㄤㄥㄦˊˇˋ˙|'
 ################################### 符號處理 ####################################
 punctuator:
