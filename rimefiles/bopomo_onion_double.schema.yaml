@@ -369,7 +369,7 @@ reverse2_lookup:
   enable_completion: false
   enable_user_dict: true
   prefix: "="
-  # suffix: "'"
+  suffix: "'"
   tips: "《反查》▶"
   closing_tips: "◀《反查》"
   preedit_format:
@@ -410,8 +410,9 @@ bpm_reverse_lookup:
     # - xform/1\}/ˉ\}/
     - xform/1//
     - 'xlit|bpmfdtnlgkhjqxZCSrzcsiuvaoeEAIOUMNKGR2345|ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄓㄔㄕㄖㄗㄘㄙㄧㄨㄩㄚㄛㄜㄝㄞㄟㄠㄡㄢㄣㄤㄥㄦˊˇˋ˙|'
-    # - 'xlit|ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ１２３４５|abcdefghijklmnopqrstuvwxyz␣/,;.|'
-    # - xform|([a-z␣/,;.]+)|\{$1\}|
+    # - 'xlit|ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ１２３４５|abcdefghijklmnopqrstuvwxyz_/,;.|'
+    # - xform|([a-z_/,;.]+)|\{$1\}| #直接使用[a-z␣/,;.]會出bug！
+    # - xform|_|␣|
 ################################### 符號處理 ####################################
 punctuator:
   import_preset: punct_bopomo_double
@@ -447,7 +448,7 @@ recognizer:
     # emoji_series: "(?<!;);(?:[a-z]*|[a-z][;/])$|(?<=[a-z;];);[a-z]+[;/]?$|(?<![a-z;]);;[-0-9a-z][;/]?$|(?<=[a-z;];);;[-0-9a-z][;/]?$|(?<!;);[-0-9]$|(?<=[a-z;];);[-0-9]$|(?<!;);[0-9]-[0-9]?$|(?<=[a-z;];);[0-9]-[0-9]?$|(?<=`[a-z]);;[-0-9a-z][;/]?$|(?<=`[a-z]{2});;[-0-9a-z][;/]?$|(?<=`[a-z]{3});;[-0-9a-z][;/]?$|(?<=`[a-z]{4});;[-0-9a-z][;/]?$"
     ### 以下一個，原本使用 ###
     # emoji_series: "^;[a-z]*$|^;[a-z][;/]$|^;;[-0-9a-z][;/]?$|^;[0-9]$|^;[0-9]-[0-9]?$"
-    reverse2_lookup: "=[a-z]*$"
+    reverse2_lookup: "=[a-z]*'?$"
     # reverse2_lookup: "=(?![;])[a-z;]*'?$" #這樣寫「=」「;」才不會打不出來
     # lua: "^[a-z][-_.0-9a-z]*@.*$|^(https?:|ftp:|mailto:|file:).*$|(?<![=`])`[a-z]*$|(?<![=`])`[;/'][a-z.,/'-]*$|(?<![=`])`[rq0-9.-][asrvxqwymd0-9.,/()^*+-]*$|(?<![=`])`[xucoi][0-9a-f]+$"
     email_url_translator: "^[a-z][-_.0-9a-z]*@.*$|^(https?:|ftp:|mailto:|file:).*$"

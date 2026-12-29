@@ -268,7 +268,7 @@ speller:
 ##### 非正確注音（補空碼或慣用發音）轉寫 #####
     - xform/[)(]//
 ##### 去掉「e」空格編碼 #####
-    - erase|^ｅ$|
+    # - erase|^ｅ$| #直接遮屏碼表
 ##### 韓文HNC轉寫開始 #####
     - derive/^(!)l/$1r/
     - derive/^(![^!]+)l/$1r/
@@ -765,7 +765,7 @@ reverse2_lookup:
   enable_completion: false
   enable_user_dict: true
   prefix: "="
-  # suffix: "'"
+  suffix: "'"
   tips: "《反查》▶"
   closing_tips: "◀《反查》"
   preedit_format:
@@ -807,8 +807,9 @@ bpm_reverse_lookup:
     # - xform/1\}/ˉ\}/
     - xform/1//
     - 'xlit|bpmfdtnlgkhjqxZCSrzcsiuvaoeEAIOUMNKGR2345|ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄓㄔㄕㄖㄗㄘㄙㄧㄨㄩㄚㄛㄜㄝㄞㄟㄠㄡㄢㄣㄤㄥㄦˊˇˋ˙|'
-    # - 'xlit|ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ１２３４５|abcdefghijklmnopqrstuvwxyz␣/,;.|'
-    # - xform|([a-z␣/,;.]+)|\{$1\}|
+    # - 'xlit|ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ１２３４５|abcdefghijklmnopqrstuvwxyz_/,;.|'
+    # - xform|([a-z_/,;.]+)|\{$1\}| #直接使用[a-z␣/,;.]會出bug！
+    # - xform|_|␣|
 ################################### 符號處理 ####################################
 punctuator:
   import_preset: punct_bopomo_double
@@ -885,7 +886,7 @@ recognizer:
     # emoji_series: "(?<!;);(?:[a-z]*|[a-z][;/])$|(?<=[a-z;];);[a-z]+[;/]?$|(?<![a-z;]);;[-0-9a-z][;/]?$|(?<=[a-z;];);;[-0-9a-z][;/]?$|(?<!;);[-0-9]$|(?<=[a-z;];);[-0-9]$|(?<!;);[0-9]-[0-9]?$|(?<=[a-z;];);[0-9]-[0-9]?$|(?<=`[a-z]);;[-0-9a-z][;/]?$|(?<=`[a-z]{2});;[-0-9a-z][;/]?$|(?<=`[a-z]{3});;[-0-9a-z][;/]?$|(?<=`[a-z]{4});;[-0-9a-z][;/]?$"
     ### 以下一個，原本使用 ###
     # emoji_series: "^;[a-z]*$|^;[a-z][;/]$|^;;[-0-9a-z][;/]?$|^;[0-9]$|^;[0-9]-[0-9]?$"
-    reverse2_lookup: "=[a-z]*$"
+    reverse2_lookup: "=[a-z]*'?$"
     # reverse2_lookup: "=(?![;])[a-z;]*'?$" #這樣寫「=」「;」才不會打不出來
     easy_en: "'[.]['a-z,./;-]*$"
     japan: "',[a-z,./;-]*'?$"
