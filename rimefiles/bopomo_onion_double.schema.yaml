@@ -4,7 +4,7 @@
 schema:
   schema_id: bopomo_onion_double
   name: "☆注音(洋蔥雙拼版)☆"
-  version: "202610"
+  version: "202612"
   author:
     - 『洋蔥』
   description: |
@@ -407,7 +407,7 @@ bpm_reverse_lookup:
     - xform/eh/E/
     - xform/([iv])e/$1E/
     - xform/1//
-    # - xform/＊(\w+)/\{$1\}/ #反查外掛使用[;]才需要。
+    # - xform/[＊]+(\w+)/\{$1\}/ #反查外掛使用[;]才需要。
     - 'xlit|bpmfdtnlgkhjqxZCSrzcsiuvaoeEAIOUMNKGR2345|ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄓㄔㄕㄖㄗㄘㄙㄧㄨㄩㄚㄛㄜㄝㄞㄟㄠㄡㄢㄣㄤㄥㄦˊˇˋ˙|'
 ################################### 符號處理 ####################################
 punctuator:
