@@ -92,6 +92,7 @@ engine:
     - lua_processor@mix_apc_ltk_pluss
     - ascii_composer
     - recognizer
+    # - recognizer@recognizerP
     - key_binder
     - recognizer@recognizer2  #順序超過 key_binder 會有 Bug（輸入ㄡˇㄩ會跑出ㄡˇㄡㄩ）？待釐清！
     - speller
@@ -103,6 +104,7 @@ engine:
   segmentors:
     - ascii_segmentor
     - matcher
+    # - matcher@recognizerP
     - matcher@recognizer2
     - abc_segmentor
     - affix_segmentor@emoji_series
@@ -687,6 +689,10 @@ recognizer:
 #     email_url_translator: "^[a-z][-_.0-9a-z]*@.*$|^(https?:|ftp:|mailto:|file:).*$"
 #     mf_translator: "'/[-+*^/.,'();0-9a-z]*$"
 #     #舊# lua: "^[a-z][-_.0-9a-z]*@.*$|^(https?:|ftp:|mailto:|file:).*$|'/[';/]?[a-z]*$|'/[0-9./-]*$|'/[xucoi][0-9a-z]+$"
+
+# recognizerP:
+#   patterns:
+#     __include: element_bopomo:/rP_patterns_plus_space
 
 recognizer2:
   patterns:

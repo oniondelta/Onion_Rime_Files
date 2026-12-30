@@ -246,6 +246,7 @@ editor:
     Return: confirm #使用 express_editor 時開啟 #commit_composition
     KP_Enter: confirm #使用 express_editor 時開啟 #commit_composition
 
+# recognizerP:
 recognizer:
   patterns:
     punct: ";;$|[']['][']?$|=(=?([[][[]?|[]][]]?|,,?|[.][.]?)|=(=?|9|0|''?)|``?|[0-9]|--?|;;?|[./]?[/]|'(=')?|''(='')?|[[]=[]]|[[][[]=[]][]]|9=0|,,=[.][.])$|([[][[]?|[]][]]?)'?$|[[]([]]|[[][]][]]|'[]]'|[[]'[]][]]')$"

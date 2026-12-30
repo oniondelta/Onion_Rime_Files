@@ -103,6 +103,7 @@ engine:
     # - lua_processor@s2r_mixin3
     - ascii_composer
     - recognizer
+    - recognizer@recognizerP
     - key_binder
     - recognizer@recognizer2  #順序超過 key_binder 會有 Bug（輸入ㄡˇㄩ會跑出ㄡˇㄡㄩ）？待釐清！
     - speller
@@ -114,6 +115,7 @@ engine:
   segmentors:
     - ascii_segmentor
     - matcher
+    - matcher@recognizerP
     - matcher@recognizer2
     - abc_segmentor
     - affix_segmentor@emoji_series
@@ -749,6 +751,10 @@ recognizer:
   patterns:
     __include: element_bopomo:/r_patterns_mixin_3
     # __include: element_bopomo:/patterns_mixin_3
+
+recognizerP:
+  patterns:
+    __include: element_bopomo:/rP_patterns_mixin_3
 
 recognizer2:
   patterns:
