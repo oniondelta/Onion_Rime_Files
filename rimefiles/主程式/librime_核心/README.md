@@ -6,13 +6,13 @@
 
 ### Version Info
 
-- librime 1.19.0 (d729270)
+- librime 1.19.2 (4e056fe)
 
-- librime-lua #409 (e4f42df)
+- librime-lua #409 (bebfd62)
 
 ### plugins
 
-- librime-lua (e4f42df)
+- librime-lua (bebfd62)
 
 - librime-octagram (57d18b9)
 

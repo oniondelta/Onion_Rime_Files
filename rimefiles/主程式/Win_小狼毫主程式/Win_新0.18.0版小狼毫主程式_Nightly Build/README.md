@@ -6,7 +6,7 @@
 
 ### Version Info
 
-- Github Releases：[e019e31](https://github.com/rime/weasel/releases/tag/latest)
+- Github Releases：[2fa60f0](https://github.com/rime/weasel/releases/tag/latest)
 
 - Weasel 0.18.0
 
