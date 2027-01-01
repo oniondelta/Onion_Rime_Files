@@ -16,7 +16,7 @@
 #
 ---
 name: mixin_bpmf
-version: "202611"
+version: "202701"
 sort: by_weight
 use_preset_vocabulary: false
 ...
@@ -1832,7 +1832,7 @@ use_preset_vocabulary: false
 # ㄉㄞˊ	＊＊dai2	0
 # ㄉㄟˊ	＊＊dei2	0
 ㄉㄠˊ	＊＊dao2	1
-# ㄉㄡˊ	＊＊dou2	0
+ㄉㄡˊ	＊＊dou2	1
 # ㄉㄢˊ	＊＊dan2	0
 # ㄉㄣˊ	＊＊den2	0
 # ㄉㄤˊ	＊＊dang2	0

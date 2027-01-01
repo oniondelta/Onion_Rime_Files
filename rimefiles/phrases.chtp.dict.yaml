@@ -330,7 +330,7 @@
 #    詞句中，「誨」皆補齊「hui4」「hui3」。
 #    詞句中，「坳」皆補齊「ao1」「ao4」。
 #    詞句中，「獺」皆補齊「ta4」「ta3」。
-#    詞句中，「恣」臺灣標準為「zi4」「ci1」，前者又音為「zi1」，日常「zi4」和「zi1」易混，故互相補齊。「恣睢」等發音為「ci1」不補。
+#    詞句中，「恣」臺灣標準為「zi4」「ci1」，前者又音為「zi1」，日常「zi4」和「zi1」易混，故互相補齊。「恣睢」台灣標準為「ci1」，也補大陸標準「zi4」。
 #    詞句中，「績」「蹟」「跡」「迹」臺灣標準為「ji1」，大陸標準為「ji4」，只保留「ji1」發音。
 #    詞句中，「寂」臺灣標準為「ji2」，大陸標準為「ji4」，只保留「ji2」發音。
 #    詞句中，「妮」臺灣標準為「ni2」，大陸標準為「ni1」，只保留「ni2」發音。
@@ -418,7 +418,7 @@
 # ===============================
 ---
 name: phrases.chtp
-version: "202612"
+version: "202701"
 sort: by_weight
 use_preset_vocabulary: false
 max_phrase_length: 9 #20
@@ -133633,6 +133633,7 @@ columns:
 每夜	mei3 ye4
 每天	mei3 tian1
 每套	mei3 tao4
+每字	mei3 zi4
 每季	mei3 ji4
 每宗	mei3 zong1
 每客	mei3 ke4
@@ -182923,15 +182924,26 @@ columns:
 羈遲	ji1 chi2
 羊乳	yang2 ru3
 羊了	yang2 le5
+羊侃	yang2 kan3
 羊倌	yang2 guan1
+羊兒	yang2 er2
+羊兒	yang2 er5	80%
 羊刀	yang2 dao1
 羊刃	yang2 ren4
+羊力	yang2 li4
+羊勝	yang2 sheng4
 羊卜	yang2 bu3
 羊叫	yang2 jiao4
+羊咩	yang2 mie1
 羊圈	yang2 juan4
+羊圈	yang2 quan1
 羊城	yang2 cheng2
+羊場	yang2 chang2	3%
+羊場	yang2 chang3
 羊奶	yang2 nai3
 羊子	yang2 zi3
+羊尾	yang2 wei3
+羊崽	yang2 zai3
 羊工	yang2 gong1
 羊年	yang2 nian2
 羊性	yang2 xing4
@@ -182940,20 +182952,26 @@ columns:
 羊排	yang2 pai2
 羊斑	yang2 ban1
 羊村	yang2 cun1
+羊東	yang2 dong1
 羊桃	yang2 tao2
 羊棗	yang2 zao3
 羊棧	yang2 zhan4
+羊欄	yang2 lan2
 羊欣	yang2 xin1
 羊毛	yang2 mao2
 羊毫	yang2 hao2
+羊氏	yang2 shi4
 羊水	yang2 shui3
 羊油	yang2 you2
+羊湖	yang2 hu2
 羊湯	yang2 tang1
 羊溝	yang2 gou1
+羊灣	yang2 wan1
 羊男	yang2 nan2
 羊痘	yang2 dou4
 羊的	yang2 de5
 羊皮	yang2 pi2
+羊眼	yang2 yan3
 羊祜	yang2 hu4
 羊糞	yang2 fen4
 羊絨	yang2 rong2
@@ -182962,12 +182980,20 @@ columns:
 羊群	yang2 qun2
 羊羹	yang2 geng1
 羊肉	yang2 rou4
+羊肚	yang2 du3
 羊肝	yang2 gan1
 羊脂	yang2 zhi1
 羊脂	yang2 zhi3
 羊腸	yang2 chang2
 羊腿	yang2 tui3
+羊舌	yang2 she2
 羊舍	yang2 she4
+羊茅	yang2 mao2
+羊草	yang2 cao3
+羊莊	yang2 zhuang1
+羊血	yang2 xie3
+羊血	yang2 xue4
+羊街	yang2 jie1
 羊角	yang2 jiao3
 羊蹄	yang2 ti2
 羊車	yang2 che1
@@ -182975,9 +183001,13 @@ columns:
 羊酒	yang2 jiu3
 羊隻	yang2 zhi1
 羊雜	yang2 za2
+羊霸	yang2 ba4
+羊革	yang2 ge2
 羊頭	yang2 tou2
+羊馬	yang2 ma3
 羊駝	yang2 tuo2
 羊骨	yang2 gu3
+羊魚	yang2 yu2
 羊齒	yang2 chi3
 羋月	mi3 yue4
 羋月	mie1 yue4
@@ -183157,6 +183187,7 @@ columns:
 美惠	mei3 hui4
 美意	mei3 yi4
 美感	mei3 gan3
+美慄	mei3 li4
 美態	mei3 tai4
 美憂	mei3 you1
 美戰	mei3 zhan4
@@ -183410,12 +183441,16 @@ columns:
 羔皮	gao1 pi2
 羔羊	gao1 yang2
 羔裘	gao1 qiu2
+羔雁	gao1 yan4
 羔鴈	gao1 yan4
 羚牛	ling2 niu2
 羚羊	ling2 yang2
 羚角	ling2 jiao3
+羚銳	ling2 rui4
 羞人	xiu1 ren2
+羞女	xiu1 nv3
 羞完	xiu1 wan2
+羞家	xiu1 jia1
 羞容	xiu1 rong2
 羞得	xiu1 de2
 羞得	xiu1 de5
@@ -183424,12 +183459,15 @@ columns:
 羞恥	xiu1 chi3
 羞惱	xiu1 nao3
 羞愧	xiu1 kui4
+羞態	xiu1 tai4
 羞慚	xiu1 can2
 羞憤	xiu1 fen4
 羞於	xiu1 yu2
+羞明	xiu1 ming2
 羞死	xiu1 si3
 羞澀	xiu1 se4
 羞玩	xiu1 wan2
+羞矜	xiu1 jin1
 羞紅	xiu1 hong2
 羞羞	xiu1 xiu1
 羞臊	xiu1 sao4
@@ -183437,6 +183475,7 @@ columns:
 羞花	xiu1 hua1
 羞赧	xiu1 nan3
 羞靨	xiu1 ye4
+羞鳥	xiu1 niao3
 羞點	xiu1 dian3
 羣星	qun2 xing1
 群下	qun2 xia4
@@ -183456,14 +183495,17 @@ columns:
 群化	qun2 hua4
 群匪	qun2 fei3
 群友	qun2 you3
+群叢	qun2 cong2
 群口	qun2 kou3
 群后	qun2 hou4
 群呼	qun2 hu1
 群嘲	qun2 chao2
 群團	qun2 tuan2
+群埋	qun2 mai2
 群奸	qun2 jian1
 群妖	qun2 yao1
 群婚	qun2 hun1
+群射	qun2 she4
 群小	qun2 xiao3
 群居	qun2 ju1
 群屋	qun2 wu1
@@ -183482,10 +183524,15 @@ columns:
 群書	qun2 shu1
 群有	qun2 you3
 群架	qun2 jia4
+群棲	qun2 qi1
+群棲	qun2 xi1
+群植	qun2 zhi2
+群樁	qun2 zhuang1
 群毆	qun2 ou1
 群氓	qun2 mang2
 群氓	qun2 meng2
 群演	qun2 yan3
+群版	qun2 ban3
 群狼	qun2 lang2
 群猴	qun2 hou2
 群生	qun2 sheng1
@@ -183494,6 +183541,7 @@ columns:
 群益	qun2 yi4
 群盜	qun2 dao4
 群眾	qun2 zhong4
+群碼	qun2 ma3
 群租	qun2 zu1
 群策	qun2 ce4
 群管	qun2 guan3
@@ -183514,7 +183562,9 @@ columns:
 群英	qun2 ying1
 群藝	qun2 yi4
 群號	qun2 hao4
+群蛇	qun2 she2
 群裡	qun2 li3
+群襲	qun2 xi2
 群言	qun2 yan2
 群訪	qun2 fang3
 群論	qun2 lun4
@@ -183525,7 +183575,10 @@ columns:
 群賢	qun2 xian2
 群起	qun2 qi3
 群輩	qun2 bei4
+群迷	qun2 mi2
+群速	qun2 su4
 群醜	qun2 chou3
+群防	qun2 fang2
 群雀	qun2 que4
 群雄	qun2 xiong2
 群集	qun2 ji2
@@ -183540,9 +183593,19 @@ columns:
 群鴉	qun2 ya1
 群黎	qun2 li2
 群龍	qun2 long2
+羥乙	qiang3 yi3
+羥化	qiang3 hua4
+羥嗪	qiang3 qin2
 羥基	qiang3 ji1
+羥脲	qiang3 niao4
+羥腈	qiang3 jing1
+羥醛	qiang3 quan2
+羧化	suo1 hua4
+羧化	zui1 hua4
 羧基	suo1 ji1
 羧基	zui1 ji1
+羧酶	suo1 mei2
+羧酶	zui1 mei2
 羨慕	xian4 mu4
 羨望	xian4 wang4
 羨歎	xian4 tan4
@@ -216960,6 +217023,8 @@ columns:
 跌出	die2 chu1
 跌到	die2 dao4
 跌勢	die2 shi4
+跌咗	die2 zuo3
+跌咗	die2 zuo5
 跌回	die2 hui2
 跌在	die2 zai4
 跌坐	die2 zuo4
@@ -216976,6 +217041,8 @@ columns:
 跌的	die2 de5
 跌盪	die2 dang4
 跌碎	die2 sui4
+跌穴	die2 xue2	3%
+跌穴	die2 xue4
 跌穿	die2 chuan1
 跌股	die2 gu3
 跌自	die2 zi4
@@ -216988,6 +217055,7 @@ columns:
 跌逾	die2 yu4	80%
 跌風	die2 feng1
 跎縴	tuo2 qian4
+跏坐	jia1 zuo4
 跏趺	jia1 fu1
 跑一	pao3 yi1
 跑一	pao3 yi2
@@ -217026,6 +217094,7 @@ columns:
 跑堂	pao3 tang2
 跑場	pao3 chang2	3%
 跑場	pao3 chang3
+跑墒	pao3 shang1
 跑壘	pao3 lei3
 跑外	pao3 wai4
 跑女	pao3 nv3
@@ -368635,6 +368704,7 @@ columns:
 掛號證	gua4 hao4 zheng4
 掛號費	gua4 hao4 fei4
 掛衣冠	gua4 yi1 guan1
+掛衣冠	gua4 yi1 guan4
 掛衣架	gua4 yi1 jia4
 掛衣鈎	gua4 yi1 gou1
 掛衣鉤	gua4 yi1 gou1
@@ -399329,6 +399399,8 @@ columns:
 每一天	mei3 yi4 tian1
 每一套	mei3 yi1 tao4
 每一套	mei3 yi2 tao4
+每一字	mei3 yi1 zi4
+每一字	mei3 yi2 zi4
 每一季	mei3 yi1 ji4
 每一季	mei3 yi2 ji4
 每一家	mei3 yi1 jia1
@@ -399449,6 +399521,7 @@ columns:
 每句話	mei3 ju4 hua4
 每周二	mei3 zhou1 er4
 每周六	mei3 zhou1 liu4
+每周的	mei3 zhou1 de5
 每單位	mei3 dan1 wei4
 每四天	mei3 si4 tian1
 每四年	mei3 si4 nian2
@@ -442029,6 +442102,7 @@ columns:
 綻放著	zhan4 fang4 zhe5
 綽有餘	chuo4 you3 yu2
 綽板婆	chuo4 ban3 po2
+綽爾河	chuo4 er3 he2
 綽號叫	chuo4 hao4 jiao4
 綽酒座	chuo4 jiu3 zuo4
 綾小路	ling2 xiao3 lu4
@@ -444382,26 +444456,45 @@ columns:
 羅龍文	luo2 long2 wen2
 羅龐嶺	luo2 pang2 ling3
 羈不羈	ji1 bu4 ji1
+羈押於	ji1 ya1 yu2
+羊三木	yang2 san1 mu4
+羊之歌	yang2 zhi1 ge1
 羊乳酪	yang2 ru3 lao4
 羊乳酪	yang2 ru3 luo4
 羊兒風	yang2 er2 feng1
 羊兒風	yang2 er5 feng1	80%
 羊八井	yang2 ba1 jing3
 羊公鶴	yang2 gong1 he4
+羊剪絨	yang2 jian3 rong2
 羊卓錯	yang2 zhuo2 cuo4
+羊叫聲	yang2 jiao4 sheng1
+羊可立	yang2 ke3 li4
+羊和鹿	yang2 he2 lu4
 羊咩咩	yang2 mie1 mie1
+羊坊店	yang2 fang1 dian4
+羊坊店	yang2 fang2 dian4
+羊坊店	yang2 fang3 dian4	80%
 羊城通	yang2 cheng2 tong1
+羊士諤	yang2 shi4 e4
 羊大骨	yang2 da4 gu3
 羊奶粉	yang2 nai3 fen3
+羊子廟	yang2 zi3 miao4
+羊子廟	yang2 zi5 miao4
 羊小排	yang2 xiao3 pai2
 羊布婚	yang2 bu4 hun1
 羊帶來	yang2 dai4 lai2
+羊昭業	yang2 zhao1 ye4
+羊曉玲	yang2 xiao3 ling2
+羊樓洞	yang2 lou2 dong4
+羊毛商	yang2 mao2 shang1
 羊毛毯	yang2 mao2 tan3
 羊毛氈	yang2 mao2 zhan1
 羊毛狀	yang2 mao2 zhuang4
 羊毛猴	yang2 mao2 hou2
+羊毛球	yang2 mao2 qiu2
 羊毛疔	yang2 mao2 ding1
 羊毛皮	yang2 mao2 pi2
+羊毛絨	yang2 mao2 rong2
 羊毛線	yang2 mao2 xian4
 羊毛脂	yang2 mao2 zhi1
 羊毛脂	yang2 mao2 zhi3
@@ -444409,24 +444502,36 @@ columns:
 羊毛衫	yang2 mao2 shan1
 羊毛袋	yang2 mao2 dai4
 羊毛被	yang2 mao2 bei4
+羊毛製	yang2 mao2 zhi4
 羊毛襪	yang2 mao2 wa4
 羊毫筆	yang2 hao2 bi3
+羊泉村	yang2 quan2 cun1
+羊獻容	yang2 xian4 rong2
 羊癇瘋	yang2 xian2 feng1
 羊癇風	yang2 xian2 feng1
 羊癢疫	yang2 yang3 yi4
 羊癲瘋	yang2 dian1 feng1
+羊癲癇	yang2 dian1 xian2
 羊癲風	yang2 dian1 feng1
 羊皮卷	yang2 pi2 juan3
 羊皮卷	yang2 pi2 juan4
+羊皮帽	yang2 pi2 mao4
+羊皮筏	yang2 pi2 fa2
 羊皮紙	yang2 pi2 zhi3
+羊皮衣	yang2 pi2 yi1
 羊皮襖	yang2 pi2 ao3
+羊皮鼓	yang2 pi2 gu3
+羊眼圈	yang2 yan3 quan1
+羊絨紗	yang2 rong2 sha1
 羊絨衫	yang2 rong2 shan1
 羊羊網	yang2 yang2 wang3
 羊羔利	yang2 gao1 li4
+羊羔絨	yang2 gao1 rong2
 羊羔肉	yang2 gao1 rou4
 羊羔酒	yang2 gao1 jiu3
 羊羶味	yang2 shan1 wei4
 羊羹色	yang2 geng1 se4
+羊耳菊	yang2 er3 ju2
 羊肉串	yang2 rou4 chuan4
 羊肉湯	yang2 rou4 tang1
 羊肉爐	yang2 rou4 lu2
@@ -444437,12 +444542,14 @@ columns:
 羊肚菌	yang2 du3 jun4
 羊背石	yang2 bei4 shi2
 羊胎素	yang2 tai1 su4
+羊胚胎	yang2 pei1 tai1
 羊脂玉	yang2 zhi1 yu4
 羊脂玉	yang2 zhi3 yu4
 羊脂球	yang2 zhi1 qiu2
 羊脂球	yang2 zhi3 qiu2
 羊脂白	yang2 zhi1 bai2
 羊脂白	yang2 zhi3 bai2
+羊腥湯	yang2 xing1 tang1
 羊腸線	yang2 chang2 xian4
 羊腸路	yang2 chang2 lu4
 羊膜腔	yang2 mo2 qiang1
@@ -444456,12 +444563,16 @@ columns:
 羊角虱	yang2 jiao3 shi1
 羊角蝨	yang2 jiao3 shi1
 羊角豆	yang2 jiao3 dou4
+羊角辮	yang2 jiao3 bian4
 羊角風	yang2 jiao3 feng1
 羊蹄甲	yang2 ti2 jia3
 羊躑躅	yang2 zhi2 zhu2
 羊雜湯	yang2 za2 tang1
 羊雜碎	yang2 za2 sui4
 羊馬城	yang2 ma3 cheng2
+羊馬河	yang2 ma3 he2
+羊齒類	yang2 chi3 lei4
+羌活魚	qiang1 huo2 yu2
 美丈夫	mei3 zhang4 fu1
 美不美	mei3 bu4 mei3
 美乃滋	mei3 nai3 zi1
@@ -444836,27 +444947,38 @@ columns:
 羔兒酒	gao1 er2 jiu3
 羔兒酒	gao1 er5 jiu3	80%
 羔羊皮	gao1 yang2 pi2
+羚珠散	ling2 zhu1 san3
+羚竺散	ling2 zhu2 san3
 羚羊排	ling2 yang2 pai2
+羚羊絨	ling2 yang2 rong2
 羚羊肉	ling2 yang2 rou4
 羚羊角	ling2 yang2 jiao3
 羚羊類	ling2 yang2 lei4
 羞不羞	xiu1 bu4 xiu1
+羞怯的	xiu1 qie4 de5
 羞恥心	xiu1 chi3 xin1
 羞恥感	xiu1 chi3 gan3
+羞恥的	xiu1 chi3 de5
 羞澀地	xiu1 se4 de5
 羞澀地	xiu1 se4 di5	80%
 羞澀的	xiu1 se4 de5
 羞羞臉	xiu1 xiu1 lian3
 羞赧感	xiu1 nan3 gan3
+羞辱性	xiu1 ru3 xing4
+羞辱性	xiu1 ru4 xing4
+羞辱者	xiu1 ru3 zhe3
+羞辱者	xiu1 ru4 zhe3
 群伯龍	qun2 bo2 long2
 群俠傳	qun2 xia2 zhuan4
 群像戲	qun2 xiang4 xi4
 群共享	qun2 gong4 xiang3
 群勃龍	qun2 bo2 long2
 群博龍	qun2 bo2 long2
+群同步	qun2 tong2 bu4
 群居性	qun2 ju1 xing4
 群島弧	qun2 dao3 hu2
 群星會	qun2 xing1 hui4
+群星獎	qun2 xing1 jiang3
 群消息	qun2 xiao1 xi2
 群發器	qun2 fa1 qi4
 群發機	qun2 fa1 ji1
@@ -444865,18 +444987,27 @@ columns:
 群眾性	qun2 zhong4 xing4
 群眾會	qun2 zhong4 hui4
 群眾的	qun2 zhong4 de5
+群眾觀	qun2 zhong4 guan1
 群策會	qun2 ce4 hui4
 群芳譜	qun2 fang1 pu3
 群英傳	qun2 ying1 zhuan4
 群英會	qun2 ying1 hui4
+群英譜	qun2 ying1 pu3
+群藝館	qun2 yi4 guan3
 群號碼	qun2 hao4 ma3
 群裡有	qun2 li3 you3
 群言堂	qun2 yan2 tang2
+群速度	qun2 su4 du4
 群鏈接	qun2 lian4 jie1
+群集度	qun2 ji2 du4
 群馬縣	qun2 ma3 xian4
 群體中	qun2 ti3 zhong1
 群體化	qun2 ti3 hua4
 群體性	qun2 ti3 xing4
+群魔般	qun2 mo2 ban1
+羥化物	qiang3 hua4 wu4
+羥化酶	qiang3 hua4 mei2
+羥嗪片	qiang3 qin2 pian4
 羥甲基	qiang3 jia3 ji1
 羥色胺	qiang3 se4 an1
 羧基酸	suo1 ji1 suan1
@@ -473163,6 +473294,7 @@ columns:
 走向前	zou3 xiang4 qian2
 走向我	zou3 xiang4 wo3
 走味的	zou3 wei4 de5
+走唔起	zou3 wu2 qi3
 走單幫	zou3 dan1 bang1
 走單騎	zou3 dan1 ji4
 走單騎	zou3 dan1 qi2
@@ -473315,6 +473447,8 @@ columns:
 赴英國	fu4 ying1 guo2
 赴陰曹	fu4 yin1 cao2
 赴黃泉	fu4 huang2 quan2
+起上嚟	qi3 shang4 li2
+起上嚟	qi3 shang4 li5	80%
 起不了	qi3 bu4 liao3
 起不來	qi3 bu4 lai2
 起不到	qi3 bu2 dao4
@@ -473356,6 +473490,7 @@ columns:
 起動器	qi3 dong4 qi4
 起動機	qi3 dong4 ji1
 起動鈕	qi3 dong4 niu3
+起勢噉	qi3 shi4 dan4
 起口角	qi3 kou3 jiao3
 起司醬	qi3 si1 jiang4
 起司鍋	qi3 si1 guo1
@@ -473431,6 +473566,7 @@ columns:
 起步區	qi3 bu4 qu1
 起步於	qi3 bu4 yu2
 起步晚	qi3 bu4 wan3
+起步走	qi3 bu4 zou3
 起死人	qi3 si3 ren2
 起毛機	qi3 mao2 ji1
 起毛球	qi3 mao2 qiu2
@@ -473498,6 +473634,8 @@ columns:
 起跳線	qi3 tiao4 xian4
 起跳臺	qi3 tiao4 tai2
 起跳點	qi3 tiao4 dian3
+起身嚟	qi3 shen1 li2
+起身嚟	qi3 shen1 li5	80%
 起身子	qi3 shen1 zi5
 起身炮	qi3 shen1 pao4
 起造員	qi3 zao4 yuan2
@@ -474994,6 +475132,7 @@ columns:
 趿拉兒	ta1 la1 er5	80%
 跆拳道	tai2 quan2 dao4
 跋步床	ba2 bu4 chuang2
+跋涉者	ba2 she4 zhe3
 跌下來	die2 xia4 lai2
 跌下去	die2 xia4 qu4
 跌不跌	die2 bu4 die2
@@ -475003,6 +475142,8 @@ columns:
 跌回來	die2 hui2 lai2
 跌慘了	die2 can3 le5
 跌慘了	die2 can3 liao3
+跌打丸	die2 da3 wan2
+跌打片	die2 da3 pian4
 跌打藥	die2 da3 yao4
 跌眼鏡	die2 yan3 jing4
 跌破了	die2 po4 le5
@@ -475035,6 +475176,8 @@ columns:
 跑不通	pao3 bu4 tong1
 跑不開	pao3 bu4 kai1
 跑五方	pao3 wu3 fang1
+跑供銷	pao3 gong1 xiao1
+跑供銷	pao3 gong4 xiao1
 跑偏了	pao3 pian1 le5
 跑偏了	pao3 pian1 liao3
 跑光光	pao3 guang1 guang1
@@ -475046,6 +475189,8 @@ columns:
 跑回來	pao3 hui2 lai2
 跑回去	pao3 hui2 qu4
 跑回家	pao3 hui2 jia1
+跑堂兒	pao3 tang2 er2
+跑堂兒	pao3 tang2 er5	80%
 跑堂的	pao3 tang2 de5
 跑壘員	pao3 lei3 yuan2
 跑完了	pao3 wan2 le5
@@ -475059,9 +475204,11 @@ columns:
 跑得比	pao3 de2 bi3
 跑得比	pao3 de5 bi3
 跑新聞	pao3 xin1 wen2
+跑斷腿	pao3 duan4 tui3
 跑旱船	pao3 han4 chuan2
 跑業務	pao3 ye4 wu4
 跑步來	pao3 bu4 lai2
+跑步器	pao3 bu4 qi4
 跑步機	pao3 bu4 ji1
 跑步者	pao3 bu4 zhe3
 跑步走	pao3 bu4 zou3
@@ -475103,8 +475250,15 @@ columns:
 跑龍套	pao3 long2 tao4
 跗蹠骨	fu1 zhi2 gu3
 跗關節	fu1 guan1 jie2
+跛腳佬	bo3 jiao3 lao3
+跛腳鴨	bo3 jiao3 ya1
 跛行症	bo3 xing2 zheng4
+距岸約	ju4 an4 yue1
+距離差	ju4 li2 cha1
+距離差	ju4 li2 cha4
 距離感	ju4 li2 gan3
+距離處	ju4 li2 chu4
+距離遠	ju4 li2 yuan3
 距離長	ju4 li2 chang2
 跟上來	gen1 shang4 lai2
 跟上去	gen1 shang4 qu4
@@ -475281,7 +475435,9 @@ columns:
 路上堵	lu4 shang4 du3
 路上車	lu4 shang4 che1
 路不平	lu4 bu4 ping2
+路世德	lu4 shi4 de2
 路人甲	lu4 ren2 jia3
+路偉強	lu4 wei3 qiang2
 路側帶	lu4 ce4 dai4
 路傳中	lu4 chuan2 zhong1
 路先生	lu4 xian1 sheng1
@@ -475294,14 +475450,20 @@ columns:
 路口處	lu4 kou3 chu4
 路可通	lu4 ke3 tong1
 路可選	lu4 ke3 xuan3
+路善婷	lu4 shan4 ting2
 路嘉怡	lu4 jia1 yi2
 路嘉欣	lu4 jia1 xin1
+路國賢	lu4 guo2 xian2
 路堤式	lu4 di1 shi4
 路堤式	lu4 ti2 shi4
+路壽山	lu4 shou4 shan1
 路太彎	lu4 tai4 wan1
 路女士	lu4 nv3 shi4
 路學長	lu4 xue2 zhang3
+路富德	lu4 fu4 de2
 路小姐	lu4 xiao3 jie3
+路小江	lu4 xiao3 jiang1
+路小軍	lu4 xiao3 jun1
 路岐人	lu4 qi2 ren2
 路彎彎	lu4 wan1 wan1
 路很長	lu4 hen3 chang2
@@ -589628,6 +589790,8 @@ columns:
 差別在於	cha4 bie2 zai4 yu2
 差別費率	cha1 bie2 fei4 lv4
 差動滑輪	cha1 dong4 gu3 lun2
+差堪自慰	cha1 kan1 zi4 wei4
+差堪自慰	cha4 kan1 zi4 wei4
 差序格局	cha1 xu4 ge2 ju2
 差序格局	cha4 xu4 ge2 ju2
 差序格局	ci1 xu4 ge2 ju2
@@ -632884,12 +633048,15 @@ columns:
 毋望之福	wu2 wang4 zhi1 fu2
 毋枉毋縱	wu2 wang3 wu2 zong4
 毋枉毋縱	wu2 wang4 wu2 zong4	80%
+毋為牛後	wu2 wei2 niu2 hou4
 毋甚高論	wu2 shen4 gao1 lun4
 毋翼而飛	wu2 yi4 er2 fei1
 毋貽後患	wu2 yi2 hou4 huan4
 母乳餵養	mu3 ru3 wei4 yang3
 母以子貴	mu3 yi3 zi3 gui4
+母儀千古	mu3 yi2 qian1 gu3
 母儀天下	mu3 yi2 tian1 xia4
+母儀永式	mu3 yi2 yong3 shi4
 母儀足式	mu3 yi2 zu2 shi4
 母女之情	mu3 nv3 zhi1 qing2
 母女均安	mu3 nv3 jun1 an1
@@ -632907,14 +633074,18 @@ columns:
 母子關係	mu3 zi3 guan1 xi1	80%
 母子關係	mu3 zi3 guan1 xi4
 母慈子孝	mu3 ci2 zi3 xiao4
+母本印記	mu3 ben3 yin4 ji4
 母梁太后	mu3 liang2 tai4 hou4
 母系氏族	mu3 xi4 shi4 zu2
 母系社會	mu3 xi4 she4 hui4
 母系親屬	mu3 xi4 qin1 shu3
 母系遺傳	mu3 xi4 yi2 chuan2
+母細胞化	mu3 xi4 bao1 hua4
+母細胞瘤	mu3 xi4 bao1 liu2
 母老子幼	mu3 lao3 zi3 you4
 母胎單身	mu3 tai1 dan1 shen1
 母親的手	mu3 qin1 de5 shou3
+母難之日	mu3 nan4 zhi1 ri4
 每一件事	mei3 yi1 jian4 shi4
 每一件事	mei3 yi2 jian4 shi4
 每一個人	mei3 yi1 ge4 ren2
@@ -641524,6 +641695,7 @@ columns:
 游手人戶	you2 shou3 ren2 hu4
 游手好閑	you2 shou3 hao4 xian2
 游手恣睢	you2 shou3 ci1 sui1
+游手恣睢	you2 shou3 zi4 sui1
 游手游食	you2 shou3 you2 shi2
 游擊戰爭	you2 ji2 zhan4 zheng1
 游擊戰術	you2 ji2 zhan4 shu4
@@ -673377,6 +673549,10 @@ columns:
 羅賓常數	luo2 bin1 chang2 shu4
 羅賓韋爾	luo2 bin1 wei2 er3
 羅賓韋爾	luo2 bin1 wei3 er3	80%
+羅車胡同	luo2 che1 hu2 tong2
+羅車胡同	luo2 che1 hu2 tong4
+羅車衚衕	luo2 che1 hu2 tong2
+羅車衚衕	luo2 che1 hu2 tong4
 羅迪派伯	luo2 di2 pai4 bo2
 羅通定片	luo2 tong1 ding4 pian4
 羅鉗吉網	luo2 qian2 ji2 wang3
@@ -673403,30 +673579,67 @@ columns:
 羈押禁見	ji1 ya1 jin4 jian4
 羈留不歸	ji1 liu2 bu4 gui1
 羊入虎口	yang2 ru4 hu3 kou3
+羊入虎群	yang2 ru4 hu3 qun2
 羊卓雍湖	yang2 zhuo2 yong1 hu2
+羊卓雍錯	yang2 zhuo2 yong1 cuo4
+羊圈胡同	yang2 juan4 hu2 tong2
+羊圈胡同	yang2 juan4 hu2 tong4
+羊圈胡同	yang2 quan1 hu2 tong2
+羊圈胡同	yang2 quan1 hu2 tong4
+羊圈衚衕	yang2 juan4 hu2 tong2
+羊圈衚衕	yang2 juan4 hu2 tong4
+羊圈衚衕	yang2 quan1 hu2 tong2
+羊圈衚衕	yang2 quan1 hu2 tong4
 羊城晚報	yang2 cheng2 wan3 bao4
 羊左之誼	yang2 zuo3 zhi1 yi2
 羊左之誼	yang2 zuo3 zhi1 yi4
+羊房胡同	yang2 fang2 hu2 tong2
+羊房胡同	yang2 fang2 hu2 tong4
+羊房衚衕	yang2 fang2 hu2 tong2
+羊房衚衕	yang2 fang2 hu2 tong4
 羊搔癢症	yang2 sao1 yang3 zheng4
+羊毛出在	yang2 mao2 chu1 zai4
 羊毛狀髮	yang2 mao2 zhuang4 fa3
+羊毛胡同	yang2 mao2 hu2 tong2
+羊毛胡同	yang2 mao2 hu2 tong4
+羊毛衚衕	yang2 mao2 hu2 tong2
+羊毛衚衕	yang2 mao2 hu2 tong4
 羊水栓塞	yang2 shui3 shuan1 sai1
 羊水栓塞	yang2 shui3 shuan1 se4
 羊水破了	yang2 shui3 po4 le5
+羊水細胞	yang2 shui3 xi4 bao1
+羊水置換	yang2 shui3 zhi4 huan4
 羊狠狼貪	yang2 hen3 lang2 tan1
 羊瘙癢病	yang2 sao1 yang3 bing4
 羊瘙癢病	yang2 sao4 yang3 bing4
 羊瘙癢症	yang2 sao1 yang3 zheng4
 羊瘙癢症	yang2 sao4 yang3 zheng4
+羊癇瘋丸	yang2 xian2 feng1 wan2
+羊皮夾克	yang2 pi2 jia1 ke4
+羊皮夾克	yang2 pi2 jia2 ke4
 羊皮筏子	yang2 pi2 fa2 zi5
 羊真孔草	yang2 zhen1 kong3 cao3
+羊管胡同	yang2 guan3 hu2 tong2
+羊管胡同	yang2 guan3 hu2 tong4
+羊管衚衕	yang2 guan3 hu2 tong2
+羊管衚衕	yang2 guan3 hu2 tong4
+羊絨製品	yang2 rong2 zhi4 pin3
 羊續懸魚	yang2 xu4 xuan2 yu2
+羊羔美酒	yang2 gao1 mei3 jiu3
+羊羔補酒	yang2 gao1 bu3 jiu3
 羊群效應	yang2 qun2 xiao4 ying4
 羊肉泡饃	yang2 rou4 pao4 mo2
 羊肉火鍋	yang2 rou4 huo3 guo1
 羊肉炒麵	yang2 rou4 chao3 mian4
 羊肉燴麵	yang2 rou4 hui4 mian4
+羊肉胡同	yang2 rou4 hu2 tong2
+羊肉胡同	yang2 rou4 hu2 tong4
+羊肉衚衕	yang2 rou4 hu2 tong2
+羊肉衚衕	yang2 rou4 hu2 tong4
 羊肚手巾	yang2 du3 shou3 jin1
 羊胃羊頭	yang2 wei4 yang2 tou2
+羊腸九曲	yang2 chang2 jiu3 qu1
+羊腸九曲	yang2 chang2 jiu3 qu3
 羊腸小徑	yang2 chang2 xiao3 jing4
 羊腸小道	yang2 chang2 xiao3 dao4
 羊腸鳥道	yang2 chang2 niao3 dao4
@@ -673435,10 +673648,14 @@ columns:
 羊質虎皮	yang2 zhi2 hu3 pi2
 羊質虎皮	yang2 zhi4 hu3 pi2	3%
 羊踏菜園	yang2 ta4 cai4 yuan2
+羊道侵蝕	yang2 dao4 qin1 shi2
 羊陸之交	yang2 lu4 zhi1 jiao1
 羊頭狗肉	yang2 tou2 gou3 rou4
 羊頭獅身	yang2 tou2 shi1 shen1
 羊體嵇心	yang2 ti3 ji1 xin1
+羊齒植物	yang2 chi3 zhi2 wu4
+羌族雙煞	qiang1 zu2 shuang1 sha4
+羌月乳膏	qiang1 yue4 ru3 gao1
 羌無故實	qiang1 wu2 gu4 shi2
 美不勝錄	mei3 bu2 sheng4 lu4
 美不勝錄	mei3 bu4 sheng1 lu4
@@ -673475,6 +673692,7 @@ columns:
 美元資產	mei3 yuan2 zi1 chan3
 美元走勢	mei3 yuan2 zou3 shi4
 美元鈔票	mei3 yuan2 chao1 piao4
+美克洛嗪	mei3 ke4 luo4 qin2
 美克股份	mei3 ke4 gu3 fen4
 美其名曰	mei3 qi2 ming2 yue1
 美出天際	mei3 chu1 tian1 ji4
@@ -673486,6 +673704,7 @@ columns:
 美則美矣	mei3 ze2 mei3 yi3
 美加地區	mei3 jia1 di4 qu1
 美化環境	mei3 hua4 huan2 jing4
+美卓樂片	mei3 zhuo2 le4 pian4
 美參議院	mei3 can1 yi4 yuan4
 美司坦片	mei3 si1 tan3 pian4
 美味佳餚	mei3 wei4 jia1 yao2
@@ -673495,6 +673714,7 @@ columns:
 美味蟹堡	mei3 wei4 xie4 bao3
 美味關係	mei3 wei4 guan1 xi1	80%
 美味關係	mei3 wei4 guan1 xi4
+美味風蛇	mei3 wei4 feng1 she2
 美國之音	mei3 guo2 zhi1 yin1
 美國交會	mei3 guo2 jiao1 hui4
 美國人民	mei3 guo2 ren2 min2
@@ -673875,6 +674095,8 @@ columns:
 美麗風景	mei3 li4 feng1 jing3
 羔羊之家	gao1 yang2 zhi1 jia1
 羚羊掛角	ling2 yang2 gua4 jiao3
+羚羊角散	ling2 yang2 jiao3 san3
+羚銳股份	ling2 rui4 gu3 fen4
 羞以牛後	xiu1 yi3 niu2 hou4
 羞共戴天	xiu1 gong4 dai4 tian1
 羞口羞腳	xiu1 kou3 xiu1 jiao3
@@ -673891,17 +674113,32 @@ columns:
 羞羞答答	xiu1 xiu1 da1 da1
 羞花閉月	xiu1 hua1 bi4 yue4
 羞面見人	xiu1 mian4 jian4 ren2
+群力胡同	qun2 li4 hu2 tong2
+群力胡同	qun2 li4 hu2 tong4
+群力衚衕	qun2 li4 hu2 tong2
+群力衚衕	qun2 li4 hu2 tong4
 群口鑠金	qun2 kou3 shuo4 jin1
 群合眾力	qun2 he2 zhong4 li4
 群團組織	qun2 tuan2 zu3 zhi1
+群威群膽	qun2 wei1 qun2 dan3
+群孔抽水	qun2 kong3 chou1 shui3
 群居動物	qun2 ju1 dong4 wu4
+群居寄生	qun2 ju1 ji4 sheng1
+群居解頤	qun2 ju1 jie3 yi2
 群山環繞	qun2 shan1 huan2 rao4
+群山起伏	qun2 shan1 qi3 fu2
+群峰疊翠	qun2 feng1 die2 cui4
 群島主義	qun2 dao3 zhu3 yi4
 群情憤慨	qun2 qing2 fen4 kai3
 群情憤慨	qun2 qing2 fen4 kai4
 群情激憤	qun2 qing2 ji1 fen4
 群情激昂	qun2 qing2 ji1 ang2
+群星璀璨	qun2 xing1 cui3 can4
+群星聖殿	qun2 xing1 sheng4 dian4
+群星花園	qun2 xing1 hua1 yuan2
+群死群傷	qun2 si3 qun2 shang1
 群治學社	qun2 zhi4 xue2 she4
+群測群防	qun2 ce4 qun2 fang2
 群猴猴族	qun2 hou2 hou2 zu2
 群發消息	qun2 fa1 xiao1 xi2
 群發短信	qun2 fa1 duan3 xin4
@@ -673909,6 +674146,7 @@ columns:
 群發郵件	qun2 fa1 you2 jian4
 群眾代表	qun2 zhong4 dai4 biao3
 群眾利益	qun2 zhong4 li4 yi4
+群眾參與	qun2 zhong4 can1 yu4
 群眾反映	qun2 zhong4 fan3 ying4
 群眾團體	qun2 zhong4 tuan2 ti3
 群眾基礎	qun2 zhong4 ji1 chu3
@@ -673917,10 +674155,13 @@ columns:
 群眾工作	qun2 zhong4 gong1 zuo4
 群眾心理	qun2 zhong4 xin1 li3
 群眾意見	qun2 zhong4 yi4 jian4
+群眾文化	qun2 zhong4 wen2 hua4
 群眾滿意	qun2 zhong4 man3 yi4
 群眾演員	qun2 zhong4 yan3 yuan2
+群眾生活	qun2 zhong4 sheng1 huo2
 群眾監督	qun2 zhong4 jian1 du1
 群眾組織	qun2 zhong4 zu3 zhi1
+群眾綠化	qun2 zhong4 lv4 hua4
 群眾舉報	qun2 zhong4 ju3 bao4
 群眾行為	qun2 zhong4 xing2 wei2
 群眾觀點	qun2 zhong4 guan1 dian3
@@ -673928,16 +674169,20 @@ columns:
 群眾運動	qun2 zhong4 yun4 dong4
 群眾關係	qun2 zhong4 guan1 xi1	80%
 群眾關係	qun2 zhong4 guan1 xi4
+群眾關系	qun2 zhong4 guan1 xi4
 群眾體育	qun2 zhong4 ti3 yu4
 群眾鬥爭	qun2 zhong4 dou4 zheng1
+群空冀北	qun2 kong1 ji4 bei3
 群策群力	qun2 ce4 qun2 li4
 群而不黨	qun2 er2 bu4 dang3
+群聚空間	qun2 ju4 kong1 jian1
 群芳爭艷	qun2 fang1 zheng1 yan4
 群芳爭豔	qun2 fang1 zheng1 yan4
 群芳競艷	qun2 fang1 jing4 yan4
 群芳競豔	qun2 fang1 jing4 yan4
 群英畢集	qun2 ying1 bi4 ji2
 群英薈萃	qun2 ying1 hui4 cui4
+群落生境	qun2 luo4 sheng1 jing4
 群蟻附羶	qun2 yi3 fu4 shan1
 群行列式	qun2 hang2 lie4 shi4
 群謀咸同	qun2 mou2 xian2 tong2
@@ -673947,16 +674192,39 @@ columns:
 群起效尤	qun2 qi3 xiao4 you2
 群起而攻	qun2 qi3 er2 gong1
 群際行為	qun2 ji4 xing2 wei2
+群際關係	qun2 ji4 guan1 xi1	80%
+群際關係	qun2 ji4 guan1 xi4
 群雄割據	qun2 xiong2 ge1 ju4
 群雄爭霸	qun2 xiong2 zheng1 ba4
 群雄逐鹿	qun2 xiong2 zhu2 lu4
+群集分析	qun2 ji2 fen1 xi1
 群集心理	qun2 ji2 xin1 li3
 群雞一鶴	qun2 ji1 yi1 he4
 群雞一鶴	qun2 ji1 yi2 he4
+群體交互	qun2 ti3 jiao1 hu4
+群體傳送	qun2 ti3 chuan2 song4
+群體壓力	qun2 ti3 ya1 li4
+群體密度	qun2 ti3 mi4 du4
+群體思維	qun2 ti3 si1 wei2
+群體意識	qun2 ti3 yi4 shi4
+群體改良	qun2 ti3 gai3 liang2
+群體教學	qun2 ti3 jiao1 xue2
+群體教學	qun2 ti3 jiao4 xue2
 群體智能	qun2 ti3 zhi4 neng2
+群體決策	qun2 ti3 jue2 ce4
+群體理論	qun2 ti3 li3 lun4
+群體管理	qun2 ti3 guan3 li3
+群體結構	qun2 ti3 jie2 gou4
 群體行為	qun2 ti3 xing2 wei2
+群體規範	qun2 ti3 gui1 fan4
+群體訓練	qun2 ti3 xun4 lian4
+群體驅散	qun2 ti3 qu1 san4
 群魔亂舞	qun2 mo2 luan4 wu3
+群鴻戲海	qun2 hong2 xi4 hai3
 群龍無首	qun2 long2 wu2 shou3
+羥丁酸鈉	qiang3 ding1 suan1 na4
+羥乙基化	qiang3 yi3 ji1 hua4
+羥乙基澱	qiang3 yi3 ji1 dian4
 羥基丁酸	qiang3 ji1 ding1 suan1
 羥脯氨酸	qiang3 fu3 an1 suan1
 羥自由基	qiang3 zi4 you2 ji1
@@ -686501,6 +686769,7 @@ columns:
 衣冠人笑	yi1 guan1 ren2 xiao4
 衣冠人笑	yi1 guan4 ren2 xiao4
 衣冠南渡	yi1 guan1 nan2 du4
+衣冠南渡	yi1 guan4 nan2 du4
 衣冠土梟	yi1 guan1 tu3 xiao1
 衣冠土梟	yi1 guan4 tu3 xiao1
 衣冠整潔	yi1 guan1 zheng3 jie2
@@ -696207,6 +696476,12 @@ columns:
 走在街上	zou3 zai4 jie1 shang4
 走在路上	zou3 zai4 lu4 shang4
 走在雨中	zou3 zai4 yu3 zhong1
+走夾唔唞	zou3 jia1 wu2 dou2
+走夾唔唞	zou3 jia1 wu2 dou3
+走夾唔唞	zou3 jia1 wu2 dou5	80%
+走夾唔唞	zou3 jia2 wu2 dou2
+走夾唔唞	zou3 jia2 wu2 dou3
+走夾唔唞	zou3 jia2 wu2 dou5	80%
 走家串戶	zou3 jia1 chuan4 hu4
 走後門兒	zou3 hou4 men2 er2
 走後門兒	zou3 hou4 men2 er5	80%
@@ -696244,6 +696519,8 @@ columns:
 走簷飛翹	zou3 yan2 fei1 qiao4
 走繩索者	zou3 sheng2 suo3 zhe3
 走花溜冰	zou3 hua1 liu1 bing1
+走花溜水	zou3 hua1 liu1 shui3
+走花溜水	zou3 hua1 liu4 shui3
 走著走著	zou3 zhe5 zou3 zhe5
 走街串巷	zou3 jie1 chuan4 xiang4
 走街穿巷	zou3 jie1 chuan1 xiang4
@@ -696392,6 +696669,8 @@ columns:
 趁早行動	chen4 zao3 xing2 dong4
 趁機行事	chen4 ji1 xing2 shi4
 趁此機會	chen4 ci3 ji1 hui4
+趁水和泥	chen4 shui3 huo2 ni2
+趁水和泥	chen4 shui3 huo4 ni2
 趁水推舟	chen4 shui3 tui1 zhou1
 趁波逐浪	chen4 bo1 zhu2 lang4
 趁波逐浪	chen4 po1 zhu2 lang4
@@ -696404,6 +696683,7 @@ columns:
 趁腳兒蹻	chen4 jiao3 er2 qiao1
 趁腳兒蹻	chen4 jiao3 er5 qiao1	80%
 趁虛而入	chen4 xu1 er2 ru4
+趁風使柁	chen4 feng1 shi3 duo4
 趁風使船	chen4 feng1 shi3 chuan2
 超三界外	chao1 san1 jie4 wai4
 超不好作	chao1 bu4 hao3 zuo4
@@ -697259,30 +697539,45 @@ columns:
 趾高氣昂	zhi3 gao1 qi4 ang2
 趿拉板兒	ta1 la1 ban3 er2
 趿拉板兒	ta1 la1 ban3 er5	80%
+跆拳道隊	tai2 quan2 dao4 dui4
 跆拳道館	tai2 quan2 dao4 guan3
 跋前疐後	ba2 qian2 zhi4 hou4
 跋前躓後	ba2 qian2 zhi4 hou4
+跋履山川	ba2 lv3 shan1 chuan1
 跋山涉川	ba2 shan1 she4 chuan1
 跋山涉水	ba2 shan1 she4 shui3
 跋扈將軍	ba2 hu4 jiang1 jun1
+跋扈恣睢	ba2 hu4 ci1 sui1
+跋扈恣睢	ba2 hu4 zi4 sui1
 跋扈自恣	ba2 hu4 zi4 zi1
 跋扈自恣	ba2 hu4 zi4 zi4
 跋扈飛揚	ba2 hu4 fei1 yang2
 跋涉千里	ba2 she4 qian1 li3
 跋涉山川	ba2 she4 shan1 chuan1
+跋涉長途	ba2 she4 chang2 tu2
 跋胡疐尾	ba2 hu2 zhi4 wei3
 跌不下去	die2 bu2 xia4 qu4
 跌了一跤	die2 le5 yi1 jiao1
 跌了一跤	die2 le5 yi4 jiao1
 跌來跌去	die2 lai2 die2 qu4
+跌價陷阱	die2 jia4 xian4 jing3
 跌多漲少	die2 duo1 zhang3 shao3
 跌宕起伏	die2 dang4 qi3 fu2
+跌宕風流	die2 dang4 feng1 liu2
 跌幅已深	die2 fu2 yi3 shen1
+跌彈斑鳩	die2 dan4 ban1 jiu1
+跌後回升	die2 hou4 hui2 sheng1
+跌打滾爬	die2 da3 gun3 pa2
+跌打藥酒	die2 da3 yao4 jiu3
+跌水侵蝕	die2 shui3 qin1 shi2
 跌深反彈	die2 shen1 fan3 tan2
 跌而不振	die2 er2 bu2 zhen4
 跌腳捶胸	die2 jiao3 chui2 xiong1
+跌至停板	die2 zhi4 ting2 ban3
 跌落凌雲	die2 luo4 ling2 yun2
 跌落神壇	die2 luo4 shen2 tan2
+跌落試驗	die2 luo4 shi4 yan4
+跌跌爬爬	die2 die2 pa2 pa2
 跌鱉千里	die2 bie1 qian1 li3
 跑一會兒	pao3 yi1 hui3 er2
 跑一會兒	pao3 yi1 hui3 er5	80%
@@ -697303,6 +697598,7 @@ columns:
 跑得更快	pao3 de2 geng4 kuai4
 跑得更快	pao3 de5 geng4 kuai4
 跑步姿勢	pao3 bu4 zi1 shi4
+跑步花妖	pao3 bu4 hua1 yao1
 跑步進場	pao3 bu4 jin4 chang2	3%
 跑步進場	pao3 bu4 jin4 chang3
 跑跑跳跳	pao3 pao3 tiao4 tiao4
@@ -697310,9 +697606,11 @@ columns:
 跑進跑出	pao3 jin4 pao3 chu1
 跑遍全國	pao3 bian4 quan2 guo2
 跑遍全國	pao3 pian4 quan2 guo2
+跑道視距	pao3 dao4 shi4 ju4
 跑酷遊戲	pao3 ku4 you2 xi4
 跑馬圈地	pao3 ma3 quan1 di4
 跑馬拉松	pao3 ma3 la1 song1
+跑馬觀花	pao3 ma3 guan1 hua1
 跕鳶之悟	die2 yuan1 zhi1 wu4
 跖犬吠堯	zhi2 quan3 fei4 yao2
 跖狗吠堯	zhi2 gou3 fei4 yao2
@@ -697324,10 +697622,22 @@ columns:
 距今已有	ju4 jin1 yi3 you3
 距市中心	ju4 shi4 zhong1 xin1
 距狀皮層	ju4 zhuang4 pi2 ceng2
+距翅麥雞	ju4 chi4 mai4 ji1
+距躍三百	ju4 yao4 san1 bai3	80%
+距躍三百	ju4 yue4 san1 bai3
 距離公式	ju4 li2 gong1 shi4
 距離北京	ju4 li2 bei3 jing1
+距離向量	ju4 li2 xiang4 liang4
+距離噪聲	ju4 li2 zao4 sheng1
+距離尺度	ju4 li2 chi3 du4
 距離度量	ju4 li2 du4 liang2
 距離度量	ju4 li2 du4 liang4
+距離標誌	ju4 li2 biao1 zhi4
+距離模數	ju4 li2 mo2 shu4
+距離模數	ju4 li2 mu2 shu4
+距離測量	ju4 li2 ce4 liang2
+距離知覺	ju4 li2 zhi1 jue2
+距離線索	ju4 li2 xian4 suo3
 距離計算	ju4 li2 ji4 suan4
 距離過遠	ju4 li2 guo4 yuan3
 跟不上趟	gen1 bu2 shang4 tang4
@@ -703114,6 +703424,7 @@ columns:
 遊手人戶	you2 shou3 ren2 hu4
 遊手好閑	you2 shou3 hao4 xian2
 遊手恣睢	you2 shou3 ci1 sui1
+遊手恣睢	you2 shou3 zi4 sui1
 遊手遊食	you2 shou3 you2 shi2
 遊樂場所	you2 le4 chang2 suo3	3%
 遊樂場所	you2 le4 chang3 suo3
@@ -739647,6 +739958,7 @@ columns:
 可以愛很久	ke3 yi3 ai4 hen3 jiu3
 可以打出來	ke3 yi3 da3 chu1 lai2
 可以正衣冠	ke3 yi3 zheng4 yi1 guan1
+可以正衣冠	ke3 yi3 zheng4 yi1 guan4
 可以為師矣	ke3 yi3 wei2 shi1 yi3
 可以無悔矣	ke3 yi3 wu2 hui3 yi3
 可以看你嗎	ke3 yi3 kan4 ni3 ma5
@@ -765451,6 +765763,7 @@ columns:
 短信驗證碼	duan3 xin4 yan4 zheng4 ma3
 短嘴山椒鳥	duan3 zui3 shan1 jiao1 niao3
 短嘴金絲燕	duan3 zui3 jin1 si1 yan4
+短外衣夾克	duan3 wai4 yi1 jia1 ke4
 短外衣夾克	duan3 wai4 yi1 jia2 ke4
 短尾信天翁	duan3 wei3 xin4 tian1 weng1
 短尾巴集資	duan3 wei3 ba1 ji2 zi1
@@ -769018,6 +769331,7 @@ columns:
 羅馬書註釋	luo2 ma3 shu1 zhu4 shi4
 羅黃降壓片	luo2 huang2 jiang4 ya1 pian4
 羈危萬里身	ji1 wei2 wan4 li3 shen1
+羊公碑字在	yang2 gong1 bei1 zi4 zai4
 羊尾巴胡同	yang2 wei3 ba1 hu2 tong2
 羊尾巴胡同	yang2 wei3 ba1 hu2 tong4
 羊尾巴胡同	yang2 yi3 ba1 hu2 tong2
@@ -769027,6 +769341,21 @@ columns:
 羊尾巴衚衕	yang2 yi3 ba1 hu2 tong2
 羊尾巴衚衕	yang2 yi3 ba1 hu2 tong4
 羊曇哭西州	yang2 tan2 ku1 xi1 zhou1
+羊毛出在羊	yang2 mao2 chu1 zai4 yang2
+羊癇瘋癲丸	yang2 xian2 feng1 dian1 wan2
+羊肚子手巾	yang2 du4 zi5 shou3 jin1
+羊肚子毛巾	yang2 du4 zi5 mao2 jin1
+羊肝明目片	yang2 gan1 ming2 mu4 pian4
+羊胎素膠囊	yang2 tai1 su4 jiao1 nang2
+羊膜移植術	yang2 mo2 yi2 zhi2 shu4
+羊膜移植術	yang2 mo4 yi2 zhi2 shu4	3%
+羊膽水膠囊	yang2 dan3 shui3 jiao1 nang2
+羊藿三七片	yang2 huo4 san1 qi1 pian4
+羊藿益腎酒	yang2 huo4 yi4 shen4 jiu3
+羊角燈胡同	yang2 jiao3 deng1 hu2 tong2
+羊角燈胡同	yang2 jiao3 deng1 hu2 tong4
+羊角燈衚衕	yang2 jiao3 deng1 hu2 tong2
+羊角燈衚衕	yang2 jiao3 deng1 hu2 tong4
 羊角花又開	yang2 jiao3 hua1 you4 kai1
 美乳精華液	mei3 ru3 jing1 hua2 ye4
 美乳精華液	mei3 ru3 jing1 hua2 yi4
@@ -769038,6 +769367,7 @@ columns:
 美他環素片	mei3 ta1 huan2 su4 pian4
 美元兌英鎊	mei3 yuan2 dui4 ying1 bang4
 美元購買力	mei3 yuan2 gou4 mai3 li4
+美克洛嗪片	mei3 ke4 luo4 qin2 pian4
 美味小土豆	mei3 wei4 xiao3 tu3 dou4
 美味鼠尾魚	mei3 wei4 shu3 wei3 yu2
 美國中情局	mei3 guo2 zhong1 qing2 ju2
@@ -769102,7 +769432,10 @@ columns:
 美托洛爾片	mei3 tuo1 luo4 er3 pian4
 美拉尼西亞	mei3 la1 ni2 xi1 ya3
 美拉尼西亞	mei3 la1 ni2 xi1 ya4
+美服患人指	mei3 fu2 huan4 ren2 zhi3
 美河市弊案	mei3 he2 shi4 bi4 an4
+美洛昔康片	mei3 luo4 xi1 kang1 pian4
+美洛昔康片	mei3 luo4 xi2 kang1 pian4
 美洛西林鈉	mei3 luo4 xi1 lin2 na4
 美洲綠翅鴨	mei3 zhou1 lv4 chi4 ya1
 美洲綠鬣蜥	mei3 zhou1 lv4 lie4 xi1
@@ -769114,18 +769447,28 @@ columns:
 美神大作戰	mei3 shen2 da4 zuo4 zhan4
 美第奇家族	mei3 di4 qi2 jia1 zu2
 美索巴莫片	mei3 suo3 ba1 mo4 pian4
+美羧偽麻片	mei3 suo1 wei3 ma2 pian4
+美羧偽麻片	mei3 suo1 wei4 ma2 pian4
+美羧偽麻片	mei3 zui1 wei3 ma2 pian4
+美羧偽麻片	mei3 zui1 wei4 ma2 pian4
 美聯儲紙幣	mei3 lian2 chu2 zhi3 bi4
 美聯儲紙幣	mei3 lian2 chu3 zhi3 bi4
 美術出版社	mei3 shu4 chu1 ban3 she4
 美術家協會	mei3 shu4 jia1 xie2 hui4
+美西律膠囊	mei3 xi1 lv4 jiao1 nang2
 美言可以市	mei3 yan2 ke3 yi3 shi4
+美諾平顆粒	mei3 nuo4 ping2 ke1 li4
+美辛唑酮栓	mei3 xin1 zuo4 tong2 shuan1
 美酒加咖啡	mei3 jiu3 jia1 ka1 fei1
 美酒聊共揮	mei3 jiu3 liao2 gong4 hui1
+美酚偽麻片	mei3 fen1 wei3 ma2 pian4
+美酚偽麻片	mei3 fen1 wei4 ma2 pian4
 美食總動員	mei3 shi2 zong3 dong4 yuan2
 美麗地平線	mei3 li4 di4 ping2 xian4
 美麗壞女人	mei3 li4 huai4 nv3 ren2
 美麗島事件	mei3 li4 dao3 shi4 jian4
 美麗新世界	mei3 li4 xin1 shi4 jie4
+美麗疤痕靈	mei3 li4 ba1 hen2 ling2
 美麗的地方	mei3 li4 de5 di4 fang1
 美麗的姑娘	mei3 li4 de5 gu1 niang2
 美麗的姑娘	mei3 li4 de5 gu1 niang5	80%
@@ -769141,7 +769484,22 @@ columns:
 美麗笨女人	mei3 li4 ben4 nv3 ren2
 美麗與快樂	mei3 li4 yu3 kuai4 le4
 美麗花蝴蝶	mei3 li4 hua1 hu2 die2
+羚羊感冒片	ling2 yang2 gan3 mao4 pian4
+羚羊清肺丸	ling2 yang2 qing1 fei4 wan2
+羚羊清肺散	ling2 yang2 qing1 fei4 san3
+羚羊清肺片	ling2 yang2 qing1 fei4 pian4
+羚羊角滴丸	ling2 yang2 jiao3 di1 wan2
+羚羊角膠囊	ling2 yang2 jiao3 jiao1 nang2
+羚羊角顆粒	ling2 yang2 jiao3 ke1 li4
 羚羊過山崗	ling2 yang2 guo4 shan1 gang1
+羚翹解毒丸	ling2 qiao2 jie3 du2 wan2
+羚翹解毒丸	ling2 qiao4 jie3 du2 wan2
+羚翹解毒片	ling2 qiao2 jie3 du2 pian4
+羚翹解毒片	ling2 qiao4 jie3 du2 pian4
+羚黃寶兒丸	ling2 huang2 bao3 er2 wan2
+羞去上層樓	xiu1 qu4 shang4 ceng2 lou2
+羞紅鬢淺恨	xiu1 hong2 bin4 qian3 hen4
+羞顏未嘗開	xiu1 yan2 wei4 chang2 kai1
 群眾集會區	qun2 zhong4 ji2 hui4 qu1
 群起而攻之	qun2 qi3 er2 gong1 zhi1
 群體性事件	qun2 ti3 xing4 shi4 jian4
@@ -774391,6 +774749,8 @@ columns:
 走在明天裡	zou3 zai4 ming2 tian1 li3
 走在春風裡	zou3 zai4 chun1 feng1 li3
 走在陽光裡	zou3 zai4 yang2 guang1 li3
+走川骨刺酊	zou3 chuan1 gu3 ci4 ding1
+走川骨刺酊	zou3 chuan1 gu3 ci4 ding3
 走自己的路	zou3 zi4 ji3 de5 lu4
 走路去紐約	zou3 lu4 qu4 niu3 yue1
 走近葡萄酒	zou3 jin4 pu2 tao2 jiu3
@@ -774410,6 +774770,10 @@ columns:
 起了個大早	qi3 le5 ge5 da4 zao3
 起了個大早	qi3 liao3 ge5 da4 zao3
 起來了沒有	qi3 lai2 le5 mei2 you3
+起來攜素手	qi3 lai2 xi1 su4 shou3
+起來攜素手	qi3 lai2 xie2 su4 shou3
+起北赤心子	qi3 bei3 chi4 xin1 zi3
+起北赤心子	qi3 bei3 chi4 xin1 zi5
 起坐不能平	qi3 zuo4 bu4 neng2 ping2
 起床了沒有	qi3 chuang2 le5 mei2 you3
 起止式傳輸	qi3 zhi3 shi4 chuan2 shu1
@@ -774423,6 +774787,7 @@ columns:
 起訴狀一本	qi3 su4 zhuang4 yi4 ben3
 起起伏伏的	qi3 qi3 fu2 fu2 de5
 起點中文網	qi3 dian3 zhong1 wen2 wang3
+趁嬌塵軟霧	chen4 jiao1 chen2 ruan3 wu4
 超乎你想像	chao1 hu1 ni3 xiang3 xiang4
 超乎你想象	chao1 hu1 ni3 xiang3 xiang4
 超二次結構	chao1 er4 ci4 jie2 gou4
@@ -774584,6 +774949,8 @@ columns:
 超高產水稻	chao1 gao1 chan3 shui3 dao4
 超高緩和段	chao1 gao1 huan3 he2 duan4
 超高頻通信	chao1 gao1 pin2 tong1 xin4
+越人語天姥	yue4 ren2 yu3 tian1 lao3
+越人語天姥	yue4 ren2 yu3 tian1 mu3
 越來越不懂	yue4 lai2 yue4 bu4 dong3
 越來越健康	yue4 lai2 yue4 jian4 kang1
 越來越多了	yue4 lai2 yue4 duo1 le5
@@ -774681,10 +775048,31 @@ columns:
 足球運動員	zu2 qiu2 yun4 dong4 yuan2
 足球錦標賽	zu2 qiu2 jin3 biao1 sai4
 足陽明胃經	zu2 yang2 ming2 wei4 jing1
+跋馬垂楊渡	ba2 ma3 chui2 yang2 du4
+跌傷靈貼膏	die2 shang1 ling2 tie1 gao1
+跌打化瘀散	die2 da3 hua4 yu1 san3
+跌打扭傷散	die2 da3 niu3 shang1 san3
+跌打損傷丸	die2 da3 sun3 shang1 wan2
+跌打損傷散	die2 da3 sun3 shang1 san3
+跌打止痛散	die2 da3 zhi3 tong4 san3
+跌打止痛液	die2 da3 zhi3 tong4 ye4
+跌打止痛液	die2 da3 zhi3 tong4 yi4
+跌打止痛片	die2 da3 zhi3 tong4 pian4
+跌打止痛膏	die2 da3 zhi3 tong4 gao1
+跌打活血散	die2 da3 huo2 xie3 san3
+跌打活血散	die2 da3 huo2 xue4 san3
+跌打紅藥片	die2 da3 hong2 yao4 pian4
+跌打萬花油	die2 da3 wan4 hua1 you2
+跌打鎮痛膏	die2 da3 zhen4 tong4 gao1
+跌打風溼酒	die2 da3 feng1 shi1 jiu3
+跌打風濕酒	die2 da3 feng1 shi1 jiu3
 跑了和尚跑	pao3 le5 he2 shang4 pao3
 跑了和尚跑	pao3 liao3 he2 shang4 pao3
 跑哪裡去了	pao3 na3 li3 qu4 le5
 跑跑卡丁車	pao3 pao3 ka3 ding1 che1
+距離傳遞圖	ju4 li2 chuan2 di4 tu2
+距離恆常性	ju4 li2 heng2 chang2 xing4
+距離感受器	ju4 li2 gan3 shou4 qi4
 距離產生美	ju4 li2 chan3 sheng1 mei3
 跟你啄一啄	gen1 ni3 zhuo2 yi1 zhuo2
 跟你啄一啄	gen1 ni3 zhuo2 yi4 zhuo2
@@ -804172,7 +804560,12 @@ columns:
 羅馬尼亞議會	luo2 ma3 ni2 ya3 yi4 hui4
 羅馬尼亞議會	luo2 ma3 ni2 ya4 yi4 hui4
 羅馬教皇制度	luo2 ma3 jiao4 huang2 zhi4 du4
+羊有跪乳之恩	yang2 you3 gui4 ru3 zhi1 en1
 羊毛衫合唱團	yang2 mao2 shan1 he2 chang4 tuan2
+羊水細胞培養	yang2 shui3 xi4 bao1 pei2 yang3
+羊膜腔穿刺術	yang2 mo2 qiang1 chuan1 ci4 shu4
+羊膜腔穿刺術	yang2 mo4 qiang1 chuan1 ci4 shu4	3%
+羊藿三川顆粒	yang2 huo4 san1 chuan1 ke1 li4
 美不美鄉中水	mei3 bu4 mei3 xiang1 zhong1 shui3
 美中不足的是	mei3 zhong1 bu4 zu2 de5 shi4
 美他多辛膠囊	mei3 ta1 duo1 xin1 jiao1 nang2
@@ -804264,9 +804657,14 @@ columns:
 美沙酮口服液	mei3 sha1 tong2 kou3 fu2 yi4
 美沙酮注射液	mei3 sha1 tong2 zhu4 she4 ye4
 美沙酮注射液	mei3 sha1 tong2 zhu4 she4 yi4
+美洛昔康膠囊	mei3 luo4 xi2 kang1 jiao1 nang2
 美洲國家組織	mei3 zhou1 guo2 jia1 zu3 zhi1
 美洲尖尾濱鷸	mei3 zhou1 jian1 wei3 bin1 yu4
 美洲開發銀行	mei3 zhou1 kai1 fa1 yin2 hang2
+美爾偽麻溶液	mei3 er3 wei3 ma2 rong2 ye4
+美爾偽麻溶液	mei3 er3 wei3 ma2 rong2 yi4
+美爾偽麻溶液	mei3 er3 wei4 ma2 rong2 ye4
+美爾偽麻溶液	mei3 er3 wei4 ma2 rong2 yi4
 美索不達米亞	mei3 suo3 bu4 da2 mi3 ya3
 美索不達米亞	mei3 suo3 bu4 da2 mi3 ya4
 美蘇高峰會議	mei3 su1 gao1 feng1 hui4 yi4
@@ -804279,6 +804677,25 @@ columns:
 美麗的姑娘山	mei3 li4 de5 gu1 niang2 shan1
 美麗的姑娘山	mei3 li4 de5 gu1 niang5 shan1	80%
 美麗的花蝴蝶	mei3 li4 de5 hua1 hu2 die2
+羚羊感冒膠囊	ling2 yang2 gan3 mao4 jiao1 nang2
+羚羊感冒顆粒	ling2 yang2 gan3 mao4 ke1 li4
+羚羊清肺膠囊	ling2 yang2 qing1 fei4 jiao1 nang2
+羚羊清肺顆粒	ling2 yang2 qing1 fei4 ke1 li4
+羚羊角口服液	ling2 yang2 jiao3 kou3 fu2 ye4
+羚羊角口服液	ling2 yang2 jiao3 kou3 fu2 yi4
+羚羊角注射液	ling2 yang2 jiao3 zhu4 she4 ye4
+羚羊角注射液	ling2 yang2 jiao3 zhu4 she4 yi4
+羚翹解毒水丸	ling2 qiao2 jie3 du2 shui3 wan2
+羚翹解毒水丸	ling2 qiao4 jie3 du2 shui3 wan2
+羚翹解毒顆粒	ling2 qiao2 jie3 du2 ke1 li4
+羚翹解毒顆粒	ling2 qiao4 jie3 du2 ke1 li4
+羚貝止咳糖漿	ling2 bei4 zhi3 ke2 tang2 jiang1
+羚黃氨咖敏片	ling2 huang2 an1 ka1 min3 pian4
+羞把香羅暗解	xiu1 ba3 xiang1 luo2 an4 jie3
+羞殺蕊珠宮女	xiu1 sha1 rui3 zhu1 gong1 nv3
+羞殺蕊珠宮女	xiu1 sha4 rui3 zhu1 gong1 nv3
+羞與蛾兒爭耍	xiu1 yu3 e2 er2 zheng1 shua3
+群特異性抗原	qun2 te4 yi4 xing4 kang4 yuan2
 群的上同調群	qun2 de5 shang4 tong2 diao4 qun2
 群落髮生演替	qun2 luo4 fa3 sheng1 yan3 ti4
 羧甲基纖維素	suo1 jia3 ji1 qian1 wei2 su4	80%
@@ -807406,10 +807823,25 @@ columns:
 走不開的快樂	zou3 bu4 kai1 de5 kuai4 le4
 走千門踏萬戶	zou3 qian1 men2 ta4 wan4 hu4
 走向滑動斷層	zou3 xiang4 hua2 dong4 duan4 ceng2
+走戈壁的女人	zou3 ge1 bi4 de5 nv3 ren2
 走過一九九五	zou3 guo4 yi1 jiu3 jiu3 wu3
 走過千山萬水	zou3 guo4 qian1 shan1 wan4 shui3
+起下鑽泥漿罐	qi3 xia4 zuan1 ni2 jiang1 guan4
+起下鑽泥漿罐	qi3 xia4 zuan4 ni2 jiang1 guan4
+起五更睡半夜	qi3 wu3 geng1 shui4 ban4 ye4
+起五更睡半夜	qi3 wu3 jing1 shui4 ban4 ye4
+起來慵自梳頭	qi3 lai2 yong1 zi4 shu1 tou2
+起來慵自梳頭	qi3 lai2 yong2 zi4 shu1 tou2
 起來韶華都盡	qi3 lai2 shao2 hua2 dou1 jin4
+起動慣頻特性	qi3 dong4 guan4 pin2 te4 xing4
+起動矩頻特性	qi3 dong4 ju3 pin2 te4 xing4
+起動過載係數	qi3 dong4 guo4 zai3 xi4 shu4
+起動過載係數	qi3 dong4 guo4 zai4 xi4 shu4
+起動過載系數	qi3 dong4 guo4 zai3 xi4 shu4
+起動過載系數	qi3 dong4 guo4 zai4 xi4 shu4
 起死人肉白骨	qi3 si3 ren2 rou4 bai2 gu3
+起爆藥製造工	qi3 bao4 yao4 zhi4 zao4 gong1
+起重作業安全	qi3 zhong4 zuo4 ye4 an1 quan2
 超低容量噴霧	chao1 di1 rong2 liang4 pen1 wu4
 超低量噴霧機	chao1 di1 liang4 pen1 wu4 ji1
 超個人心理學	chao1 ge4 ren2 xin1 li3 xue2
@@ -807473,7 +807905,22 @@ columns:
 趕海的小姑娘	gan3 hai3 de5 xiao3 gu1 niang5	80%
 趕走心裡的鬼	gan3 zou3 xin1 li3 de5 gui3
 足太陽膀胱經	zu2 tai4 yang2 pang2 guang1 jing1
+足底反射治療	zu2 di3 fan3 she4 zhi4 liao2
 足球甲級聯賽	zu2 qiu2 jia3 ji2 lian2 sai4
+跌打扭傷靈酊	die2 da3 niu3 shang1 ling2 ding1
+跌打扭傷靈酊	die2 da3 niu3 shang1 ling2 ding3
+跌打按摩藥膏	die2 da3 an4 mo2 yao4 gao1
+跌打活血膠囊	die2 da3 huo2 xie3 jiao1 nang2
+跌打活血膠囊	die2 da3 huo2 xue4 jiao1 nang2
+跌打生骨顆粒	die2 da3 sheng1 gu3 ke1 li4
+跌打紅藥膠囊	die2 da3 hong2 yao4 jiao1 nang2
+跌打風溼藥酒	die2 da3 feng1 shi1 yao4 jiu3
+跌打風濕藥酒	die2 da3 feng1 shi1 yao4 jiu3
+跌至最低水平	die2 zhi4 zui4 di1 shui3 ping2
+距離判決函數	ju4 li2 pan4 jue2 han2 shu4
+距離方位定位	ju4 li2 fang1 wei4 ding4 wei4
+距離衰減原則	ju4 li2 shuai1 jian3 yuan2 ze2
+距骨周圍脫位	ju4 gu3 zhou1 wei2 tuo1 wei4
 跟你借的幸福	gen1 ni3 jie4 de5 xing4 fu2
 跟單承兌匯票	gen1 dan1 cheng2 dui4 hui4 piao4
 跟單貼現票據	gen1 dan1 tie1 xian4 piao4 ju4
@@ -807515,6 +807962,7 @@ columns:
 路隘林深苔滑	lu4 ai4 lin2 shen1 tai1 hua2
 路隘林深苔滑	lu4 ai4 lin2 shen1 tai2 hua2
 跳高滑雪比賽	tiao4 gao1 hua2 xue3 bi3 sai4
+跼高天蹐厚地	ju2 gao1 tian1 ji2 hou4 di4
 踏下加速踏板	ta4 xia4 jia1 su4 ta4 ban3
 踏著夕陽歸去	ta4 zhe5 xi4 yang2 gui1 qu4
 身三口四意三	shen1 san1 kou3 si4 yi4 san1
@@ -825408,6 +825856,8 @@ columns:
 繼發性瘢痕攣縮	ji4 fa1 xing4 ban1 hen2 lian4 suo1
 繼發性瘢痕攣縮	ji4 fa1 xing4 ban1 hen2 luan2 suo1
 繼發性瘢痕攣縮	ji4 fa1 xing4 ban1 hen2 lvan2 suo1
+罌粟果提取物粉	ying1 su4 guo3 ti2 qu3 wu4 fen3
+罨畫園林溪紺碧	yan3 hua4 yuan2 lin2 xi1 gan4 bi4
 罪從大辟皆除死	zui4 cong2 da4 pi4 jie1 chu2 si3
 罪犯改造心理學	zui4 fan4 gai3 zao4 xin1 li3 xue2
 置位復位觸發器	zhi4 wei4 fu4 wei4 chu4 fa1 qi4
@@ -825460,7 +825910,11 @@ columns:
 羅馬書系統查經	luo2 ma3 shu1 xi4 tong3 cha2 jing1
 羅馬書聖經注釋	luo2 ma3 shu1 sheng4 jing1 zhu4 shi4
 羅馬書聖經註釋	luo2 ma3 shu1 sheng4 jing1 zhu4 shi4
+羊水細胞培養瓶	yang2 shui3 xi4 bao1 pei2 yang3 ping2
+羊藿巴戟口服液	yang2 huo4 ba1 ji3 kou3 fu2 ye4
+羊藿巴戟口服液	yang2 huo4 ba1 ji3 kou3 fu2 yi4
 羌笛何須怨楊柳	qiang1 di2 he2 xu1 yuan4 yang2 liu3
+羌管悠悠霜滿地	qiang1 guan3 you1 you1 shuang1 man3 di4
 美人不用斂蛾眉	mei3 ren2 bu2 yong4 lian3 e2 mei2
 美人不用斂蛾眉	mei3 ren2 bu2 yong4 lian4 e2 mei2
 美人如花隔雲端	mei3 ren2 ru2 hua1 ge2 yun2 duan1
@@ -825520,6 +825974,10 @@ columns:
 美少女電腦戰隊	mei3 shao4 nv3 dian4 nao3 zhan4 dui4
 美屬太平洋群島	mei3 shu3 tai4 ping2 yang2 qun2 dao3
 美屬維爾京群島	mei3 shu3 wei2 er3 jing1 qun2 dao3
+美托洛爾注射液	mei3 tuo1 luo4 er3 zhu4 she4 ye4
+美托洛爾注射液	mei3 tuo1 luo4 er3 zhu4 she4 yi4
+美托洛爾緩釋片	mei3 tuo1 luo4 er3 huan3 shi4 pian4
+美沙拉嗪腸溶片	mei3 sha1 la1 qin2 chang2 rong2 pian4
 美索巴莫注射液	mei3 suo3 ba1 mo4 zhu4 she4 ye4
 美索巴莫注射液	mei3 suo3 ba1 mo4 zhu4 she4 yi4
 美軍太平洋總部	mei3 jun1 tai4 ping2 yang2 zong3 bu4
@@ -825528,7 +825986,26 @@ columns:
 美麗世界的孤兒	mei3 li4 shi4 jie4 de5 gu1 er2
 美麗祭師二人組	mei3 li4 ji4 shi1 er4 ren2 zu3
 美麗草原我的家	mei3 li4 cao3 yuan2 wo3 de5 jia1
+羚甲澱粉鈉溶液	ling2 jia3 dian4 fen3 na4 rong2 ye4
+羚甲澱粉鈉溶液	ling2 jia3 dian4 fen3 na4 rong2 yi4
+羚羊感冒口服液	ling2 yang2 gan3 mao4 kou3 fu2 ye4
+羚羊感冒口服液	ling2 yang2 gan3 mao4 kou3 fu2 yi4
+羚羊感冒軟膠囊	ling2 yang2 gan3 mao4 ruan3 jiao1 nang2
+羚羊感胃口服液	ling2 yang2 gan3 wei4 kou3 fu2 ye4
+羚羊感胃口服液	ling2 yang2 gan3 wei4 kou3 fu2 yi4
+羚翹解毒口服液	ling2 qiao2 jie3 du2 kou3 fu2 ye4
+羚翹解毒口服液	ling2 qiao2 jie3 du2 kou3 fu2 yi4
+羚翹解毒口服液	ling2 qiao4 jie3 du2 kou3 fu2 ye4
+羚翹解毒口服液	ling2 qiao4 jie3 du2 kou3 fu2 yi4
+羚翹解毒濃縮丸	ling2 qiao2 jie3 du2 nong2 suo1 wan2
+羚翹解毒濃縮丸	ling2 qiao4 jie3 du2 nong2 suo1 wan2
 羞將白髮對華簪	xiu1 jiang1 bai2 fa3 dui4 hua2 zan1
+羞逐長安社中兒	xiu1 zhu2 chang2 an1 she4 zhong1 er2
+群山萬壑赴荊門	qun2 shan1 wan4 he4 fu4 jing1 men2
+群山萬壑赴荊門	qun2 shan1 wan4 huo4 fu4 jing1 men2
+群的上同調維數	qun2 de5 shang4 tong2 diao4 wei2 shu4
+群芳過後西湖好	qun2 fang1 guo4 hou4 xi1 hu2 hao3
+群體反應性抗體	qun2 ti3 fan3 ying4 xing4 kang4 ti3
 羧甲基纖維素鈉	suo1 jia3 ji1 qian1 wei2 su4 na4	80%
 羧甲基纖維素鈉	suo1 jia3 ji1 xian1 wei2 su4 na4
 羧甲基纖維素鈉	zui1 jia3 ji1 qian1 wei2 su4 na4	80%
@@ -826458,6 +826935,7 @@ columns:
 萬古黴素注射液	wan4 gu3 mei2 su4 zhu4 she4 ye4
 萬古黴素注射液	wan4 gu3 mei2 su4 zhu4 she4 yi4
 萬國衣冠拜冕旒	wan4 guo2 yi1 guan1 bai4 mian3 liu2
+萬國衣冠拜冕旒	wan4 guo2 yi1 guan4 bai4 mian3 liu2
 萬國語音學字母	wan4 guo2 yu3 yin1 xue2 zi4 mu3
 萬家楊柳青煙裡	wan4 jia1 yang2 liu3 qing1 yan1 li3
 萬戶蕭疏鬼唱歌	wan4 hu4 xiao1 shu1 gui3 chang4 ge1
@@ -827595,14 +828073,29 @@ columns:
 赦書一日行萬里	she4 shu1 yi1 ri4 xing2 wan4 li3
 赦書一日行萬里	she4 shu1 yi2 ri4 xing2 wan4 li3
 赫羅圖上從左上	he4 luo2 tu2 shang4 cong2 zuo3 shang4
+赭袍一點萬紅巾	zhe3 pao2 yi1 dian3 wan4 hong2 jin1
+赭袍一點萬紅巾	zhe3 pao2 yi4 dian3 wan4 hong2 jin1
 走一段想你的路	zou3 yi1 duan4 xiang3 ni3 de5 lu4
 走一段想你的路	zou3 yi2 duan4 xiang3 ni3 de5 lu4
 走在大街的女子	zou3 zai4 da4 jie1 de5 nv3 zi3
 走在紅毯那一天	zou3 zai4 hong2 tan3 na4 yi1 tian1
 走在紅毯那一天	zou3 zai4 hong2 tan3 na4 yi4 tian1
+走遍溪頭無覓處	zou3 bian4 xi1 tou2 wu2 mi4 chu4
+走遍溪頭無覓處	zou3 pian4 xi1 tou2 wu2 mi4 chu4
 走馬臨崖收韁晚	zou3 ma3 lin2 ai2 shou1 jiang1 wan3	80%
 走馬臨崖收韁晚	zou3 ma3 lin2 ya2 shou1 jiang1 wan3
 走馬臨崖收韁晚	zou3 ma3 lin2 yai2 shou1 jiang1 wan3
+走馬蘭台類轉蓬	zou3 ma3 lan2 tai2 lei4 zhuan3 peng2
+走馬蘭臺類轉蓬	zou3 ma3 lan2 tai2 lei4 zhuan3 peng2
+起來香鰓褪紅玉	qi3 lai2 xiang1 sai1 tui4 hong2 yu4
+起來香鰓褪紅玉	qi3 lai2 xiang1 sai1 tun4 hong2 yu4
+起動器起動裝置	qi3 dong4 qi4 qi3 dong4 zhuang1 zhi4
+起望衣冠神州路	qi3 wang4 yi1 guan1 shen2 zhou1 lu4
+起望衣冠神州路	qi3 wang4 yi1 guan4 shen2 zhou1 lu4
+起死人而肉白骨	qi3 si3 ren2 er2 rou4 bai2 gu3
+起重機比戈弗茲	qi3 zhong4 ji1 bi3 ge1 fu2 ci2
+起重機比戈弗茲	qi3 zhong4 ji1 bi3 ge1 fu2 zi1
+趁殘鴉飛過蒼茫	chen4 can2 ya1 fei1 guo4 cang1 mang2
 超低位速率編碼	chao1 di1 wei4 su4 lv4 bian1 ma3
 超低密度聚乙烯	chao1 di1 mi4 du4 ju4 yi3 xi1
 超前凝聚染色體	chao1 qian2 ning2 ju4 ran3 se4 ti3
@@ -827655,8 +828148,11 @@ columns:
 趕圩歸來啊哩哩	gan3 wei2 gui1 lai2 a5 li5 li5
 趕圩歸來啊哩哩	gan3 yu2 gui1 lai2 a5 li5 li5
 趙瑟初停鳳凰柱	zhao4 se4 chu1 ting2 feng4 huang2 zhu4
+足秤老婆八兩夫	zu2 cheng4 lao3 po2 ba1 liang3 fu1
+足繭荒山轉愁疾	zu2 jian3 huang1 shan1 zhuan3 chou2 ji2
 跑馬溜溜的山上	pao3 ma3 liu1 liu1 de5 shan1 shang4
 跑馬溜溜的山上	pao3 ma3 liu4 liu4 de5 shan1 shang4
+距離高度顯示器	ju4 li2 gao1 du4 xian3 shi4 qi4
 跨行業企業合併	kua4 hang2 ye4 qi4 ye4 he2 bing4
 跨越時空的思念	kua4 yue4 shi2 kong1 de5 si1 nian4
 跨通道啟動技術	kua4 tong1 dao4 qi3 dong4 ji4 shu4
@@ -837078,6 +837574,8 @@ columns:
 羅田縣津羅製藥廠	luo2 tian2 xian4 jin1 luo2 zhi4 yao4 chang3
 羅馬不是一天造成	luo2 ma3 bu2 shi4 yi1 tian1 zao4 cheng2
 羅馬不是一天造成	luo2 ma3 bu2 shi4 yi4 tian1 zao4 cheng2
+羊水泡沫振盪試驗	yang2 shui3 pao4 mo4 zhen4 dang4 shi4 yan4
+羊水泡沫振蕩試驗	yang2 shui3 pao4 mo4 zhen4 dang4 shi4 yan4
 羊群裡跑出駱駝來	yang2 qun2 li3 pao3 chu1 luo4 tuo2 lai2
 美利堅合眾國政府	mei3 li4 jian1 he2 zhong4 guo2 zheng4 fu3
 美博克拉霉素膠囊	mei3 bo2 ke4 la1 mei2 su4 jiao1 nang2
@@ -842306,8 +842804,11 @@ columns:
 賴氨酸磷酸氫鈣顆粒	lai4 an1 suan1 lin2 suan1 qing1 gai4 ke1 li4
 賽場主管科魯克萊德	sai4 chang2 zhu3 guan3 ke1 lu3 ke4 lai2 de2	3%
 賽場主管科魯克萊德	sai4 chang3 zhu3 guan3 ke1 lu3 ke4 lai2 de2
+贅生物中藥腐蝕治療	zhui4 sheng1 wu4 zhong1 yao4 fu3 shi2 zhi4 liao2
 贛榆縣七二化工二廠	gan4 yu2 xian4 qi1 er4 hua4 gong1 er4 chang3
 赤峰市元寶山製藥廠	chi4 feng1 shi4 yuan2 bao3 shan1 zhi4 yao4 chang3
+起搏器程控功能檢查	qi3 bo2 qi4 cheng2 kong4 gong1 neng2 jian3 cha2
+起重裝卸機械操作工	qi3 zhong4 zhuang1 xie4 ji1 xie4 cao1 zuo4 gong1
 超三界外不在五行中	chao1 san1 jie4 wai4 bu2 zai4 wu3 xing2 zhong1
 超同步串級電氣傳動	chao1 tong2 bu4 chuan4 ji2 dian4 qi4 chuan2 dong4
 超導核磁共振波譜儀	chao1 dao3 he2 ci2 gong4 zhen4 bo1 pu3 yi2
@@ -842341,6 +842842,10 @@ columns:
 輕質可燃氣體探測器	qing1 zhi4 ke3 ran2 qi4 ti3 tan4 ce4 qi4	3%
 輞川閑居贈裴秀才迪	wang3 chuan1 xian2 ju1 zeng4 pei2 xiu4 cai2 di2
 輞川閒居贈裴秀才迪	wang3 chuan1 xian2 ju1 zeng4 pei2 xiu4 cai2 di2
+輸血用氯化鈉注射液	shu1 xie3 yong4 lv4 hua4 na4 zhu4 she4 ye4
+輸血用氯化鈉注射液	shu1 xie3 yong4 lv4 hua4 na4 zhu4 she4 yi4
+輸血用氯化鈉注射液	shu1 xue4 yong4 lv4 hua4 na4 zhu4 she4 ye4
+輸血用氯化鈉注射液	shu1 xue4 yong4 lv4 hua4 na4 zhu4 she4 yi4
 輸變電工程技術人員	shu1 bian4 dian4 gong1 cheng2 ji4 shu4 ren2 yuan2
 輻射的相干彈性散射	fu2 she4 de5 xiang1 gan1 tan2 xing4 san3 she4
 輻射的相干彈性散射	fu2 she4 de5 xiang1 gan1 tan2 xing4 san4 she4
@@ -844748,4 +845253,4 @@ columns:
 ###########################################################################
 ##### 補全八股文中有的大於7字的詞彙（上面已有重複詞條，單獨整理出來測試）@@ #####
 ### ……（略）
-##### 844751@ #####
+##### 845256@ #####

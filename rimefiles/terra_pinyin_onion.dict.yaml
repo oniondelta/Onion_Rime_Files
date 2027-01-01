@@ -330,7 +330,7 @@
 #    詞句中，「誨」皆補齊「hui4」「hui3」。
 #    詞句中，「坳」皆補齊「ao1」「ao4」。
 #    詞句中，「獺」皆補齊「ta4」「ta3」。
-#    詞句中，「恣」臺灣標準為「zi4」「ci1」，前者又音為「zi1」，日常「zi4」和「zi1」易混，故互相補齊。「恣睢」等發音為「ci1」不補。
+#    詞句中，「恣」臺灣標準為「zi4」「ci1」，前者又音為「zi1」，日常「zi4」和「zi1」易混，故互相補齊。「恣睢」台灣標準為「ci1」，也補大陸標準「zi4」。
 #    詞句中，「績」「蹟」「跡」「迹」臺灣標準為「ji1」，大陸標準為「ji4」，只保留「ji1」發音。
 #    詞句中，「寂」臺灣標準為「ji2」，大陸標準為「ji4」，只保留「ji2」發音。
 #    詞句中，「妮」臺灣標準為「ni2」，大陸標準為「ni1」，只保留「ni2」發音。
@@ -418,7 +418,7 @@
 # ===============================
 ---
 name: terra_pinyin_onion
-version: "202612"
+version: "202701"
 sort: by_weight
 use_preset_vocabulary: true
 max_phrase_length: 7 #20
@@ -4418,6 +4418,7 @@ min_phrase_weight: 100
 掇	duo5	0%
 诎	chu4	1%
 獿	you1	0%
+唞	dou2
 ##### @@201912 比對教育部相關字詞典檔所新增（重編國語詞典？） #####
 丁	zheng1	1%
 丂	kao3	1%
@@ -64255,6 +64256,7 @@ min_phrase_weight: 100
 優地槽	you1 di4 cao2
 優婆塞	you1 po2 se4
 優孟衣冠	you1 meng4 yi1 guan1
+優孟衣冠	you1 meng4 yi1 guan4
 優待	you1 dai4
 優待券	you1 dai4 quan4
 優待券	you1 dai1 quan4
@@ -80386,7 +80388,9 @@ min_phrase_weight: 100
 恣意行樂	zi4 yi4 xing2 le4
 恣意行樂	zi1 yi4 xing2 le4
 恣睢	ci1 sui1
+恣睢	zi4 sui1
 恣睢無忌	ci1 sui1 wu2 ji4
+恣睢無忌	zi4 sui1 wu2 ji4
 恣行無忌	zi4 xing2 wu2 ji4
 恣行無忌	zi1 xing2 wu2 ji4
 恤匱	xu4 kui4
@@ -83388,6 +83392,7 @@ min_phrase_weight: 100
 挂冠	gua4 guan1
 挂燈結綵	gua4 deng1 jie2 cai3
 挂衣冠	gua4 yi1 guan1
+挂衣冠	gua4 yi1 guan4
 挃挃	zhi2 zhi2
 指不勝屈	zhi3 bu4 sheng1 qu1
 指地為盟	zhi3 di4 wei2 meng2
@@ -87519,11 +87524,13 @@ min_phrase_weight: 100
 暮雲親舍	mu4 yun2 qin1 she4
 暱稱	ni4 cheng1
 暴厲恣睢	bao4 li4 ci1 sui1
+暴厲恣睢	bao4 li4 zi4 sui1
 暴室	pu4 shi4
 暴屍於市	pu4 shi1 yu2 shi4
 暴師	pu4 shi1
 暴恣	bao4 ci1
 暴戾恣睢	bao4 li4 ci1 sui1
+暴戾恣睢	bao4 li4 zi4 sui1
 暴揚	pu4 yang2
 暴斂橫徵	bao4 lian4 heng2 zheng1
 暴斂橫徵	bao4 lian3 heng2 zheng1
@@ -91833,6 +91840,7 @@ min_phrase_weight: 100
 沐浴露	mu4 yu4 lu4
 沐猴冠冕	mu4 hou2 guan4 mian3
 沐猴衣冠	mu4 hou2 yi1 guan1
+沐猴衣冠	mu4 hou2 yi1 guan4
 沒一頓飯的工夫	mei2 yi2 dun4 fan4 de5 gong1 fu1
 沒一頓飯的工夫	mei2 yi1 dun4 fan4 de5 gong1 fu1
 沒一頓飯的工夫	mei2 yi2 dun4 fan4 de5 gong1 fu5	80%
@@ -109205,28 +109213,51 @@ min_phrase_weight: 100
 衣不重帛	yi1 bu2 zhong4 bo2
 衣不重采	yi1 bu2 zhong4 cai3
 衣冠	yi1 guan1
+衣冠	yi1 guan4
 衣冠不整	yi1 guan1 bu4 zheng3
+衣冠不整	yi1 guan4 bu4 zheng3
 衣冠中人	yi1 guan1 zhong1 ren2
+衣冠中人	yi1 guan4 zhong1 ren2
 衣冠優孟	yi1 guan1 you1 meng4
+衣冠優孟	yi1 guan4 you1 meng4
 衣冠冢	yi1 guan1 zhong3
+衣冠冢	yi1 guan4 zhong3
 衣冠塚	yi1 guan1 zhong3
+衣冠塚	yi1 guan4 zhong3
 衣冠子女	yi1 guan1 zi3 nv3
+衣冠子女	yi1 guan4 zi3 nv3
 衣冠文物	yi1 guan1 wen2 wu4
+衣冠文物	yi1 guan4 wen2 wu4
 衣冠梟獍	yi1 guan1 xiao1 jing4
+衣冠梟獍	yi1 guan4 xiao1 jing4
 衣冠楚楚	yi1 guan1 chu3 chu3
+衣冠楚楚	yi1 guan4 chu3 chu3
 衣冠沐猴	yi1 guan1 mu4 hou2
+衣冠沐猴	yi1 guan4 mu4 hou2
 衣冠濟楚	yi1 guan1 ji3 chu3
+衣冠濟楚	yi1 guan4 ji3 chu3
 衣冠濟濟	yi1 guan1 ji3 ji3
+衣冠濟濟	yi1 guan4 ji3 ji3
 衣冠甚偉	yi1 guan1 shen4 wei3
+衣冠甚偉	yi1 guan4 shen4 wei3
 衣冠盛事	yi1 guan1 sheng4 shi4
+衣冠盛事	yi1 guan4 sheng4 shi4
 衣冠禮樂	yi1 guan1 li3 yue4
+衣冠禮樂	yi1 guan4 li3 yue4
 衣冠禽獸	yi1 guan1 qin2 shou4
+衣冠禽獸	yi1 guan4 qin2 shou4
 衣冠緒餘	yi1 guan1 xu4 yu2
+衣冠緒餘	yi1 guan4 xu4 yu2
 衣冠藍縷	yi1 guan1 lan2 lv3
+衣冠藍縷	yi1 guan4 lan2 lv3
 衣冠赫奕	yi1 guan1 he4 yi4
+衣冠赫奕	yi1 guan4 he4 yi4
 衣冠輻湊	yi1 guan1 fu2 cou4
+衣冠輻湊	yi1 guan4 fu2 cou4
 衣冠雲集	yi1 guan1 yun2 ji2
+衣冠雲集	yi1 guan4 yun2 ji2
 衣冠齊楚	yi1 guan1 qi2 chu3
+衣冠齊楚	yi1 guan4 qi2 chu3
 衣原菌	yi1 yuan2 jun4
 衣原菌	yi1 yuan2 jun1
 衣單食薄	yi1 dan1 shi2 bo2
@@ -121619,4 +121650,4 @@ min_phrase_weight: 100
 𣝓弧	yan3 hu2
 𣝓絲	yan3 si1
 𧑗蝦	ning2 xia1
-##### @結束 END - 121622 #####
+##### @結束 END - 121653 #####
