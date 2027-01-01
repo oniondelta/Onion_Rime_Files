@@ -10,7 +10,7 @@
 
 - Weasel 0.18.0
 
-- librime 1.18.0
+- librime 1.19.0
 
 - librime-lua #409
 
